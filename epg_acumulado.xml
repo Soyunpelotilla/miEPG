@@ -64477,11 +64477,6 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261129175654 +0000" stop="20261129194651 +0000" channel="Sony One Hits Comedia">
-    <title>Llámame Santa Claus</title>
-    <desc>A un cínico director de televisión se le pide que asuma el papel de Papá Noel con el fin de salvar el mundo.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1203083010_0_20250919T092403605Z_54_imageprocessorclient-tvplus-linear-5db7c6bc99-rsgsk.png"/>
-  </programme>
   <programme start="20261129194651 +0000" stop="20261129221906 +0000" channel="Sony One Hits Comedia">
     <title>Su Excelencia</title>
     <desc>Cantinflas trabaja en la embajada de Los Cocos repartiendo visados a todos los que desean visitar su país natal. En este momento el mundo está dividido en dos: los países rojos y los países verdes. Ambos bloques están igualados en fuerzas y la república de Los Cocos posee el voto definitivo. Por una serie de circunstancias, Cantinflas se convierte en el embajador.</desc>
@@ -64522,6 +64517,14 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1455002309_0_20251220T071442587Z_36_imageprocessorclient-tvplus-linear-85d7d49859-2blcr.png"/>
     <rating>
       <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261130011314 +0000" stop="20261130032247 +0000" channel="Sony One Hits Acción">
+    <title>Christine</title>
+    <desc>La retorcida historia de amor de un adolescente y su celoso Plymouth Fury modelo 58.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2019666549_0_20260716T001226296Z_77_imageprocessorclient-tvplus-linear-66fc4d58c8-x5j5w.png"/>
+    <rating>
+      <value>12</value>
     </rating>
   </programme>
 	<programme start="20261129064000 +0100" stop="20261129070000 +0100" channel="National Geographic">
@@ -105274,6 +105277,11 @@ Valencia vs. Osasuna.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOFUA9KP3Z0Y84VXW1L1.jpg/a:p/im:i:c_limit,w_1920/FOFUA9KP3Z0Y84VXW1L1_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261129175654 +0000" stop="20261129194651 +0000" channel="Sony One Hits Comedia">
+    <title>Llámame Santa Claus</title>
+    <desc>A un cínico director de televisión se le pide que asuma el papel de Papá Noel con el fin de salvar el mundo.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1203083010_0_20250919T092403605Z_54_imageprocessorclient-tvplus-linear-5db7c6bc99-rsgsk.png"/>
+  </programme>
 	<programme start="20261129150100 +0100" stop="20261129171000 +0100" channel="Movistar Plus">
     <title>Copa Davis. Fase Final T2026 · Final: Italia - España</title>
     <sub-title>2026 | TP</sub-title>
