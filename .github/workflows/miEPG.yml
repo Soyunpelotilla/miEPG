@@ -35,6 +35,9 @@ jobs:
         .github/workflows/EPG_script.sh || .github/workflows/miEPG.sh || ./miEPG.sh
         ls -lh miEPG.xml
 
+    - name: Comprimir EPG
+      run: gzip -k -9 miEPG.xml
+
     - name: Configurar identidad de Git
       run: |
         git config user.name "GitHub Actions"
@@ -42,7 +45,7 @@ jobs:
 
     - name: Subir archivos a main
       run: |
-        git add miEPG.xml canales_epg*.txt epgs.txt -f
+        git add miEPG.xml miEPG.xml.gz canales_epg*.txt epgs.txt -f
         if [ -f epg_acumulado.xml ]; then
           git add epg_acumulado.xml -f
         fi
