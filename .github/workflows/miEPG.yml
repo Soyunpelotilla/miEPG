@@ -36,7 +36,7 @@ jobs:
         ls -lh miEPG.xml
 
     - name: Comprimir EPG
-      run: gzip -k -9 -f miEPG.xml
+      run: gzip -k -9 -f -n miEPG.xml
 
     - name: Configurar identidad de Git
       run: |
