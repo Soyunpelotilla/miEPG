@@ -63616,11 +63616,6 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261211195719 +0000" stop="20261211214758 +0000" channel="Sony One Hits Comedia">
-    <title>Superpoli De Centro Comercial</title>
-    <desc>Paul Blart es un padre soltero del extrarradio. Intenta ganarse la vida como guardia de seguridad en un gran centro comercial de Nueva Jersey. A pesar de que nadie toma su trabajo en serio, Paul considera que está al frente de la seguridad del recinto. Cuando un atraco cierra las puertas del centro comercial, el oficial de seguridad más extraordinario de Jersey tendrá que convertirse en un policía de verdad para poder salvar la situación.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293982968_3_20251031T214703283Z_67_imageprocessorclient-tvplus-linear-5db7c6bc99-gkp68.jpeg"/>
-  </programme>
   <programme start="20261211214758 +0000" stop="20261211233245 +0000" channel="Sony One Hits Comedia">
     <title>Ace Ventura: Pet Detective</title>
     <desc>Él es el mejor que existe, de hecho, ¡él es el único! Él es Ace Ventura: Detective de mascotas, dedicado a encontrar a la mascota y mariscal de campo de los Miami Dolphins, Dan Marino. Se enfrentará frente a frente con un tiburón devora-hombres, vigilará a los Miami Dolphins y coqueteará con las chicas. Encubierto, abaleado o bajo el agua, siempre consigue a su hombre… o bestia.</desc>
@@ -106823,6 +106818,11 @@ Desde el estadio “La Rosaleda” en la ciudad de Málaga, España. Se enfrenta
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FO4QPZUPUP26S33HRL7B.jpg/a:p/im:i:c_limit,w_1920/FO4QPZUPUP26S33HRL7B_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261211195719 +0000" stop="20261211214758 +0000" channel="Sony One Hits Comedia">
+    <title>Superpoli De Centro Comercial</title>
+    <desc>Paul Blart es un padre soltero del extrarradio. Intenta ganarse la vida como guardia de seguridad en un gran centro comercial de Nueva Jersey. A pesar de que nadie toma su trabajo en serio, Paul considera que está al frente de la seguridad del recinto. Cuando un atraco cierra las puertas del centro comercial, el oficial de seguridad más extraordinario de Jersey tendrá que convertirse en un policía de verdad para poder salvar la situación.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293982968_3_20251031T214703283Z_67_imageprocessorclient-tvplus-linear-5db7c6bc99-gkp68.jpeg"/>
+  </programme>
 	<programme start="20261211201100 +0100" stop="20261211202500 +0100" channel="Movistar Plus">
     <title>Lo mejor de Bakalá T26/27 E14</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
