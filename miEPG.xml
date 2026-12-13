@@ -97569,14 +97569,6 @@
     <desc>Después de años de perderse las reuniones familiares, Whitney Kennison viaja a Chicago para pasar Navidad con su abuela Frances. Emocionada porque su nieta está en casa para las fiestas, Frances le regala los preciados adornos navideños de la familia Kennison. Pero cuando Whitney los tira por error, Frances debe idear una búsqueda del tesoro navideña para recordarle el significado de las fiestas.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1954306987_0_20260622T175849584Z_1_imageprocessorclient-tvplus-linear-66fc4d58c8-tqv47.png"/>
   </programme>
-  <programme start="20261213001745 +0000" stop="20261213024202 +0000" channel="Sony One Hits Acción">
-    <title>Rescate Al Amanecer</title>
-    <desc>En 1965, un piloto germano-estadounidense que participaba en una misión de bombardeo de alto secreto fue derribado sobre Laos y llevado a un infernal campo de prisioneros en lo más profundo de la impenetrable selva de Vietnam</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1084627301_2_20250726T063544957Z_80_imageprocessorclient-tvplus-linear-5db7c6bc99-vgnfm.png"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261213024202 +0000" stop="20261213050205 +0000" channel="Sony One Hits Acción">
     <title>Chappie</title>
     <desc>Un robot llamado Chappie es secuestrado por dos criminales, pero terminará siendo adoptado por una familia muy disfuncional.</desc>
@@ -97599,6 +97591,14 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690362617_0_20260311T203146803Z_66_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
     <rating>
       <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213085426 +0000" stop="20261213111027 +0000" channel="Sony One Hits Acción">
+    <title>Passengers</title>
+    <desc>Una nave espacial que viaja a un planeta-colonia lejano y transporta a miles de personas, tiene una avería en una de sus cámaras de sueño. Como resultado, un único pasajero se despierta 90 años antes de tiempo. Ante la perspectiva de envejecer y morir solo, finalmente decide despertar a un segundo pasajero.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690353059_0_20260311T203153436Z_74_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
+    <rating>
+      <value>7</value>
     </rating>
   </programme>
 	<programme start="20261212063000 +0100" stop="20261212071500 +0100" channel="National Geographic">
@@ -155620,6 +155620,14 @@ Desde el estadio Santiago Bernabéu en la ciudad de Madrid, España, se enfrenta
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOA1MR2UXW6C5VFI80K1.jpg/a:p/im:i:c_limit,w_1920/FOA1MR2UXW6C5VFI80K1_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261213001745 +0000" stop="20261213024202 +0000" channel="Sony One Hits Acción">
+    <title>Rescate Al Amanecer</title>
+    <desc>En 1965, un piloto germano-estadounidense que participaba en una misión de bombardeo de alto secreto fue derribado sobre Laos y llevado a un infernal campo de prisioneros en lo más profundo de la impenetrable selva de Vietnam</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1084627301_2_20250726T063544957Z_80_imageprocessorclient-tvplus-linear-5db7c6bc99-vgnfm.png"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261212220608 +0000" stop="20261213000130 +0000" channel="Sony One Hits Comedia">
     <title>La Cruda Realidad</title>
     <desc>Para conseguir al hombre perfecto tendrá que escuchar al peor de todos</desc>
