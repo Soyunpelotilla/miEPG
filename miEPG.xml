@@ -96780,14 +96780,6 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261215232559 +0000" stop="20261216012518 +0000" channel="Sony One Hits Acción">
-    <title>Escape Room (2019)</title>
-    <desc>Una intrigante invitación reúne a seis extraños para participar en un escape room, pero pronto descubrirán que son víctimas de un sádico juego a vida o muerte.  Habitación tras habitación, avanzarán por los terroríficos escenarios buscando y resolviendo las pruebas, pero sobre todo, los jugadores deberán aprender a confiar los unos en los otros y desvelar sus secretos más oscuros para sobrevivir.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2219891838_0_20260922T232210988Z_3_imageprocessorclient-tvplus-linear-b5879c6c6-hdl8g.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261216012518 +0000" stop="20261216031302 +0000" channel="Sony One Hits Acción">
     <title>No Respires</title>
     <desc>Cuenta la historia de tres jóvenes que planifican a la perfección los robos que hacen de casa en casa. Cuando entran a uno de esos hogares, atacan al inquilino, un hombre ciego y solitario. Tan pronto como intentan huir de la casa, se cambian los roles y los jóvenes se encuentran luchando por su supervivencia contra el ciego.</desc>
@@ -121285,27 +121277,6 @@
 			<value>4.4/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261215212958 +0000" stop="20261215231342 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>Los últimos supervivientes</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Al fin ocurrió el apocalipsis, y Jake recuerda cómo su padre Troy lo sacó del infierno para refugiarse en un remoto bosque, rodeados de nieve. Pero la realidad, que no es como Jake cree, se abrirá paso hasta su remota guarida.</desc>
-    <icon src="https://images.pluto.tv/episodes/64fb001d3b200500136429f8/poster_1785946972192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">64fb001b3b200500136429d9</series-id>
-    <category>Science fiction</category>
-    <category>Movie</category>
-    <category>Thriller</category>
-  </programme>
-  <programme start="20261215231342 +0000" stop="20261216004925 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>White Space</title>
-    <episode-num system="original-air-date">20151211000000 +0000</episode-num>
-    <desc>La tripulación de una nave pesquera espacial se enfrenta a una criatura cósmica gigantesca y mortal mientras opera en un sector inexplorado del espacio.</desc>
-    <icon src="https://images.pluto.tv/episodes/6abfe3109abe27364cf23354/poster_1790960403326.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20151211</date>
-    <series-id system="pluto">6abfe3109abe27364cf23335</series-id>
-    <category>Science fiction</category>
-    <category>Movie</category>
-  </programme>
   <programme start="20261216004925 +0000" stop="20261216024306 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Robot Wasteland</title>
     <episode-num system="original-air-date">20210101000000 +0000</episode-num>
@@ -121313,8 +121284,8 @@
     <icon src="https://images.pluto.tv/episodes/6abfae28e92f47363306df36/poster_1790947116958.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20210101</date>
     <series-id system="pluto">6abfae28e92f47363306df17</series-id>
-    <category>Science fiction</category>
     <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216024306 +0000" stop="20261216041114 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>La nación contra la tiranía</title>
@@ -121323,8 +121294,8 @@
     <icon src="https://images.pluto.tv/episodes/6ad7b763a586c4b3c9191bb1/poster_1792522090587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200101</date>
     <series-id system="pluto">6ad7b763a586c4b3c9191b92</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216041114 +0000" stop="20261216055115 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Lucha hasta el final</title>
@@ -121334,8 +121305,8 @@
     <date>00010101</date>
     <series-id system="pluto">6ae0b9aea586c4b3c9202555</series-id>
     <category>Adventure</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216055115 +0000" stop="20261216073015 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>San Andreas mega seísmo</title>
@@ -121344,9 +121315,9 @@
     <icon src="https://images.pluto.tv/episodes/6093a2a15cb63f001a15108f/poster_1768605484584.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190101</date>
     <series-id system="pluto">6093a29f5cb63f001a151089</series-id>
+    <category>Movie</category>
     <category>Deadly Disasters</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216073015 +0000" stop="20261216092103 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Las nuevas aventuras de Aladino</title>
@@ -121356,8 +121327,8 @@
     <date>20150829</date>
     <series-id system="pluto">69ef37dafe5af36223d94bf7</series-id>
     <category>Adventure</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216092103 +0000" stop="20261216112203 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Alpha</title>
@@ -121366,8 +121337,8 @@
     <icon src="https://images.pluto.tv/episodes/62b479d9cb0324001353e300/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130101</date>
     <series-id system="pluto">62b479d7cb0324001353e2f9</series-id>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216112203 +0000" stop="20261216130436 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Valentine: venganza oscura</title>
@@ -121376,9 +121347,9 @@
     <icon src="https://images.pluto.tv/episodes/6426c871fe0679001a24d58d/poster_1769574977353.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">6426c870fe0679001a24d56e</series-id>
-    <category>Action</category>
-    <category>Comic Books and Superheroes</category>
     <category>Movie</category>
+    <category>Comic Books and Superheroes</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216130436 +0000" stop="20261216143600 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Vuelo 192</title>
@@ -121387,8 +121358,8 @@
     <icon src="https://images.pluto.tv/episodes/6a4cc2e13aa4669fc73ad234/poster_1783415522432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20160101</date>
     <series-id system="pluto">6a4cc2e03aa4669fc73ad214</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216143600 +0000" stop="20261216161900 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Rescate en Damasco</title>
@@ -121397,30 +121368,19 @@
     <icon src="https://images.pluto.tv/episodes/5f4f5cc2fa72a5001a5fd6fb/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f4f5cc2fa72a5001a5fd6f3</series-id>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
-  <programme start="20261215220405 +0000" stop="20261215233402 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>La bestia marina</title>
+  <programme start="20261216161900 +0000" stop="20261216183600 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Los tigres del tren</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>En un pequeño pueblo de pescadores un hombre muere en alta mar atacado por una extraña criatura.</desc>
-    <icon src="https://images.pluto.tv/episodes/6538f0f94827fc001a8326d4/poster_1782272908937.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>Un ferroviario en la China de 1941 lucha contra los japoneses para lograr comida para los pobres. Pronto se embarcarán en una misión suicida para volar un puente.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fe9b75e4aa70a001a4fd2c7/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">6538f0f84827fc001a8326b5</series-id>
-    <category>Horror</category>
-    <category>B-Movie Horror</category>
+    <series-id system="pluto">5fe9b75d4aa70a001a4fd2c1</series-id>
     <category>Movie</category>
-  </programme>
-  <programme start="20261215233402 +0000" stop="20261216011302 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>San Andreas mega seísmo</title>
-    <episode-num system="original-air-date">20190101000000 +0000</episode-num>
-    <desc>Los científicos descubren algo horrible: el "Gran Terremoto" será en dos días y hundirá California en el océano. Su única esperanza es romper un volcán que desplazará la energía del terremoto y construirá una nueva corteza en la superficie.</desc>
-    <icon src="https://images.pluto.tv/episodes/6093a2a15cb63f001a15108f/poster_1768605484584.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20190101</date>
-    <series-id system="pluto">6093a29f5cb63f001a151089</series-id>
-    <category>Deadly Disasters</category>
     <category>Action</category>
-    <category>Movie</category>
+    <category>Action Comedies</category>
   </programme>
   <programme start="20261216011302 +0000" stop="20261216025249 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Perdido</title>
@@ -121429,9 +121389,9 @@
     <icon src="https://images.pluto.tv/episodes/6ad8f01b78e140e3e436d249/poster_1792602140568.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">6ad8ee3e78e140e3e4335444</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261216025249 +0000" stop="20261216043349 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Oceans Rising</title>
@@ -121440,9 +121400,9 @@
     <icon src="https://images.pluto.tv/episodes/608fa3916a72b000130cc950/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">608fa38f6a72b000130cc94a</series-id>
-    <category>Science fiction</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216043349 +0000" stop="20261216061349 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Megashark Vs. Kolossus</title>
@@ -121451,9 +121411,9 @@
     <icon src="https://images.pluto.tv/episodes/603cf12c4d8d87001aaa9124/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">603cf12b4d8d87001aaa911e</series-id>
-    <category>Science fiction</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216061349 +0000" stop="20261216075709 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>La resurrección de Zacarias Wheeler</title>
@@ -121462,8 +121422,8 @@
     <icon src="https://images.pluto.tv/episodes/6aee3496f579448234633001/poster_1793996327079.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19710101</date>
     <series-id system="pluto">6aee3496f579448234632fe2</series-id>
-    <category>Science fiction</category>
     <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216075709 +0000" stop="20261216094009 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Tentáculos de las Bermudas</title>
@@ -121472,9 +121432,9 @@
     <icon src="https://images.pluto.tv/episodes/608fa38b6a72b000130cc8ae/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20140101</date>
     <series-id system="pluto">608fa3896a72b000130cc8a8</series-id>
-    <category>Science fiction</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216094009 +0000" stop="20261216111528 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Tierra 0</title>
@@ -121483,8 +121443,8 @@
     <icon src="https://images.pluto.tv/episodes/6ae0b050eb2f854555ef15a4/poster_1793110115496.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6ae0ae70eb2f854555eca49b</series-id>
-    <category>Science fiction</category>
     <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216111528 +0000" stop="20261216125628 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Titanic II</title>
@@ -121493,9 +121453,9 @@
     <icon src="https://images.pluto.tv/episodes/603cf1284d8d87001aaa909f/poster_1769193002289.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20100101</date>
     <series-id system="pluto">603cf1264d8d87001aaa9099</series-id>
+    <category>Movie</category>
     <category>Deadly Disasters</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216125628 +0000" stop="20261216143428 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Jurassic Games</title>
@@ -121504,9 +121464,9 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b7734aa70a001a4fd419/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">5fe9b7724aa70a001a4fd413</series-id>
-    <category>Science fiction</category>
     <category>Adventure</category>
     <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216143428 +0000" stop="20261216175348 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Hijos de Dune</title>
@@ -121515,28 +121475,19 @@
     <icon src="https://images.pluto.tv/episodes/654a309a727df0001a281d6d/poster_1768609083561.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20030101</date>
     <series-id system="pluto">654a3098727df0001a281d4e</series-id>
+    <category>Movie</category>
     <category>Science fiction</category>
-    <category>Movie</category>
   </programme>
-  <programme start="20261215221923 +0000" stop="20261215235925 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Sin rastro (Gone)</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>La policía no la cree, así que una mujer (Amanda Seyfried) emprende en solitario la búsqueda del asesino en serie del que escapó en el pasado y que ahora cree que ha secuestrado a su hermana.</desc>
-    <icon src="https://images.pluto.tv/episodes/6729fab5b7ea5e0013fbd796/poster_1776174482126.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">6729fab3b7ea5e0013fbd775</series-id>
-    <category>Thriller</category>
+  <programme start="20261216175348 +0000" stop="20261216192048 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Shark Shock</title>
+    <episode-num system="original-air-date">20170101000000 +0000</episode-num>
+    <desc>Una tormenta tropical inunda el parque de caravanas de Soggy Meadows y aparece un tiburón hambriento río arriba.</desc>
+    <icon src="https://images.pluto.tv/episodes/636a6ef63cd246001343e17c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170101</date>
+    <series-id system="pluto">636a6ef53cd246001343e174</series-id>
     <category>Movie</category>
-  </programme>
-  <programme start="20261215235925 +0000" stop="20261216013525 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Policías de Queens</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Al Pacino, Channing Tatum y Ray Liotta protagonizan un thriller criminal. Un joven policía (Channing Tatum) es destinado a una comisaría del barrio en el que se crio, donde un antiguo secreto amenaza con destruir a su familia.</desc>
-    <icon src="https://images.pluto.tv/episodes/6729fd85c394bf0013295ea4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">6729fd84c394bf0013295e82</series-id>
     <category>Action</category>
-    <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216013525 +0000" stop="20261216030325 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>23-F: El día más difícil del Rey</title>
@@ -121548,9 +121499,9 @@
     <date>20090101</date>
     <series-id system="pluto">5f4e1865fa72a5001a5fa9d5</series-id>
     <sub-title>2</sub-title>
+    <category>Drama</category>
     <category>Biographical Drama</category>
     <category>Series</category>
-    <category>Drama</category>
   </programme>
   <programme start="20261216030325 +0000" stop="20261216042925 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>23-F: El día más difícil del Rey</title>
@@ -121562,9 +121513,9 @@
     <date>20090101</date>
     <series-id system="pluto">5f4e1865fa72a5001a5fa9d5</series-id>
     <sub-title>1</sub-title>
+    <category>Drama</category>
     <category>Biographical Drama</category>
     <category>Series</category>
-    <category>Drama</category>
   </programme>
   <programme start="20261216042925 +0000" stop="20261216055925 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Fría como un diamante</title>
@@ -121573,8 +121524,8 @@
     <icon src="https://images.pluto.tv/episodes/63ad6c3abc652100135227b8/poster_1769041802129.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19730713</date>
     <series-id system="pluto">63ad6c39bc652100135227b1</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216055925 +0000" stop="20261216073513 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>La Mirada</title>
@@ -121593,8 +121544,8 @@
     <icon src="https://images.pluto.tv/episodes/628748b9e6e53d00136768be/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19960101</date>
     <series-id system="pluto">628748b6e6e53d00136768b7</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216090813 +0000" stop="20261216112257 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>The Ghost Writer</title>
@@ -121603,8 +121554,8 @@
     <icon src="https://images.pluto.tv/episodes/6735d3ffb7ea5e0013a6a2e2/poster_1781251202413.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20100218</date>
     <series-id system="pluto">6735d3fdb7ea5e0013a6a2c0</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216112257 +0000" stop="20261216125034 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Campus Code</title>
@@ -121613,8 +121564,8 @@
     <icon src="https://images.pluto.tv/episodes/68ff8a63fa0f5ccff5b552b0/poster_1761597675050.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130213</date>
     <series-id system="pluto">68ff8a62fa0f5ccff5b55291</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216125034 +0000" stop="20261216142535 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Arcadia</title>
@@ -121623,8 +121574,8 @@
     <icon src="https://images.pluto.tv/episodes/6abc0d0d1d19e529844f10b3/poster_1790709188526.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6abc0d0c1d19e529844f1092</series-id>
-    <category>Thriller</category>
     <category>Movie</category>
+    <category>Thriller</category>
   </programme>
   <programme start="20261216142535 +0000" stop="20261216155343 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>La nación contra la tiranía</title>
@@ -121633,19 +121584,30 @@
     <icon src="https://images.pluto.tv/episodes/6ad7b763a586c4b3c9191bb1/poster_1792522090587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200101</date>
     <series-id system="pluto">6ad7b763a586c4b3c9191b92</series-id>
+    <category>Movie</category>
     <category>Thriller</category>
-    <category>Movie</category>
   </programme>
-  <programme start="20261215220657 +0000" stop="20261216002335 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>Cazadores de sombras: Ciudad de hueso</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Basada en la saga literaria, Lily Collins (Emily en París) interpreta a Clary, una adolescente que una noche conoce al misterioso Jace, un cazador de sombras. A Collins le acompañan Lena Headey (Juego de Tronos) y Jaime Campbell (Stranger Things).</desc>
-    <icon src="https://images.pluto.tv/episodes/68e8b76d393a03f3e3200ce4/poster_1779201008346.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">68e8b76c393a03f3e3200cc4</series-id>
-    <category>Science fiction</category>
+  <programme start="20261216155343 +0000" stop="20261216174449 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Redada mortal</title>
+    <episode-num system="original-air-date">20201001000000 +0000</episode-num>
+    <desc>Un hábil luchador es contratado para neutralizar al equipo de seguridad de una fábrica local y permitir que su empleador extorsione a su poderoso dueño.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abc0b3cda71d9a75f2d54d6/poster_1790708657440.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20201001</date>
+    <series-id system="pluto">6abc0955f57944823429bafc</series-id>
+    <category>Adventure</category>
     <category>Movie</category>
-    <category>Fantasy</category>
+    <category>Action</category>
+  </programme>
+  <programme start="20261216174449 +0000" stop="20261216192957 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>El intruso</title>
+    <episode-num system="original-air-date">20040101000000 +0000</episode-num>
+    <desc>Tras un trágico accidente, un hombre se convierte en el objetivo de la peligrosa obsesión de otro testigo.</desc>
+    <icon src="https://images.pluto.tv/episodes/69ef7e5024d9b7beb5b68be7/poster_1777303140286.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20040101</date>
+    <series-id system="pluto">69ef7e4f24d9b7beb5b68bc8</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261216002335 +0000" stop="20261216021459 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La ola</title>
@@ -121654,9 +121616,9 @@
     <icon src="https://images.pluto.tv/episodes/679b88b578a22200133892f5/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20080119</date>
     <series-id system="pluto">679b88b378a22200133892d1</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261216021459 +0000" stop="20261216041204 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Algo Prestado</title>
@@ -121675,9 +121637,9 @@
     <icon src="https://images.pluto.tv/episodes/67582a8b091e240013522ebd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20070921</date>
     <series-id system="pluto">67582a89091e240013522e9c</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261216060002 +0000" stop="20261216073508 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Código fuente</title>
@@ -121686,9 +121648,9 @@
     <icon src="https://images.pluto.tv/episodes/672dcc142678a50014518e59/poster_1776175563370.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20110420</date>
     <series-id system="pluto">672dcc122678a50014518e37</series-id>
-    <category>Science fiction</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216073508 +0000" stop="20261216094838 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La casa de la esperanza</title>
@@ -121698,8 +121660,8 @@
     <date>20170324</date>
     <series-id system="pluto">672dcaa04ad856001364e544</series-id>
     <category>Movie</category>
-    <category>Historical Drama</category>
     <category>Drama</category>
+    <category>Historical Drama</category>
   </programme>
   <programme start="20261216094838 +0000" stop="20261216112815 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Irrational Man</title>
@@ -121708,9 +121670,9 @@
     <icon src="https://images.pluto.tv/episodes/67371fe7a7fde5001326babc/poster_1779180383436.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20150709</date>
     <series-id system="pluto">67371fe5a7fde5001326ba9b</series-id>
-    <category>Romantic comedy</category>
     <category>Movie</category>
     <category>Comedy</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261216112815 +0000" stop="20261216133435 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Rush</title>
@@ -121719,9 +121681,9 @@
     <icon src="https://images.pluto.tv/episodes/67371a41321c190013a008c1/poster_1776168361199.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130927</date>
     <series-id system="pluto">67371a40321c190013a008a0</series-id>
-    <category>Action</category>
-    <category>Blockbusters</category>
     <category>Movie</category>
+    <category>Blockbusters</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216133435 +0000" stop="20261216152853 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Negación</title>
@@ -121730,20 +121692,30 @@
     <icon src="https://images.pluto.tv/episodes/673c49ba882f6d0013a70e7c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20160930</date>
     <series-id system="pluto">673c49b8882f6d0013a70e5b</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
     <category>Biographical Drama</category>
-    <category>Movie</category>
-    <category>Drama</category>
   </programme>
-  <programme start="20261215220002 +0000" stop="20261216012602 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>JFK: Caso abierto</title>
-    <episode-num system="original-air-date">19911219000000 +0000</episode-num>
-    <desc>Un abogado obsesionado con encontrar respuestas arriesga su familia, su carrera y su propia vida para descubrir la verdad del asesinato de JFK.</desc>
-    <icon src="https://images.pluto.tv/episodes/6062dc48a224c9001bb82a4a/poster_1778904722257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19911219</date>
-    <series-id system="pluto">6062dc47a224c9001bb82a44</series-id>
-    <category>Independent Drama</category>
+  <programme start="20261216152853 +0000" stop="20261216174337 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>The Ghost Writer</title>
+    <episode-num system="original-air-date">20100218000000 +0000</episode-num>
+    <desc>El cineasta Roman Polanski aumenta el suspense en un thriller sobre un escritor (Ewan McGregor) que redacta las memorias de un ex primer ministro (Pierce Brosnan).</desc>
+    <icon src="https://images.pluto.tv/episodes/6735d3ffb7ea5e0013a6a2e2/poster_1781251202413.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20100218</date>
+    <series-id system="pluto">6735d3fdb7ea5e0013a6a2c0</series-id>
     <category>Movie</category>
-    <category>Drama</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261216174337 +0000" stop="20261216200015 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Cazadores de sombras: Ciudad de hueso</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Basada en la saga literaria, Lily Collins (Emily en París) interpreta a Clary, una adolescente que una noche conoce al misterioso Jace, un cazador de sombras. A Collins le acompañan Lena Headey (Juego de Tronos) y Jaime Campbell (Stranger Things).</desc>
+    <icon src="https://images.pluto.tv/episodes/68e8b76d393a03f3e3200ce4/poster_1779201008346.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">68e8b76c393a03f3e3200cc4</series-id>
+    <category>Fantasy</category>
+    <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216012602 +0000" stop="20261216034502 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>La fuerza de uno</title>
@@ -121774,8 +121746,8 @@
     <date>20001006</date>
     <series-id system="pluto">6076b6a5235736001ac4495f</series-id>
     <category>Movie</category>
-    <category>War Drama</category>
     <category>Drama</category>
+    <category>War Drama</category>
   </programme>
   <programme start="20261216074502 +0000" stop="20261216075302 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fillers Pluto TV ES</title>
@@ -121787,8 +121759,8 @@
     <date>00010101</date>
     <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
     <sub-title>Disponible en Pluto TV</sub-title>
-    <category>Series</category>
     <category>News &amp; Information</category>
+    <category>Series</category>
   </programme>
   <programme start="20261216075302 +0000" stop="20261216075802 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fillers Pluto TV ES</title>
@@ -121800,8 +121772,8 @@
     <date>00010101</date>
     <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
     <sub-title>Disponible en Pluto TV</sub-title>
-    <category>Series</category>
     <category>News &amp; Information</category>
+    <category>Series</category>
   </programme>
   <programme start="20261216075802 +0000" stop="20261216080102 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fillers Pluto TV ES</title>
@@ -121813,8 +121785,8 @@
     <date>00010101</date>
     <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
     <sub-title>Disponible en Pluto TV</sub-title>
-    <category>Series</category>
     <category>News &amp; Information</category>
+    <category>Series</category>
   </programme>
   <programme start="20261216080102 +0000" stop="20261216080302 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fillers Pluto TV ES</title>
@@ -121826,8 +121798,8 @@
     <date>00010101</date>
     <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
     <sub-title>Disponible en Pluto TV</sub-title>
-    <category>Series</category>
     <category>News &amp; Information</category>
+    <category>Series</category>
   </programme>
   <programme start="20261216080302 +0000" stop="20261216102402 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fuera de control</title>
@@ -121836,9 +121808,9 @@
     <icon src="https://images.pluto.tv/episodes/6076b692235736001ac4476d/poster_1768608372386.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19990423</date>
     <series-id system="pluto">6076b691235736001ac44767</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261216102402 +0000" stop="20261216121902 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Caza de brujas</title>
@@ -121847,9 +121819,9 @@
     <icon src="https://images.pluto.tv/episodes/60795a0af6870e001a5d054d/poster_1779473522666.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19910315</date>
     <series-id system="pluto">60795a09f6870e001a5d0547</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261216121902 +0000" stop="20261216143702 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El sueño de una noche de verano</title>
@@ -121858,9 +121830,9 @@
     <icon src="https://images.pluto.tv/episodes/6076b655235736001ac4417d/poster_1779467402315.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19990426</date>
     <series-id system="pluto">6076b654235736001ac44177</series-id>
-    <category>Science fiction</category>
-    <category>Movie</category>
     <category>Classic Sci-Fi &amp; Fantasy</category>
+    <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216143702 +0000" stop="20261216162802 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El valor del honor</title>
@@ -121869,31 +121841,20 @@
     <icon src="https://images.pluto.tv/episodes/61ea6dd8161b65001a9c2b37/poster_1779319081434.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19910215</date>
     <series-id system="pluto">61ea6dd7161b65001a9c2b31</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
-  <programme start="20261215224538 +0000" stop="20261216001813 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Incidencias</title>
-    <episode-num system="original-air-date">20160101000000 +0000</episode-num>
-    <desc>Los pasajeros del tren comienzan a enfrentarse entre sí cuando su viaje se detiene en medio de la nada durante un clima peligroso.</desc>
-    <icon src="https://images.pluto.tv/episodes/66462697a08618001349157a/poster_1768599734197.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20160101</date>
-    <series-id system="pluto">66462696a08618001349155b</series-id>
+  <programme start="20261216162802 +0000" stop="20261216182702 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Decisión final</title>
+    <episode-num system="original-air-date">20140411000000 +0000</episode-num>
+    <desc>El día del sorteo de la NFL, el director general Sonny Weaver (Costner) tiene la oportunidad de salvar el fútbol americano en Cleveland al negociar la primera selección.</desc>
+    <icon src="https://images.pluto.tv/episodes/68beec288eef10068fe10ae1/poster_1769192283295.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20140411</date>
+    <series-id system="pluto">68beec268eef10068fe10ac1</series-id>
+    <category>Inspirational Drama</category>
     <category>Movie</category>
-    <category>Comedy</category>
-    <category>Foreign Comedies</category>
-  </programme>
-  <programme start="20261216001813 +0000" stop="20261216015613 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Papa Moll &amp; The Chocolate Factory</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>El caos se apodera de la casa el único fin de semana que el Señor Moll se queda solo al cuidado de los niños. Mientras él trabaja, los niños comienzan una pelea con los niños del vecino. Una lucha de chocolatinas, tareas para el cole y un Perro Circense.</desc>
-    <icon src="https://images.pluto.tv/episodes/5fe9b7654aa70a001a4fd339/poster_1769027042002.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">5fe9b7644aa70a001a4fd333</series-id>
-    <category>Children</category>
-    <category>Action</category>
-    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261216015613 +0000" stop="20261216034113 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Mi Amigo Raffi</title>
@@ -121903,8 +121864,8 @@
     <date>00010101</date>
     <series-id system="pluto">5fe9b76a4aa70a001a4fd384</series-id>
     <category>Children</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216034113 +0000" stop="20261216053613 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Storm y la carta prohibida de Lutero</title>
@@ -121936,8 +121897,8 @@
     <date>00010101</date>
     <series-id system="pluto">5fe9af38636004001a794d3f</series-id>
     <category>Children</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216083813 +0000" stop="20261216100613 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Una momia divertida: La esfinge de Shákaba</title>
@@ -121947,8 +121908,8 @@
     <date>00010101</date>
     <series-id system="pluto">60a36e8e5ff04300139de011</series-id>
     <category>Children</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216100613 +0000" stop="20261216114513 +0000" channel="5f1ac8099c49f600076579b2">
     <title>La historia de Wim de la A a la Z</title>
@@ -121958,8 +121919,8 @@
     <date>20090101</date>
     <series-id system="pluto">60cb5692adcfc00013d4f359</series-id>
     <category>Children</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216114513 +0000" stop="20261216131334 +0000" channel="5f1ac8099c49f600076579b2">
     <title>V.O.S.: Versión original subtitulada</title>
@@ -121968,9 +121929,9 @@
     <icon src="https://images.pluto.tv/episodes/67ef8a7e89ba442cd928c0d6/poster_1778873416351.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">67ef8a7d89ba442cd928c0b3</series-id>
-    <category>Romantic comedy</category>
     <category>Movie</category>
     <category>Comedy</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261216131334 +0000" stop="20261216151947 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Una casa de locos</title>
@@ -121979,28 +121940,27 @@
     <icon src="https://images.pluto.tv/episodes/67ef8a7989ba442cd927ece3/poster_1778872448459.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">67ef8a7889ba442cd927ecbe</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
     <category>Romantic comedy</category>
+  </programme>
+  <programme start="20261216151947 +0000" stop="20261216165547 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Los Dalton Contra Lucky Luke</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Cuatro torpes hermano intentan impresionar a su criminal madre asaltando un banco.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f4eaccbdb45a1001a79515d/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">5f4eacc9db45a1001a795155</series-id>
     <category>Movie</category>
     <category>Comedy</category>
   </programme>
-  <programme start="20261215211106 +0000" stop="20261215231406 +0000" channel="655b5d865812e80008843bd1">
-    <title>Una hija diferente</title>
-    <episode-num system="original-air-date">20040823000000 +0000</episode-num>
-    <desc>Samantha Mackenzie quiere lo que todas las jóvenes de su edad, experiencias lejos de casa y padres. Pero no le va a resultar fácil ya que su casa es la Casa Blanca y su padre es el presidente de los Estados Unidos.</desc>
-    <icon src="https://images.pluto.tv/episodes/6076b671235736001ac44436/poster_1779316562297.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20040823</date>
-    <series-id system="pluto">6076b670235736001ac44430</series-id>
-    <category>Romantic comedy</category>
-    <category>Movie</category>
-    <category>Romance</category>
-  </programme>
-  <programme start="20261215231406 +0000" stop="20261216010406 +0000" channel="655b5d865812e80008843bd1">
-    <title>Amanece En Edimburgo</title>
-    <episode-num system="original-air-date">20130101000000 +0000</episode-num>
-    <desc>Basada en la exitosa obra del mismo nombre con música del grupo pop-folk, "The Proclaimers", cuenta la historia de Davy y Ally, que han de adaptarse de nuevo a vivir en  Edimburgo tras su  paso por la guerra en Afganistán.</desc>
-    <icon src="https://images.pluto.tv/episodes/5f4e17f7fa72a5001a5fa1f0/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20130101</date>
-    <series-id system="pluto">5f4e17f6fa72a5001a5fa1e8</series-id>
+  <programme start="20261216165547 +0000" stop="20261216184804 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Tras la pista del zorro</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Aldo Vanucci (Peter Sellers), también conocido como "el Zorro", es un ingenioso y brillante ladrón. A lo largo de su agitada carrera, se ha hecho pasar por los más variados personajes, desde sacerdote a carabinero.</desc>
+    <icon src="https://images.pluto.tv/episodes/695b86016a5d6e3860f5a155/poster_1767605762352.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">695b86006a5d6e3860f5a134</series-id>
     <category>Movie</category>
     <category>Comedy</category>
   </programme>
@@ -122011,9 +121971,9 @@
     <icon src="https://images.pluto.tv/episodes/5f4ab3c5fa72a5001a5f7919/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20100101</date>
     <series-id system="pluto">5f4ab3c3fa72a5001a5f7913</series-id>
-    <category>Romantic comedy</category>
     <category>Movie</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261216024106 +0000" stop="20261216043249 +0000" channel="655b5d865812e80008843bd1">
     <title>Mia Sarah</title>
@@ -122022,9 +121982,9 @@
     <icon src="https://images.pluto.tv/episodes/6646267ca086180013490df9/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20061215</date>
     <series-id system="pluto">6646267ba086180013490dd8</series-id>
-    <category>Romantic comedy</category>
     <category>Movie</category>
     <category>Romance</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261216043249 +0000" stop="20261216061349 +0000" channel="655b5d865812e80008843bd1">
     <title>3 Times A Charm</title>
@@ -122043,9 +122003,9 @@
     <icon src="https://images.pluto.tv/episodes/5f4948ab61f1b1001afec779/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20090101</date>
     <series-id system="pluto">5f4948a961f1b1001afec773</series-id>
-    <category>African-American Romance</category>
     <category>Movie</category>
     <category>Romance</category>
+    <category>African-American Romance</category>
   </programme>
   <programme start="20261216075349 +0000" stop="20261216092853 +0000" channel="655b5d865812e80008843bd1">
     <title>Querida Elisabeth</title>
@@ -122054,9 +122014,9 @@
     <icon src="https://images.pluto.tv/episodes/6502c8c53b20050013826194/poster_1768604674409.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200101</date>
     <series-id system="pluto">6502c8c33b20050013826175</series-id>
-    <category>Dark Humor &amp; Black Comedies</category>
     <category>Movie</category>
     <category>Comedy</category>
+    <category>Dark Humor &amp; Black Comedies</category>
   </programme>
   <programme start="20261216092853 +0000" stop="20261216111033 +0000" channel="655b5d865812e80008843bd1">
     <title>Red Dog, una historia de lealtad</title>
@@ -122075,8 +122035,8 @@
     <icon src="https://images.pluto.tv/episodes/69fb6f5f4c1064447fbcb0ae/poster_1778085728331.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20181107</date>
     <series-id system="pluto">69fb6f5e4c1064447fbcb08f</series-id>
-    <category>Science fiction</category>
     <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261216130417 +0000" stop="20261216143459 +0000" channel="655b5d865812e80008843bd1">
     <title>Sí quiero, pero no quiero</title>
@@ -122098,23 +122058,23 @@
     <category>Movie</category>
     <category>Comedy</category>
   </programme>
-  <programme start="20261215210427 +0000" stop="20261215233527 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>Un asunto real</title>
-    <episode-num system="original-air-date">20130301000000 +0000</episode-num>
-    <desc>Osamu y su hijo encuentran a una niña en la calle, aterida de frío. A pesar de sobrevivir con dificultades gracias a pequeños robos, la familia es feliz, hasta que un incidente imprevisto revela un secreto que pone a prueba los lazos que les unen.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d0435428f1d30013ed3465/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20130301</date>
-    <series-id system="pluto">60d0435328f1d30013ed345f</series-id>
+  <programme start="20261216162100 +0000" stop="20261216175558 +0000" channel="655b5d865812e80008843bd1">
+    <title>Love After Love</title>
+    <episode-num system="original-air-date">20180330000000 +0000</episode-num>
+    <desc>Tras la muerte de su padre, dos hijos se enfrentan a las pruebas de sus propias vidas mientras ven a su madre explorar sus propios comienzos.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a219fa0a87694f9963ac5e9/poster_1780588449288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180330</date>
+    <series-id system="pluto">6a219f9fa87694f9963ac5c9</series-id>
     <category>Movie</category>
-    <category>Romance</category>
+    <category>Comedy</category>
   </programme>
-  <programme start="20261215233527 +0000" stop="20261216015927 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>La señorita Julia</title>
+  <programme start="20261216175558 +0000" stop="20261216194041 +0000" channel="655b5d865812e80008843bd1">
+    <title>La segunda oportunidad</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>Una madre divorciada intenta hacer las paces con su disfuncional familia encontrando una segunda oportunidad en el amor.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a0c3771114ca7fcbe9c4467/poster_1779185522453.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
+    <series-id system="pluto">6a0c3770114ca7fcbe9c4446</series-id>
     <category>Movie</category>
     <category>Comedy</category>
   </programme>
@@ -122125,9 +122085,9 @@
     <icon src="https://images.pluto.tv/episodes/60d2d7cdfad1f80013b32b9e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180615</date>
     <series-id system="pluto">60d2d7cdfad1f80013b32b98</series-id>
-    <category>Biographical Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261216035427 +0000" stop="20261216053827 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>El amor es extraño</title>
@@ -122146,9 +122106,9 @@
     <icon src="https://images.pluto.tv/episodes/64d1fd0cb97a1e0013cb03e9/poster_1769044728282.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190212</date>
     <series-id system="pluto">64d1fd0bb97a1e0013cb03c5</series-id>
-    <category>Romantic comedy</category>
     <category>Movie</category>
     <category>Comedy</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261216075059 +0000" stop="20261216092013 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>El permiso</title>
@@ -122157,9 +122117,9 @@
     <icon src="https://images.pluto.tv/episodes/6502cb92c5645000137ea73a/poster_1768608345432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">6502cb90c5645000137ea71b</series-id>
-    <category>Dark Humor &amp; Black Comedies</category>
     <category>Movie</category>
     <category>Comedy</category>
+    <category>Dark Humor &amp; Black Comedies</category>
   </programme>
   <programme start="20261216092013 +0000" stop="20261216110456 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>La segunda oportunidad</title>
@@ -122198,6 +122158,26 @@
     <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120627</date>
     <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261216160453 +0000" stop="20261216173736 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Aprendiz de gigoló</title>
+    <episode-num system="original-air-date">20130831000000 +0000</episode-num>
+    <desc>Un hombre convence a su amigo para trabajar como gigoló, lo que provoca situaciones cómicas y complicadas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130831</date>
+    <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261216173736 +0000" stop="20261216192436 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>El amor no es lo que era</title>
+    <episode-num system="original-air-date">20130101000000 +0000</episode-num>
+    <desc>Tres historias de amor que se desarrollan en la misma ciudad. Paz y Jorge llevan tres años casados pero su matrimonio no funciona, la relación se está apagando y ninguno de los dos encuentra la solución.</desc>
+    <icon src="https://images.pluto.tv/episodes/61a4a4efeeb8a3001307b624/poster_1769039282180.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130101</date>
+    <series-id system="pluto">61a4a4eeeeb8a3001307b61e</series-id>
     <category>Movie</category>
     <category>Comedy</category>
   </programme>
@@ -155181,6 +155161,151 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FO3YDGME1MC3TZ48AMYZ.jpg/a:p/im:i:c_limit,w_1920/FO3YDGME1MC3TZ48AMYZ_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261215232559 +0000" stop="20261216012518 +0000" channel="Sony One Hits Acción">
+    <title>Escape Room (2019)</title>
+    <desc>Una intrigante invitación reúne a seis extraños para participar en un escape room, pero pronto descubrirán que son víctimas de un sádico juego a vida o muerte.  Habitación tras habitación, avanzarán por los terroríficos escenarios buscando y resolviendo las pruebas, pero sobre todo, los jugadores deberán aprender a confiar los unos en los otros y desvelar sus secretos más oscuros para sobrevivir.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2219891838_0_20260922T232210988Z_3_imageprocessorclient-tvplus-linear-b5879c6c6-hdl8g.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261215212958 +0000" stop="20261215231342 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Los últimos supervivientes</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Al fin ocurrió el apocalipsis, y Jake recuerda cómo su padre Troy lo sacó del infierno para refugiarse en un remoto bosque, rodeados de nieve. Pero la realidad, que no es como Jake cree, se abrirá paso hasta su remota guarida.</desc>
+    <icon src="https://images.pluto.tv/episodes/64fb001d3b200500136429f8/poster_1785946972192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">64fb001b3b200500136429d9</series-id>
+    <category>Science fiction</category>
+    <category>Movie</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261215231342 +0000" stop="20261216004925 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>White Space</title>
+    <episode-num system="original-air-date">20151211000000 +0000</episode-num>
+    <desc>La tripulación de una nave pesquera espacial se enfrenta a una criatura cósmica gigantesca y mortal mientras opera en un sector inexplorado del espacio.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abfe3109abe27364cf23354/poster_1790960403326.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20151211</date>
+    <series-id system="pluto">6abfe3109abe27364cf23335</series-id>
+    <category>Science fiction</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215220405 +0000" stop="20261215233402 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>La bestia marina</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>En un pequeño pueblo de pescadores un hombre muere en alta mar atacado por una extraña criatura.</desc>
+    <icon src="https://images.pluto.tv/episodes/6538f0f94827fc001a8326d4/poster_1782272908937.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6538f0f84827fc001a8326b5</series-id>
+    <category>Horror</category>
+    <category>B-Movie Horror</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215233402 +0000" stop="20261216011302 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>San Andreas mega seísmo</title>
+    <episode-num system="original-air-date">20190101000000 +0000</episode-num>
+    <desc>Los científicos descubren algo horrible: el "Gran Terremoto" será en dos días y hundirá California en el océano. Su única esperanza es romper un volcán que desplazará la energía del terremoto y construirá una nueva corteza en la superficie.</desc>
+    <icon src="https://images.pluto.tv/episodes/6093a2a15cb63f001a15108f/poster_1768605484584.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20190101</date>
+    <series-id system="pluto">6093a29f5cb63f001a151089</series-id>
+    <category>Deadly Disasters</category>
+    <category>Action</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215221923 +0000" stop="20261215235925 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Sin rastro (Gone)</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>La policía no la cree, así que una mujer (Amanda Seyfried) emprende en solitario la búsqueda del asesino en serie del que escapó en el pasado y que ahora cree que ha secuestrado a su hermana.</desc>
+    <icon src="https://images.pluto.tv/episodes/6729fab5b7ea5e0013fbd796/poster_1776174482126.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6729fab3b7ea5e0013fbd775</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215235925 +0000" stop="20261216013525 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Policías de Queens</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Al Pacino, Channing Tatum y Ray Liotta protagonizan un thriller criminal. Un joven policía (Channing Tatum) es destinado a una comisaría del barrio en el que se crio, donde un antiguo secreto amenaza con destruir a su familia.</desc>
+    <icon src="https://images.pluto.tv/episodes/6729fd85c394bf0013295ea4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6729fd84c394bf0013295e82</series-id>
+    <category>Action</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215220002 +0000" stop="20261216012602 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>JFK: Caso abierto</title>
+    <episode-num system="original-air-date">19911219000000 +0000</episode-num>
+    <desc>Un abogado obsesionado con encontrar respuestas arriesga su familia, su carrera y su propia vida para descubrir la verdad del asesinato de JFK.</desc>
+    <icon src="https://images.pluto.tv/episodes/6062dc48a224c9001bb82a4a/poster_1778904722257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19911219</date>
+    <series-id system="pluto">6062dc47a224c9001bb82a44</series-id>
+    <category>Independent Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261215224538 +0000" stop="20261216001813 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Incidencias</title>
+    <episode-num system="original-air-date">20160101000000 +0000</episode-num>
+    <desc>Los pasajeros del tren comienzan a enfrentarse entre sí cuando su viaje se detiene en medio de la nada durante un clima peligroso.</desc>
+    <icon src="https://images.pluto.tv/episodes/66462697a08618001349157a/poster_1768599734197.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160101</date>
+    <series-id system="pluto">66462696a08618001349155b</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+    <category>Foreign Comedies</category>
+  </programme>
+  <programme start="20261216001813 +0000" stop="20261216015613 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Papa Moll &amp; The Chocolate Factory</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>El caos se apodera de la casa el único fin de semana que el Señor Moll se queda solo al cuidado de los niños. Mientras él trabaja, los niños comienzan una pelea con los niños del vecino. Una lucha de chocolatinas, tareas para el cole y un Perro Circense.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fe9b7654aa70a001a4fd339/poster_1769027042002.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">5fe9b7644aa70a001a4fd333</series-id>
+    <category>Children</category>
+    <category>Action</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215211106 +0000" stop="20261215231406 +0000" channel="655b5d865812e80008843bd1">
+    <title>Una hija diferente</title>
+    <episode-num system="original-air-date">20040823000000 +0000</episode-num>
+    <desc>Samantha Mackenzie quiere lo que todas las jóvenes de su edad, experiencias lejos de casa y padres. Pero no le va a resultar fácil ya que su casa es la Casa Blanca y su padre es el presidente de los Estados Unidos.</desc>
+    <icon src="https://images.pluto.tv/episodes/6076b671235736001ac44436/poster_1779316562297.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20040823</date>
+    <series-id system="pluto">6076b670235736001ac44430</series-id>
+    <category>Romantic comedy</category>
+    <category>Movie</category>
+    <category>Romance</category>
+  </programme>
+  <programme start="20261215231406 +0000" stop="20261216010406 +0000" channel="655b5d865812e80008843bd1">
+    <title>Amanece En Edimburgo</title>
+    <episode-num system="original-air-date">20130101000000 +0000</episode-num>
+    <desc>Basada en la exitosa obra del mismo nombre con música del grupo pop-folk, "The Proclaimers", cuenta la historia de Davy y Ally, que han de adaptarse de nuevo a vivir en  Edimburgo tras su  paso por la guerra en Afganistán.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f4e17f7fa72a5001a5fa1f0/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130101</date>
+    <series-id system="pluto">5f4e17f6fa72a5001a5fa1e8</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261215210427 +0000" stop="20261215233527 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Un asunto real</title>
+    <episode-num system="original-air-date">20130301000000 +0000</episode-num>
+    <desc>Osamu y su hijo encuentran a una niña en la calle, aterida de frío. A pesar de sobrevivir con dificultades gracias a pequeños robos, la familia es feliz, hasta que un incidente imprevisto revela un secreto que pone a prueba los lazos que les unen.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0435428f1d30013ed3465/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130301</date>
+    <series-id system="pluto">60d0435328f1d30013ed345f</series-id>
+    <category>Movie</category>
+    <category>Romance</category>
+  </programme>
+  <programme start="20261215233527 +0000" stop="20261216015927 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>La señorita Julia</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
   <programme start="20261215203736 +0000" stop="20261215225602 +0000" channel="Sony One Hits Comedia">
     <title>Hitch: Especialista en ligues</title>
     <desc>En esta sofisticada comedia romántica Alex "Hitch" Hitchens (Will Smith) es un legendario (y deliberadamente anónimo) "doctor de citas", que cobra por ayudar a muchos hombres a seducir a las mujeres de sus sueños. Mientras está aconsejando a Albert (Kevin James), un contador sumiso enamorado de la famosa y glamourosa Allegra Cole (la supermodelo Amber Valleta), Hitch encuentra a una rival de su mismo nivel: la fabulosa e ingeniosa Sara Melas (Eva Mendes), una columnista del corazón que sigue todos los movimientos de Allegra. Convertido en un gran soltero profesional, Hitch se enamora extravagantemente de Sara, una reportera cuya mayor primicia podría ser desenmascarar al doctor de citas más famoso de Manhattan.</desc>
@@ -155816,17 +155941,6 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Movie</category>
     <category>Action</category>
     <category>Adventure</category>
-  </programme>
-  <programme start="20261215162659 +0000" stop="20261215182559 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Decisión final</title>
-    <episode-num system="original-air-date">20140411000000 +0000</episode-num>
-    <desc>El día del sorteo de la NFL, el director general Sonny Weaver (Costner) tiene la oportunidad de salvar el fútbol americano en Cleveland al negociar la primera selección.</desc>
-    <icon src="https://images.pluto.tv/episodes/68beec288eef10068fe10ae1/poster_1769192283295.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20140411</date>
-    <series-id system="pluto">68beec268eef10068fe10ac1</series-id>
-    <category>Drama</category>
-    <category>Inspirational Drama</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261215152738 +0000" stop="20261215171538 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Dance-Off</title>
