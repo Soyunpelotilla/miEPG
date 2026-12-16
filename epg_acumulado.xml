@@ -2557,7 +2557,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216150000 +0100" stop="20261216163000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Programa 55 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 55</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -2612,7 +2612,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216210000 +0100" stop="20261216223000 +0100" channel="DAZN LaLiga">
-    <title>Programa 55 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 55</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -3065,7 +3065,7 @@
 	</programme>
 	<programme start="20261216223000 +0100" stop="20261216230900 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -3077,7 +3077,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.6/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216230900 +0100" stop="20261217002000 +0100" channel="Movistar Plus">
@@ -3371,7 +3371,7 @@
 	</programme>
 	<programme start="20261217171000 +0100" stop="20261217174600 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -3383,7 +3383,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.6/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217174600 +0100" stop="20261217183100 +0100" channel="Movistar Plus">
@@ -3984,7 +3984,7 @@
 	<programme start="20261217084500 +0100" stop="20261217091500 +0100" channel="M+ Vamos">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -5609,11 +5609,10 @@
 		</rating>
 	</programme>
 	<programme start="20261217190000 +0100" stop="20261217203500 +0100" channel="M+ Deportes">
-    <title>NCAA T26/27 · Temporada Regular: Alabama - South Florida</title>
+    <title>NCAA T26/27 · Temporada Regular: LIU - Louisville</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Arranca la NCAA, la competición que nos hace disfrutar del mejor baloncesto universitario del mundo. 68 equipos luchan por llegar a la gran final de esta 80ª edición, donde North Carolina defiende título.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/M2731641H4442934" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -5880,7 +5879,7 @@
 	<programme start="20261216213000 +0100" stop="20261216220000 +0100" channel="M+ Golf">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -5915,7 +5914,7 @@
 	<programme start="20261217080000 +0100" stop="20261217083000 +0100" channel="M+ Golf">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -5987,7 +5986,7 @@
 	<programme start="20261217140000 +0100" stop="20261217143000 +0100" channel="M+ Golf">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -6086,7 +6085,7 @@
 	<programme start="20261217205000 +0100" stop="20261217212000 +0100" channel="M+ Golf">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -6458,7 +6457,7 @@
 	</programme>
 	<programme start="20261216130000 +0100" stop="20261216135500 +0100" channel="DAZN 1">
     <title>MotoGP - GP de los Países Bajos T2026 · Carrera Moto3</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El mítico TT Circuit Assen se prepara para vibrar del 26 al 28 de junio con el GP de los Países Bajos de MotoGP. Una de las citas más icónicas y esperadas del calendario que promete máxima adrenalina y batallas épicas sobre la emblemática pista.
 · País: Países Bajos</desc>
     <category>Deportes, Motociclismo</category>
@@ -6466,13 +6465,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216135500 +0100" stop="20261216145500 +0100" channel="DAZN 1">
     <title>MotoGP - GP de los Países Bajos T2026 · Carrera Moto2</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El mítico TT Circuit Assen se prepara para vibrar del 26 al 28 de junio con el GP de los Países Bajos de MotoGP. Una de las citas más icónicas y esperadas del calendario que promete máxima adrenalina y batallas épicas sobre la emblemática pista.
 · País: Países Bajos</desc>
     <category>Deportes, Motociclismo</category>
@@ -6480,13 +6476,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216145500 +0100" stop="20261216161200 +0100" channel="DAZN 1">
     <title>MotoGP - GP de los Países Bajos T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★5.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El mítico TT Circuit Assen se prepara para vibrar del 26 al 28 de junio con el GP de los Países Bajos de MotoGP. Una de las citas más icónicas y esperadas del calendario que promete máxima adrenalina y batallas épicas sobre la emblemática pista.
 · País: Países Bajos</desc>
     <category>Deportes, Motociclismo</category>
@@ -6494,9 +6487,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216161200 +0100" stop="20261216181700 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 15: Manchester City - Chelsea</title>
@@ -7404,8 +7394,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216140000 +0100" stop="20261216180000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7413,9 +7403,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216180000 +0100" stop="20261216183000 +0100" channel="Eurosport 1">
     <title>T100 Triathlon World Tour Magazine T2026 · Doha - Prueba F</title>
@@ -7449,8 +7436,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216193000 +0100" stop="20261216200000 +0100" channel="Eurosport 1">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7458,13 +7445,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216200000 +0100" stop="20261217000000 +0100" channel="Eurosport 1">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7472,9 +7456,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217000000 +0100" stop="20261217013000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí de fondo M - Davos T26/27 · Esprín estilo libre - Finales</title>
@@ -7499,8 +7480,8 @@
 		</rating>
 	</programme>
 	<programme start="20261217030000 +0100" stop="20261217050000 +0100" channel="Eurosport 1">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7508,9 +7489,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217050000 +0100" stop="20261217060000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
@@ -7546,8 +7524,8 @@
 		</rating>
 	</programme>
 	<programme start="20261217083000 +0100" stop="20261217094500 +0100" channel="Eurosport 1">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7555,9 +7533,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217094500 +0100" stop="20261217101500 +0100" channel="Eurosport 1">
     <title>T100 Triathlon World Tour Magazine T2026 · Doha - Prueba F</title>
@@ -7927,8 +7902,8 @@
 		</rating>
 	</programme>
 	<programme start="20261217013000 +0100" stop="20261217030000 +0100" channel="Eurosport 2">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7936,9 +7911,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217030000 +0100" stop="20261217040000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí de fondo M - Davos T26/27 · Esprín estilo libre - Finales</title>
@@ -7963,8 +7935,8 @@
 		</rating>
 	</programme>
 	<programme start="20261217050000 +0100" stop="20261217080000 +0100" channel="Eurosport 2">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -7972,9 +7944,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217080000 +0100" stop="20261217090000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
@@ -7999,8 +7968,8 @@
 		</rating>
 	</programme>
 	<programme start="20261217100000 +0100" stop="20261217123000 +0100" channel="Eurosport 2">
-    <title>Día 3 - 2ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Abierto de Escocia de snooker T26/27 · Día 3 - 2ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -8008,9 +7977,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217123000 +0100" stop="20261217125500 +0100" channel="Eurosport 2">
     <title>Copa del mundo de biatlón F - Le Grand Bornand T26/27 · Salida en masa (12,5km)</title>
@@ -11124,7 +11090,7 @@
 			<value>5.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216120000 +0100" stop="20261216134000 +0100" channel="La 2">
+	<programme start="20261216120000 +0100" stop="20261216133800 +0100" channel="La 2">
     <title>California</title>
     <sub-title>1977 | ⑦ | ★6.2/10</sub-title>
     <desc>(Cine,Oeste) La Guerra de Secesión norteamericana ha acabado y el soldado de la Unión, Michael 'California' Random, viaja con un compañero a Missouri. Son tiempos de caos y desorden.
@@ -11144,7 +11110,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216134000 +0100" stop="20261216143500 +0100" channel="La 2">
+	<programme start="20261216133800 +0100" stop="20261216143500 +0100" channel="La 2">
     <title>El cazador T8 E165</title>
     <sub-title>2023 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
@@ -11880,7 +11846,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216085500 +0100" stop="20261216132000 +0100" channel="Antena 3">
+	<programme start="20261216085500 +0100" stop="20261216132400 +0100" channel="Antena 3">
     <title>Espejo Público T21 E4920</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Magacín) Magacín matinal con información de actualidad y reportajes de sociedad.
@@ -11891,7 +11857,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261216132000 +0100" stop="20261216134500 +0100" channel="Antena 3">
+	<programme start="20261216132400 +0100" stop="20261216135200 +0100" channel="Antena 3">
     <title>Cocina abierta de Karlos Arguiñano T16 E3235</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Ocio y Aficiones,Cocina) El famoso cocinero Karlos Arguiñano abre las puertas de su cocina. Por el programa pasan conocidos colaboradores como Eva Arguiñano, Martín Berasategui, Ainhoa Sánchez y Joseba Arguiñano, entre otros.
@@ -11902,7 +11868,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261216134500 +0100" stop="20261216150000 +0100" channel="Antena 3">
+	<programme start="20261216135200 +0100" stop="20261216145700 +0100" channel="Antena 3">
     <title>La ruleta de la suerte T2026 E4844</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso en el que los participantes hacen girar una ruleta para obtener premios.
@@ -11913,7 +11879,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261216150000 +0100" stop="20261216153000 +0100" channel="Antena 3">
+	<programme start="20261216145700 +0100" stop="20261216153000 +0100" channel="Antena 3">
     <title>Antena 3 Noticias 1</title>
     <sub-title>★6.6/10</sub-title>
     <desc>(Información,Informativo) Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.
@@ -12315,7 +12281,7 @@
 	<programme start="20261217230000 +0100" stop="20261218001000 +0100" channel="Antena 3">
     <title>Entre Tierras T2 E8</title>
     <sub-title>2026 | ⑫</sub-title>
-    <desc>(Series,Drama) Dos décadas después de perder a Manuel, María lucha por mantener la tierra de los Cervantes mientras enfrenta los desafíos del cambio y la resistencia.
+    <desc>(Series,Drama) María reúne los ahorros de los campesinos para recuperar las tierras, pero una traición interna hace peligrar su plan. La violencia de Miguel estalla: arruina la cosecha de Manuela y ejecuta una venganza cruel que enfrenta a los hermanos Varela.
 · País: España
 · Dirección: María Togores.
 · Reparto: Megan Montaner, Sergio María, Eduard Alejandre, Joserra Leza.
@@ -12330,7 +12296,7 @@
 	<programme start="20261218001000 +0100" stop="20261218012000 +0100" channel="Antena 3">
     <title>Entre Tierras T2 E9</title>
     <sub-title>2026 | ⑫</sub-title>
-    <desc>(Series,Drama) Dos décadas después de perder a Manuel, María lucha por mantener la tierra de los Cervantes mientras enfrenta los desafíos del cambio y la resistencia.
+    <desc>(Series,Drama) María se separa de Toscano justo cuando la atracción entre ambos parecía inevitable.
 · País: España
 · Dirección: María Togores.
 · Reparto: Megan Montaner, Sergio María, Eduard Alejandre, Joserra Leza.
@@ -12439,7 +12405,7 @@
 	</programme>
 	<programme start="20261216095400 +0100" stop="20261216140000 +0100" channel="Cuatro">
     <title>En boca de todos T8 E97</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Información,Política) Programa diario de actualidad que acerca a los espectadores las noticias principales.
 · País: España</desc>
     <category>Información, Política</category>
@@ -12447,8 +12413,11 @@
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261216140000 +0100" stop="20261216145000 +0100" channel="Cuatro">
+	<programme start="20261216140000 +0100" stop="20261216145300 +0100" channel="Cuatro">
     <title>Noticias Cuatro mediodía</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Alba Lago repasa cada sobremesa las últimas noticias que marcan la actualidad informativa mundial. Un análisis con rigor de toda la realidad política, social y cultural.
@@ -12460,7 +12429,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216145000 +0100" stop="20261216151500 +0100" channel="Cuatro">
+	<programme start="20261216145300 +0100" stop="20261216151500 +0100" channel="Cuatro">
     <title>ElDesmarque de Cuatro mediodía. Lunes a viernes</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Espacio que analiza los temas más relevantes de la actualidad futbolística y de otros deportes. Además, "El Desmarque de Cuatro" ofrece imágenes curiosas del universo deportivo.
@@ -12687,10 +12656,11 @@
     <desc>(Series,Policíaca) Serie que muestra las vivencias de una brigada especial de carreteras.
 · País: Alemania
 · Dirección: Christian Paschmann.
-· Reparto: Gizem Emre, Oskar Belton, Patrick Kalupa, Christopher Patten, Alexander Hänisch, Thomas Heuser, Rahel Schaber, Paul Schneider, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.
-· Guion: Suki M Roessel, Andreas Knop, Sabine Leipert.
-· Productora: Nico Grein, Stefan Weidenbacher, Heiko Schmidt, RTL, Action Concept GmbH.</desc>
+· Reparto: Gizem Emre, Oskar Belton, Patrick Kalupa, Christopher Patten, Pia Stutzenstein, Alexander Hänisch, Erdoğan Atalay, Thomas Heuser, Rahel Schaber, Nikolay Sidorenko, Paul Schneider, Nicolas Wolf, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.
+· Guion: Suki M Roessel, Sabrina Roessel, Andreas Knop, Sabine Leipert.
+· Productora: Nico Grein, Stefan Weidenbacher, Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.</desc>
     <category>Series, Policíaca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MC4F1963988" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -12705,9 +12675,10 @@
 · País: Alemania
 · Dirección: Christian Paschmann.
 · Reparto: Folker Banik, Christopher Patten, Pia Stutzenstein, Julia Grafflage, Katrin Wolter, Erdoğan Atalay, Brigitte Zeh, Laurenz Laufenberg, Johanna Hens, Yasmina Djaballah, René Steinke, Erdogan Atalay, Charlotte Schwab, Gottfried Vollmer.
-· Guion: Suki M Roessel, Sabine Leipert.
-· Productora: Stefan Weidenbacher, Polyphon Film GmbH, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.</desc>
+· Guion: Suki M Roessel, Sabine Leipert, Sabrina Roessel.
+· Productora: Nico Grein, Stefan Weidenbacher, Polyphon Film GmbH, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.</desc>
     <category>Series, Policíaca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MC4F1965094" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -12859,7 +12830,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261216085900 +0100" stop="20261216120000 +0100" channel="Telecinco">
+	<programme start="20261216085900 +0100" stop="20261216120100 +0100" channel="Telecinco">
     <title>El programa de Ana Rosa T23 E77</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín matutino presentado por Ana Rosa Quintana, con colaboración de Joaquín Prat. Consta de diferentes secciones donde contertulianos hablan sobre temas de política, sociedad, corazón, y actualidad.
@@ -12870,7 +12841,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261216120000 +0100" stop="20261216134500 +0100" channel="Telecinco">
+	<programme start="20261216120100 +0100" stop="20261216134500 +0100" channel="Telecinco">
     <title>El tiempo justo T3 E37</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín presentado por Joaquín Prat que desarrolla cada noticia en tres fases.
@@ -12881,7 +12852,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261216134500 +0100" stop="20261216150000 +0100" channel="Telecinco">
+	<programme start="20261216134500 +0100" stop="20261216145600 +0100" channel="Telecinco">
     <title>Vamos a ver T6 E76</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Patricia Pardo presenta 'Vamos a ver', un magazine de actualidad que centra su atención en los grandes temas de interés social y en la última hora del mundo del corazón, con entrevistas, reportajes de investigación y conexiones en directo.
@@ -12892,7 +12863,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261216150000 +0100" stop="20261216153000 +0100" channel="Telecinco">
+	<programme start="20261216145600 +0100" stop="20261216153000 +0100" channel="Telecinco">
     <title>Informativos Telecinco</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.
@@ -13358,7 +13329,7 @@
 	</programme>
 	<programme start="20261216090300 +0100" stop="20261216110000 +0100" channel="La Sexta">
     <title>Aruser@s T9 E1772</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★10.0/10</sub-title>
     <desc>(Información,Informativo) Formato de entretenimiento en directo que estará pegado a la actualidad con el que Arús y su equipo de colaboradores pretenden que los espectadores afronten el día informados, con optimismo y sentido del humor.
 · País: España</desc>
     <category>Información, Informativo</category>
@@ -13366,8 +13337,11 @@
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261216110000 +0100" stop="20261216142000 +0100" channel="La Sexta">
+	<programme start="20261216110000 +0100" stop="20261216142500 +0100" channel="La Sexta">
     <title>Al rojo vivo T17 E3998</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Entrevista) Antonio García Ferreras presenta este espacio de debate sobre la actualidad, fundamentalmente política, y lejos de una línea editorial conservadora. Analistas, periodistas y expertos buscarán las claves de las noticias de cada día.
@@ -13378,7 +13352,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261216142000 +0100" stop="20261216151000 +0100" channel="La Sexta">
+	<programme start="20261216142500 +0100" stop="20261216151000 +0100" channel="La Sexta">
     <title>laSexta Noticias</title>
     <sub-title>2018 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias que han ocurrido a lo largo de la jornada con un tono social y cercano a la calle. Helena Resano es la encargada de presentar este espacio de actualidad.
@@ -15912,7 +15886,6 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICT869647" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -15929,7 +15902,6 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF869648" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -15946,7 +15918,6 @@
 · Reparto: José Luis Gil, Jordi Sánchez, Cristina Castaño, Macarena Gómez, Eduardo Gómez, Eva Isanta, Vanesa Romero, Pablo Chiapella, Antonio Pagudo, Isabel Ordaz, María Adánez, Antonia San Juan.
 · Productora: Miramón Mendi S.A.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF1127206" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -15963,7 +15934,7 @@
 · Reparto: José Luis Gil, Jordi Sánchez, Cristina Castaño, Macarena Gómez, Eduardo Gómez, Eva Isanta, Vanesa Romero, Pablo Chiapella, Antonio Pagudo, Isabel Ordaz, María Adánez, Antonia San Juan.
 · Productora: Miramón Mendi S.A.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF1127207" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICT1127207" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -16605,7 +16576,7 @@
 	</programme>
 	<programme start="20261216094300 +0100" stop="20261216095400 +0100" channel="Boing">
     <title>Looney Tunes Cartoons</title>
-    <sub-title>2019 | TP | ★6.4/10</sub-title>
+    <sub-title>2019 | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) El Pato Lucas y Porky buscan tesoros en la jungla; Marvin el marciano aterriza en un nuevo planeta para conquistarlo; Bugs Bunny investiga un castillo encantado y Piolín patina sobre el hielo mientras Silvestre intenta alcanzarle, entre otras.
 · País: Estados Unidos
 · Dirección: David Gemmill.
@@ -16614,16 +16585,13 @@
 · Productora: Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF1908286" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216095400 +0100" stop="20261216100600 +0100" channel="Boing">
     <title>Looney Tunes Cartoons</title>
-    <sub-title>2019 | TP | ★6.4/10</sub-title>
+    <sub-title>2019 | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) El Pato Lucas y Porky buscan tesoros en la jungla; Marvin el marciano aterriza en un nuevo planeta para conquistarlo; Bugs Bunny investiga un castillo encantado y Piolín patina sobre el hielo mientras Silvestre intenta alcanzarle, entre otras.
 · País: Estados Unidos
 · Dirección: David Gemmill.
@@ -16632,9 +16600,6 @@
 · Productora: Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF1908286" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
 		</star-rating>
@@ -16689,9 +16654,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -16707,9 +16672,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -16725,9 +16690,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -16947,7 +16912,7 @@
 	</programme>
 	<programme start="20261216124300 +0100" stop="20261216125000 +0100" channel="Boing">
     <title>Looney Tunes Cartoons</title>
-    <sub-title>2019 | TP | ★6.4/10</sub-title>
+    <sub-title>2019 | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) El Pato Lucas y Porky buscan tesoros en la jungla; Marvin el marciano aterriza en un nuevo planeta para conquistarlo; Bugs Bunny investiga un castillo encantado y Piolín patina sobre el hielo mientras Silvestre intenta alcanzarle, entre otras.
 · País: Estados Unidos
 · Dirección: David Gemmill.
@@ -16956,9 +16921,6 @@
 · Productora: Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF1908286" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
 		</star-rating>
@@ -17545,7 +17507,7 @@
 	</programme>
 	<programme start="20261216234100 +0100" stop="20261217000600 +0100" channel="Boing">
     <title>Las macabras aventuras de Billy y Mandy</title>
-    <sub-title>2001 | ⑦ | ★6.0/10</sub-title>
+    <sub-title>2001 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Dibujos animados) Veremos Demonio con carne, Las macabras aventuras de Billy y Mandy, o las surrealistas aventuras de Héctor y su oso Kanastov.
 · País: Estados Unidos
 · Dirección: John McIntyre, Kris Sherwood, Robert Alvarez, Juli Murphy, Matt Engstrom, Gordon Kent.
@@ -17554,7 +17516,7 @@
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF286452" />
 		<rating system="ES">
-			<value>7</value>
+			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
@@ -17600,7 +17562,7 @@
     <desc>(Infantil,Dibujos animados) Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.
 · País: Estados Unidos
 · Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail, Marv Wolfman, George Perez, Arnold Drake.
-· Reparto: Tara Strong, Hynden Walch.
+· Reparto: Tara Strong, Hynden Walch, Destiny Ochoa, Alexander Polinsky, Scott O'Brien, Lexi Sexton.
 · Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jeff Prezenkowski, Jacquie Menville, Steve Borst, Christopher J. Gentile, Rob Kutner.
 · Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan, Glen Murakami, Peter Rida Michail, DC Entertainment, Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
@@ -17618,7 +17580,7 @@
     <desc>(Infantil,Dibujos animados) Robin, Ciborg, Chico Bestia, Starfire y Raven luchan contra el crimen en Jump City.
 · País: Estados Unidos
 · Dirección: James Krenzke, Ken McIntyre, Dave Stone, Luke Cormican, Careen Ingle, Peter Rida Michail, Marv Wolfman, George Perez, Arnold Drake.
-· Reparto: Tara Strong, Hynden Walch.
+· Reparto: Tara Strong, Hynden Walch, Destiny Ochoa, Alexander Polinsky, Scott O'Brien, Lexi Sexton.
 · Guion: Ben Gruber, Charley Feldman, Brady Klosterman, Jeff Prezenkowski, Jacquie Menville, Steve Borst, Christopher J. Gentile, Rob Kutner.
 · Productora: Sam Register, Cartoon Network Studios, Luke Cormican, Michael Jelenic, Aaron Horvath, Peggy Regan, Glen Murakami, Peter Rida Michail, DC Entertainment, Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
@@ -18227,7 +18189,7 @@
 	</programme>
 	<programme start="20261217093500 +0100" stop="20261217094500 +0100" channel="Boing">
     <title>Looney Tunes Cartoons</title>
-    <sub-title>2019 | TP | ★6.4/10</sub-title>
+    <sub-title>2019 | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) El Pato Lucas y Porky buscan tesoros en la jungla; Marvin el marciano aterriza en un nuevo planeta para conquistarlo; Bugs Bunny investiga un castillo encantado y Piolín patina sobre el hielo mientras Silvestre intenta alcanzarle, entre otras.
 · País: Estados Unidos
 · Dirección: David Gemmill.
@@ -18236,16 +18198,13 @@
 · Productora: Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF1908286" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217094500 +0100" stop="20261217100000 +0100" channel="Boing">
     <title>Looney Tunes Cartoons</title>
-    <sub-title>2019 | TP | ★6.4/10</sub-title>
+    <sub-title>2019 | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) El Pato Lucas y Porky buscan tesoros en la jungla; Marvin el marciano aterriza en un nuevo planeta para conquistarlo; Bugs Bunny investiga un castillo encantado y Piolín patina sobre el hielo mientras Silvestre intenta alcanzarle, entre otras.
 · País: Estados Unidos
 · Dirección: David Gemmill.
@@ -18254,9 +18213,6 @@
 · Productora: Warner Bros. Animation.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF1908286" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
 		</star-rating>
@@ -18266,9 +18222,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -18284,9 +18240,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -18302,9 +18258,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -18320,9 +18276,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -18338,9 +18294,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -18356,9 +18312,9 @@
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Cuando el guardabosques deja su cabaña cada fin de semana, el oso Grizzy se cuela en ella.
 · País: Francia
-· Dirección: Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
+· Dirección: Victor Moulin, Victor-Emmanuel Moulin, Célestine Plays, Idriss Benseghir, Corentin Lecourt, Cédric Lachenaud.
 · Reparto: Pierre Alain De Garrigues, Josselin Charier, Ben Bocquelet.
-· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Célestine Plays.
+· Guion: Cédric Lachenaud, Victor-Emmanuel Moulin, Corentin Lecourt, Célestine Plays.
 · Productora: Josselin Charier, Antoine Rodelet, Studio Hari.</desc>
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF3057396" />
@@ -19098,7 +19054,7 @@
 	</programme>
 	<programme start="20261217234500 +0100" stop="20261218000500 +0100" channel="Boing">
     <title>Las macabras aventuras de Billy y Mandy</title>
-    <sub-title>2001 | ⑦ | ★6.0/10</sub-title>
+    <sub-title>2001 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Dibujos animados) Veremos Demonio con carne, Las macabras aventuras de Billy y Mandy, o las surrealistas aventuras de Héctor y su oso Kanastov.
 · País: Estados Unidos
 · Dirección: John McIntyre, Kris Sherwood, Robert Alvarez, Juli Murphy, Matt Engstrom, Gordon Kent.
@@ -19107,7 +19063,7 @@
     <category>Infantil, Dibujos animados</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBOINGF286452" />
 		<rating system="ES">
-			<value>7</value>
+			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
@@ -19319,7 +19275,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216142000 +0100" stop="20261216150000 +0100" channel="Teledeporte">
-    <title>DIRECTO Miércoles 16 diciembre T2026 · Estadio 2.0</title>
+    <title>Estadio 2.0 T2026 · Miércoles 16 diciembre</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) TDP reinventa uno de los clásicos de TVE. Este contenedor incluye resúmenes de los acontecimientos deportivos más relevantes de la semana, retransmisiones en directo o grabadas, y entrevistas. En este espacio tienen cabida todos los deportes.
 · País: España</desc>
@@ -19375,7 +19331,7 @@
 	</programme>
 	<programme start="20261216155300 +0100" stop="20261216160000 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -19383,9 +19339,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216160000 +0100" stop="20261216165500 +0100" channel="Teledeporte">
     <title>El pebetero T2026 · Lunes 14 diciembre</title>
@@ -19457,7 +19410,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261216225500 +0100" stop="20261217003000 +0100" channel="Teledeporte">
-    <title>Miércoles 16 diciembre T26/27 · Estudio Estadio Copa Del Rey</title>
+    <title>DIRECTO Miércoles 16 diciembre T26/27 · Estudio Estadio Copa Del Rey</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a todo lo acontecido durante los encuentros de la Copa del Rey.
 · País: España</desc>
@@ -19502,7 +19455,7 @@
 	</programme>
 	<programme start="20261217005300 +0100" stop="20261217010000 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -19510,9 +19463,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217010000 +0100" stop="20261217024000 +0100" channel="Teledeporte">
     <title>Basketball Champions League T26/27 · Jornada 5: Baskets Bonn - Joventut</title>
@@ -19809,7 +19759,7 @@
 	</programme>
 	<programme start="20261217170000 +0100" stop="20261217171000 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -19817,9 +19767,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217171000 +0100" stop="20261217172000 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Cartagena - Sevilla</title>
@@ -19846,7 +19793,8 @@
 	<programme start="20261217175500 +0100" stop="20261217194000 +0100" channel="Teledeporte">
     <title>DIRECTO España - Bélgica T26/27 · Hockey Pro League F</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Hockey hierba) La Hockey Pro League reúne a las nueve mejores selecciones del mundo.</desc>
+    <desc>(Deportes,Hockey hierba) La Hockey Pro League reúne a las nueve mejores selecciones del mundo.
+· País: España</desc>
     <category>Deportes, Hockey hierba</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4479804" />
 		<rating system="ES">
@@ -19880,7 +19828,7 @@
 	</programme>
 	<programme start="20261217195300 +0100" stop="20261217200000 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -19888,9 +19836,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217200000 +0100" stop="20261217200600 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Cartagena - Sevilla</title>
@@ -19937,9 +19882,10 @@
 		</rating>
 	</programme>
 	<programme start="20261217202500 +0100" stop="20261217221000 +0100" channel="Teledeporte">
-    <title>Hockey Pro League M T26/27 · España - Bélgica</title>
+    <title>España - Bélgica T26/27 · Hockey Pro League M</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Hockey hierba) La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.</desc>
+    <desc>(Deportes,Hockey hierba) La campaña 26/27 se celebra del 8 de diciembre al 27 de junio.
+· País: España</desc>
     <category>Deportes, Hockey hierba</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4477051" />
 		<rating system="ES">
@@ -19974,7 +19920,7 @@
 	</programme>
 	<programme start="20261217222300 +0100" stop="20261217223000 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Antequera - Villarreal</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -19982,9 +19928,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217223000 +0100" stop="20261217223800 +0100" channel="Teledeporte">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: Cartagena - Sevilla</title>
@@ -20101,7 +20044,7 @@
 	</programme>
 	<programme start="20261216133000 +0100" stop="20261216143000 +0100" channel="Replay">
     <title>Campeonato de España de Superbike T2026 · Estoril SBK</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) La Real Federación Motociclista Española organiza este campeonato de España de Superbike, una excelente cantera para los pilotos que quieren dar el salto al Mundial de motociclismo.
 · País: España</desc>
     <category>Deportes, Motor</category>
@@ -20109,13 +20052,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216143000 +0100" stop="20261216153000 +0100" channel="Replay">
     <title>Campeonato de España de Superbike T2026 · Motorland - SBK</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) La Real Federación Motociclista Española organiza este campeonato de España de Superbike, una excelente cantera para los pilotos que quieren dar el salto al Mundial de motociclismo.
 · País: España</desc>
     <category>Deportes, Motor</category>
@@ -20123,13 +20063,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216153000 +0100" stop="20261216161500 +0100" channel="Replay">
     <title>ESPN Combates históricos T1 · 2005 Vinny Pazienza vs Dana Rosenblatt</title>
-    <sub-title>2025 | ⑱ | ★6.0/10</sub-title>
+    <sub-title>2025 | ⑱ | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) ESPN Combates históricos.
 · País: Estados Unidos</desc>
     <category>Deportes, Programa deportes</category>
@@ -20138,7 +20075,7 @@
 			<value>18</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216161500 +0100" stop="20261216170000 +0100" channel="Replay">
@@ -25999,7 +25936,6 @@
 · Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.
 · Productora: 20th Century Fox Television.</desc>
     <category>Series, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIT1176989" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -26015,7 +25951,6 @@
 · Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.
 · Productora: 20th Century Fox Television.</desc>
     <category>Series, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1176990" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -26031,7 +25966,6 @@
 · Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.
 · Productora: 20th Century Fox Television.</desc>
     <category>Series, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1176991" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -26102,7 +26036,7 @@
 · Reparto: Monica Raymund, Jesse Spencer, Lauren German, Taylor Kinney, Yuri Sardarov, Charlie Barnett.
 · Productora: Universal Television, Wolf Films.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1466343" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIT1466343" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -26715,10 +26649,10 @@
     <desc>(Series,Acción) El 118 responde a una serie de llamadas que tratan con los padres y sus hijos. Chimney y Maddie se adaptan a la vida con su recién nacido. Hen y Karen están emocionalmente destrozados mientras Nia se reúne con su madre natal.
 · País: Estados Unidos
 · Dirección: David Grossman.
-· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Jonelle Allen, Hudson West, Aisha Hinds, Gloria Votsis, Marsha Warfield, Rockmond Dunbar, Bryan Safi, Billy Breed, Judy Kain, Debra Christofferson, Freda Foh Shen, Susan Song, Jennifer Love Hewitt, Dalila Ali Rajah, Cullen Douglas.
+· Reparto: Angela Bassett, Peter Krause, Oliver Stark, Jonelle Allen, Hudson West, Aisha Hinds.
 · Guion: Tim Minear, Lyndsey Beaulieu, Stacey R Rose, Nadia Abass-Madden, Taylor Wong.
 · Música: Todd Haberman, Mac Quayle.
-· Productora: Ryan Murphy Productions, 20th Century Fox Television, John J. Gray, Reamworks, Brad Falchuk Teley-Vision, Ethan Wellin, Oliver Stark.</desc>
+· Productora: Ryan Murphy Productions, 20th Century Fox Television, John J. Gray, Reamworks, Brad Falchuk Teley-Vision, Alexis Martin Woodall.</desc>
     <category>Series, Acción</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1884417" />
 		<rating system="ES">
@@ -28582,7 +28516,6 @@
 · Guion: Gary Glasberg.
 · Productora: CBS Television Studios, Wings Productions, When Pigs Fly Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1275287" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28600,7 +28533,6 @@
 · Guion: Gary Glasberg.
 · Productora: CBS Television Studios, Wings Productions, When Pigs Fly Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1289653" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28618,7 +28550,6 @@
 · Guion: Gary Glasberg.
 · Productora: CBS Television Studios, Wings Productions, When Pigs Fly Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1289654" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28636,7 +28567,6 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1454708" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28654,7 +28584,6 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1454709" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28672,7 +28601,6 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1454710" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28690,7 +28618,7 @@
 · Música: Jay Ferguson.
 · Productora: CBS Television Studios.</desc>
     <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1454711" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1454711" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -29307,7 +29235,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216061000 +0100" stop="20261216073000 +0100" channel="Be Mad">
+	<programme start="20261216061000 +0100" stop="20261216072900 +0100" channel="Be Mad">
     <title>Paradise city</title>
     <sub-title>2022 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Acción) Ryan Swan debe abrirse camino a través del mundo del crimen hawaiano para vengarse del capo que asesinó a su padre.
@@ -29325,7 +29253,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216073000 +0100" stop="20261216090300 +0100" channel="Be Mad">
+	<programme start="20261216072900 +0100" stop="20261216090200 +0100" channel="Be Mad">
     <title>Secuestrados</title>
     <sub-title>2021 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Acción) Mack trabaja en una central hidroeléctrica en una pequeña población de Georgia del Sur. Todo discurre con tranquilidad, hasta que un grupo de mercenarios liderados por Ron asaltan la instalación.
@@ -29343,7 +29271,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216090300 +0100" stop="20261216103600 +0100" channel="Be Mad">
+	<programme start="20261216090200 +0100" stop="20261216103500 +0100" channel="Be Mad">
     <title>Pacto de honor</title>
     <sub-title>1955 | TP | ★6.0/10</sub-title>
     <desc>(Cine,Oeste) Johnny está en buenas relaciones con el jefe indio Nube Roja. Su tribu puede entrar en guerra si los blancos descubren su oro.
@@ -29362,9 +29290,9 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216103600 +0100" stop="20261216124200 +0100" channel="Be Mad">
+	<programme start="20261216103500 +0100" stop="20261216124100 +0100" channel="Be Mad">
     <title>Camino de Oregón</title>
-    <sub-title>1967 | TP | ★6.2/10</sub-title>
+    <sub-title>1967 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Oeste) En 1843, comenzó un viaje épico desde Missouri hasta Oregón. Sólo los fuertes y los afortunados sobrevivieron.
 · País: Estados Unidos
 · Dirección: Andrew V. McLaglen.
@@ -29374,15 +29302,14 @@
 · Producción: Harold Hecht.
 · Productora: Harold Hecht Company, Harold Hecht, Harold Hecht Productions.</desc>
     <category>Cine, Oeste</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADT334314" />
 		<rating system="ES">
-			<value>TP</value>
+			<value>16</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216124200 +0100" stop="20261216155900 +0100" channel="Be Mad">
+	<programme start="20261216124100 +0100" stop="20261216155800 +0100" channel="Be Mad">
     <title>Horizontes de grandeza</title>
     <sub-title>1958 | TP | ★7.0/10</sub-title>
     <desc>(Cine,Oeste) Un antiguo capitán de Marina viaja a Arizona para casarse. Allí se ve envuelto en un viejo enfrentamiento entre 2 propietarios.
@@ -29394,7 +29321,7 @@
 · Producción: William Wyler.
 · Productora: Worldwide Productions, United Artists.</desc>
     <category>Cine, Oeste</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF387493" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADT387493" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -29402,7 +29329,7 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216155900 +0100" stop="20261216175800 +0100" channel="Be Mad">
+	<programme start="20261216155800 +0100" stop="20261216175700 +0100" channel="Be Mad">
     <title>Doc West</title>
     <sub-title>2009 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Minnesota West, un intrépido vaquero, llega a ER Holysand y, en una partida de póquer, ridiculiza a un grupo de malhechores de la villa. West pondrá a raya a los maleantes que andaban a sus anchas.
@@ -29420,7 +29347,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216175800 +0100" stop="20261216195800 +0100" channel="Be Mad">
+	<programme start="20261216175700 +0100" stop="20261216195800 +0100" channel="Be Mad">
     <title>Doc West: Part 2 (El más rápido)</title>
     <sub-title>2009 | TP | ★6.0/10</sub-title>
     <desc>(Cine,Drama) Un legendario forajido que juega al póquer, Triggerman, llega a la ciudad para participar en el torneo de juego más salvaje de este lado del Oeste.
@@ -29438,7 +29365,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216195800 +0100" stop="20261216220500 +0100" channel="Be Mad">
+	<programme start="20261216195800 +0100" stop="20261216220400 +0100" channel="Be Mad">
     <title>El tren de las 3:10</title>
     <sub-title>2007 | ⑯ | ★7.2/10</sub-title>
     <desc>(Cine,Oeste) Dan, un granjero con problemas económicos, presencia el robo de una diligencia. Cuando el ladrón es capturado, Dan acepta una buena suma de dinero por formar parte de la escolta que lleve al bandido a tomar un tren hacia Yuma, donde se celebra el juicio.
@@ -29458,7 +29385,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216220500 +0100" stop="20261216233600 +0100" channel="Be Mad">
+	<programme start="20261216220400 +0100" stop="20261216233600 +0100" channel="Be Mad">
     <title>Warbus II Afganistán · Warbus II Afganistan</title>
     <sub-title>1989 | ⑱ | ★6.4/10</sub-title>
     <desc>(Cine,Drama) Un grupo de soldados se encuentra atrapado en Afganistán. Su única esperanza de sobrevivir es subir a un autobús especialmente diseñado para ellos.
@@ -29550,7 +29477,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217050700 +0100" stop="20261217053500 +0100" channel="Be Mad">
+	<programme start="20261217050700 +0100" stop="20261217051200 +0100" channel="Be Mad">
     <title>CineMadMax T1 · Mad Max: Furia en la carretera</title>
     <sub-title>2023 | ⑯ | ★5.4/10</sub-title>
     <desc>(Cine,Programa de cine) Microespacio que dará a conocer diversos detalles y datos curiosos del título que Be Mad ofrezca a continuación.
@@ -29564,43 +29491,7 @@
 			<value>5.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217053500 +0100" stop="20261217071500 +0100" channel="Be Mad">
-    <title>Replicantes</title>
-    <sub-title>2023 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Cine,Ciencia ficción) Faye intenta reemplazar a su esposo recién fallecido, Evan, con un replicante, androide SIM. Aunque el replicante Evan parece un Evan humano en todos los sentidos, Faye no siente el mismo amor por él.
-· País: Canadá
-· Dirección: John Fortenberry, Leslie Libman, Bill Roe, Sylvain White, Steve Robin, Toa Fraser.
-· Reparto: Zarrin Darnell-Martin, El Perro, Elizabeth Banks, Fode Bangoura, Koari Noguchi, Keethan Krish.
-· Guion: Ryan Christopher Churchill.
-· Productora: Sammi Farber, Jack C Preston, Rich Goldberg, Vanessa Amodeo, Mark Gingras, Kyle Pak.</desc>
-    <category>Cine, Ciencia ficción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF3095096" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217071500 +0100" stop="20261217090000 +0100" channel="Be Mad">
-    <title>Corre o muere</title>
-    <sub-title>2024 | ⑯ | ★6.0/10</sub-title>
-    <desc>(Cine,Drama) Una chica con un pasado trágico se convierte en el objetivo de un asesino en serie. Ahora necesita reunir todas sus fuerzas para sobrevivir y escapar de él en medio del bosque.
-· País: Estados Unidos
-· Dirección: Michelle Schumacher.
-· Reparto: J.K. Simmons, Fernanda Urrejola, Allen Leech, Johanna Ciampa, Sean Manny Manraksa, Andy Taylor.
-· Guion: Carolyn Carpenter.
-· Productora: Rubber Tree Productions, Randle Schumacher.</desc>
-    <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF3906148" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217090000 +0100" stop="20261217120000 +0100" channel="Be Mad">
+	<programme start="20261217051200 +0100" stop="20261217074500 +0100" channel="Be Mad">
     <title>El último emperador</title>
     <sub-title>1987 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Drama) Pekín, 1908. El niño Pu Yi, de dos años de edad, es conducido a la Ciudad Prohibida, donde la anciana Emperatriz proclama al pequeño futuro Emperador de China.
@@ -29620,7 +29511,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217120000 +0100" stop="20261217134500 +0100" channel="Be Mad">
+	<programme start="20261217074500 +0100" stop="20261217092600 +0100" channel="Be Mad">
     <title>El ladrón de palabras</title>
     <sub-title>2012 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Drama) Un famoso escritor lee su nuevo libro ante una multitud de admiradores. Se trata de la historia de un novelista fracasado que encuentra un manuscrito. Decide publicarlo como suyo y consigue un gran éxito.
@@ -29638,7 +29529,27 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217134500 +0100" stop="20261217153000 +0100" channel="Be Mad">
+	<programme start="20261217092600 +0100" stop="20261217113500 +0100" channel="Be Mad">
+    <title>Sunchaser</title>
+    <sub-title>1996 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Cine,Drama) Un médico es secuestrado por uno de sus pacientes y ambos emprenden un viaje por el Oeste de los Estados Unidos.
+· País: Estados Unidos
+· Dirección: Michael Cimino.
+· Reparto: Elaine Kagan, Pam Morton, Linda M Duenas, Tony Epper, Gregory Scott Cummins, Douglas B Hall, Dan B Pastre, Jon Seda, Woody Harrelson, Anne Bancroft, Harry Carey Jr., Talisa Soto, Brooke Ashley, Andrea Roth, Matt Mulhern, Richard Bauer, Alexandra Tydings.
+· Guion: Charles Leavitt.
+· Música: Maurice Jarre.
+· Producción: Michael Cimino, Arnon Milchan, Larry Spiegel, Judy Goldstein, Joseph S Vecchio.
+· Productora: Regency Entertaintment, Arnon Milchan, Michael G. Nathanson, Joseph M Caracciolo, Warner Bros, Regency Enterprises, Monarchy Enterprises B.V.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF47938" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217113500 +0100" stop="20261217132600 +0100" channel="Be Mad">
     <title>Héroes del cielo</title>
     <sub-title>2005 | ⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Aventuras) Un avión desaparece durante una demostración aeronáutica y dos pilotos descubren que hay una trama terrorista por medio.
@@ -29658,7 +29569,27 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153000 +0100" stop="20261217173000 +0100" channel="Be Mad">
+	<programme start="20261217132600 +0100" stop="20261217154300 +0100" channel="Be Mad">
+    <title>Hombres de honor</title>
+    <sub-title>2000 | ⑫ | ★6.4/10</sub-title>
+    <desc>(Cine,Drama) Tras varios fracasos, el joven recluta afroamericano Carl Brashear consigue entrar en el cuerpo de buceadores de la Marina.
+· País: Estados Unidos
+· Dirección: George Tillman Jr..
+· Reparto: Robert De Niro, Cuba Gooding Jr., Dennis Troutman, Charlize Theron, Matt Dotson, Henry Harris.
+· Guion: Scott Marshall Smith.
+· Música: Mark Isham.
+· Producción: Bill Badalato, Robert Teitel.
+· Productora: State Street Pictures, Bill Badalato, Robert Teitel, Bill Cosby, Stan Robertson, Fox 2000 Pictures.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF246401" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217154300 +0100" stop="20261217174500 +0100" channel="Be Mad">
     <title>Kon-Tiki</title>
     <sub-title>2012 | ⑦ | ★6.6/10</sub-title>
     <desc>(Cine,Aventuras) En 1947, un explorador noruego cruzó el Pacífico en una balsa de madera para demostrar que los indígenas de Sudamérica anteriores a Colón podían haberlo cruzado para instalarse en la Polinesia.
@@ -29668,7 +29599,7 @@
 · Guion: Petter Skavlan, Allan Scott.
 · Música: Johan Söderqvist.
 · Producción: Jeremy Thomas, Aage Aaberge.
-· Productora: Alainée Kent, DCM Productions, Henrik Bergesen, Film i Väst, Recorded Picture Company (RPC), Roenbergfilm.</desc>
+· Productora: Stephan Mallmann, Alainée Kent, DCM Productions, Henrik Bergesen, Film i Väst, Recorded Picture Company (RPC).</desc>
     <category>Cine, Aventuras</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF1086693" />
 		<rating system="ES">
@@ -29678,7 +29609,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217173000 +0100" stop="20261217200000 +0100" channel="Be Mad">
+	<programme start="20261217174500 +0100" stop="20261217200200 +0100" channel="Be Mad">
     <title>Conan, el bárbaro</title>
     <sub-title>1982 | ⑯ | ★7.0/10</sub-title>
     <desc>(Cine,Fantástico) Conan es un corpulento guerrero que no cesará en su empeño de vengar la muerte de su familia, asesinada por una tribu enemiga.
@@ -29698,7 +29629,7 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217200000 +0100" stop="20261217220000 +0100" channel="Be Mad">
+	<programme start="20261217200200 +0100" stop="20261217220700 +0100" channel="Be Mad">
     <title>Un golpe sobrenatural</title>
     <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Acción) En el Moscú actual, un talentoso jugador reúne a un equipo de personas con poderes sobrenaturales para ganar a lo grande en un casino. Pero su objetivo tropezará con un rival mucho más fuerte.
@@ -29718,7 +29649,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217220000 +0100" stop="20261217235000 +0100" channel="Be Mad">
+	<programme start="20261217220700 +0100" stop="20261218000900 +0100" channel="Be Mad">
     <title>Jack el cazagigantes</title>
     <sub-title>2013 | ⑦ | ★6.6/10</sub-title>
     <desc>(Cine,Aventuras) Una milenaria guerra renace cuando Jack, un joven peón de labranza, abre involuntariamente un portal entre nuestro mundo y el de una temible raza de gigantes. Libres por primera vez en siglos, los gigantes buscan reclamar la tierra que perdieron una vez.
@@ -29737,7 +29668,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217235000 +0100" stop="20261218011500 +0100" channel="Be Mad">
+	<programme start="20261218000900 +0100" stop="20261218013300 +0100" channel="Be Mad">
     <title>Shoot 'Em Up</title>
     <sub-title>2007 | ⑱ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Al señor Smith, el hombre más amargado y duro del mundo, le confían la protección del ser más inocente: un niño recién nacido al que ha ayudado a nacer en medio de un tiroteo. A pesar de su constante irritación con el mundo, Smith acepta el compromiso.
@@ -29757,18 +29688,19 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218011500 +0100" stop="20261218033000 +0100" channel="Be Mad">
+	<programme start="20261218013300 +0100" stop="20261218034000 +0100" channel="Be Mad">
     <title>Ajuste de cuentas</title>
     <sub-title>2001 | ⑱ | ★6.0/10</sub-title>
     <desc>(Cine,Thriller) Cuatro jóvenes criados en el hampa de Nueva York deben hacerse cargo de un importante asunto en el salvaje Oeste.
 · País: Estados Unidos
 · Dirección: Brian Koppelman, David Levien.
-· Reparto: Vin Diesel, Dennis Hopper, Barry Pepper, George Buza, Joe Pingue, Kim Kopyl, Hayley Verlyn, Tony Nappo, Robert Hilton, Mélanie Thierry, Michelle Rodriguez, John Malkovich, Seth Green, Tom Noonan, Andrew Davoli.
+· Reparto: Vin Diesel, Dennis Hopper, Barry Pepper, George Buza, Joe Pingue, James Barrett, Michael A. Miranda, Kim Kopyl, Hayley Verlyn, Tony Nappo, Robert Hilton, Mélanie Thierry, Michelle Rodriguez, John Malkovich, Seth Green, Tom Noonan, Andrew Davoli.
 · Guion: Brian Koppelman, David Levien.
 · Música: Clint Mansell.
 · Producción: Brian Koppelman, Lawrence Bender, David Levien.
 · Productora: Michael De Luca, Stan Wlodkowski, Brian Witten, New Line Cinema, Lawrence Bender Productions.</desc>
     <category>Cine, Thriller</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF298628" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
@@ -39424,15 +39356,15 @@
 		</star-rating>
 	</programme>
 	<programme start="20261217010500 +0100" stop="20261217030500 +0100" channel="Real Madrid TV">
-    <title>Ciudad Real Madrid</title>
-    <sub-title>2026 | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Programa deportivo que incluye los partidos de la fábrica en directo y toda la actualidad del Real Madrid: Primer equipo, baloncesto y cantera. Con la última hora de la Liga española y las principales ligas internacionales.
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Real Madrid - Osasuna</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4386369" />
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4520497" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
 	</programme>
 	<programme start="20261217030500 +0100" stop="20261217050000 +0100" channel="Real Madrid TV">
     <title>UEFA Champions League T26/27 · Jornada 5: Real Madrid - PSV Eindhoven</title>
@@ -39467,52 +39399,189 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217080000 +0100" stop="20261217120000 +0100" channel="Real Madrid TV">
-    <title>Real Madrid TV</title>
-    <sub-title>2019 | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+	<programme start="20261217080000 +0100" stop="20261217081500 +0100" channel="Real Madrid TV">
+    <title>Aprende inglés con Vaughan en Realmadrid TV</title>
+    <sub-title>2018 | TP | ★6.0/10</sub-title>
+    <desc>(Cultural/Educativo,Programa cultural) Programa que ofrece a los espectadores la oportunidad de aprender inglés de la mano del profesor Richard Vaughan. El espacio pretende introducir al público de lleno en el idioma, tanto desde el punto de vista gramatical como desde el analítico.
+· País: España
+· Presenta: Richard Vaughan.</desc>
+    <category>Cultural/Educativo, Programa cultural</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1598547" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217120000 +0100" stop="20261217160000 +0100" channel="Real Madrid TV">
-    <title>Real Madrid TV</title>
-    <sub-title>2019 | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+	<programme start="20261217081500 +0100" stop="20261217085000 +0100" channel="Real Madrid TV">
+    <title>30 minutos T21/22 · La Decimocuarta. Final Champions League 21/22. Liverpool-R. Madrid</title>
+    <sub-title>2022 | ★5.8/10</sub-title>
+    <desc>(Deportes,Programa deportes) Espacio que ofrece un resumen de los mejores partidos del Real Madrid.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF2096684" />
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217085000 +0100" stop="20261217104000 +0100" channel="Real Madrid TV">
+    <title>UEFA Champions League T26/27 · Jornada 6: Arsenal - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) La máxima competición del deporte europeo garantiza emoción y buen fútbol. 36 equipos se juegan el pase a la gloria durante una fase liga antes de llegar a las eliminatorias, en las que los partidos son a cara de perro. El PSG defiende título.
+· País: Reino Unido</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4499547" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261217104000 +0100" stop="20261217124000 +0100" channel="Real Madrid TV">
+    <title>UEFA Champions League T26/27 · Jornada 5: Real Madrid - PSV Eindhoven</title>
+    <sub-title>2026</sub-title>
+    <desc>(Deportes,Fútbol) Partido de la quinta jornada de la Champions entre Real Madrid y PSV.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4373310" />
+	</programme>
+	<programme start="20261217124000 +0100" stop="20261217143000 +0100" channel="Real Madrid TV">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Real Madrid - Osasuna</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4520497" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261217143000 +0100" stop="20261217153500 +0100" channel="Real Madrid TV">
+    <title>Conecta Informativo</title>
+    <sub-title>2021 | TP | ★6.4/10</sub-title>
+    <desc>(Información,Deportes) Un profundo repaso a la actualidad que ha generado el Real Madrid en las últimas horas.
+· País: España
+· Presenta: Cristina Gullón Valdivieso.</desc>
+    <category>Información, Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1860676" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217153500 +0100" stop="20261217174500 +0100" channel="Real Madrid TV">
+    <title>Los cien caballeros</title>
+    <sub-title>1964 | TP | ★6.0/10</sub-title>
+    <desc>(Cine,Aventuras) Hacia el año 1000, Sancha y Fernando lideran la resistencia contra los árabes de Abengalbón que han ocupado su pueblo cristiano.
+· País: Alemania, España e Italia
+· Dirección: Vittorio Cottafavi.
+· Reparto: Mark Damon, Antonella Lualdi, Rafael Alonso, Manuel Gallardo, Wolfgang Preiss.
+· Guion: Vittorio Cottafavi, José María Otero, Giorgio Prosperi, Enrico Ribulsi.
+· Música: Antonio Pérez Olea.
+· Productora: Domiziana Internazionale Cinematografica, International Germania Film, Procusa.</desc>
+    <category>Cine, Aventuras</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4407186" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217160000 +0100" stop="20261217200000 +0100" channel="Real Madrid TV">
-    <title>Real Madrid TV</title>
-    <sub-title>2019 | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+	<programme start="20261217174500 +0100" stop="20261217183000 +0100" channel="Real Madrid TV">
+    <title>30 minutos T21/22 · La Decimoquinta. Bor. Dortmund - R. Madrid. Final Champions League 2024</title>
+    <sub-title>2026 | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Espacio que ofrece un resumen de los mejores partidos del Real Madrid.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4306081" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217200000 +0100" stop="20261218000000 +0100" channel="Real Madrid TV">
-    <title>Real Madrid TV</title>
-    <sub-title>2019 | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+	<programme start="20261217183000 +0100" stop="20261217200000 +0100" channel="Real Madrid TV">
+    <title>Hoy jugamos</title>
+    <sub-title>2026 | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Real Madrid TV hace un seguimiento especial del equipo blanco. El programa describe los momentos previos y posteriores al partido a través de entrevistas y reportajes.
+· País: España
+· Presenta: Noelia González.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4370599" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218000000 +0100" stop="20261218040000 +0100" channel="Real Madrid TV">
-    <title>Real Madrid TV</title>
-    <sub-title>2019 | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+	<programme start="20261217200000 +0100" stop="20261217205500 +0100" channel="Real Madrid TV">
+    <title>Hoy jugamos: la cuenta atrás</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Este programa describe el ambiente que rodea al Real Madrid en los momentos previos a cada partido del conjunto merengue. Cuenta con entrevistas, reportajes y declaraciones de los protagonistas del encuentro.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4377324" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217205500 +0100" stop="20261217225500 +0100" channel="Real Madrid TV">
+    <title>Hoy jugamos: Minuto a minuto</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) La cadena oficial del Real Madrid ofrece información detallada de lo que ocurre sobre el césped durante la disputa de los encuentros del club de Concha Espina. El espacio narra los detalles y las incidencias de los partidos.
+· País: España
+· Presenta: Noelia González.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4377326" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217225500 +0100" stop="20261218001500 +0100" channel="Real Madrid TV">
+    <title>Hoy jugamos: El análisis</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Tras la finalización del encuentre, este espacio analiza el partido jugado por el Real Madrid. El programa cuenta con entrevistas, reportajes y ruedas de prensa de los protagonistas del conjunto merengue.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4376199" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261218001500 +0100" stop="20261218014500 +0100" channel="Real Madrid TV">
+    <title>Operator</title>
+    <sub-title>2015 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Cine,Thriller) Cuando la hija de una operadora del teléfono de emergencias del 911, Pamela, y de su exmarido, un jefe de policía, es secuestrada, no les queda más remedio que seguir las reglas del secuestrador: mandar mensajes confusos a todas las unidades de policía.
+· País: Estados Unidos
+· Dirección: Amariah Olson, Obin Olson.
+· Reparto: Maurice Chevalier, Michael Paré, Ving Rhames, Mischa Barton, Luke Goss.
+· Guion: Amariah Olson, Obin Olson, Dwain Worrell.
+· Música: George Kallis.
+· Producción: Timothy Woodward Jr., Jonathan Sachar, Patrick Durham.
+· Productora: DV3 Productions, Status Media &amp; Entertainment.</desc>
+    <category>Cine, Thriller</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1245477" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261218014500 +0100" stop="20261218041000 +0100" channel="Real Madrid TV">
+    <title>Ciudad Real Madrid</title>
+    <sub-title>2026 | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Programa deportivo que incluye los partidos de la fábrica en directo y toda la actualidad del Real Madrid: Primer equipo, baloncesto y cantera. Con la última hora de la Liga española y las principales ligas internacionales.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF4386369" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -40106,7 +40175,7 @@
 	</programme>
 	<programme start="20261216191500 +0100" stop="20261216200000 +0100" channel="TV3">
     <title>Està passant</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Informatiu satíric que analitza l'actualitat del dia.
 · País: España
 · Presenta: Jair Dominguez, Òscar Andreu, Francesc Novell, Natza Farré, Queco Novell.
@@ -40114,9 +40183,6 @@
 · Productora: Minoría Absoluta, Televisió de Catalunya (TV3).</desc>
     <category>Información, Informativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTV3CATF4110960" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -40254,12 +40320,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261217100000 +0100" stop="20261217120000 +0100" channel="TV3">
-    <title>Comiat del president Maragall: Cerimònia institucional</title>
+    <title>Comiat del president Maragall: Comiat institucional</title>
     <sub-title>2026</sub-title>
-    <desc>(Información) Emissió de la Cerimònia institucional pel Comiat del president Pasqual Maragall.
+    <desc>(Información,Política) Emissió del Comiat institucional del president Pasqual Maragall.
 · País: España</desc>
-    <category>Información</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVCF4480001" />
+    <category>Información, Política</category>
 	</programme>
 	<programme start="20261217120000 +0100" stop="20261217135500 +0100" channel="TV3">
     <title>Tot es mou</title>
@@ -40401,7 +40466,7 @@
 	</programme>
 	<programme start="20261217201500 +0100" stop="20261217210000 +0100" channel="TV3">
     <title>Està passant</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Informatiu satíric que analitza l'actualitat del dia.
 · País: España
 · Presenta: Jair Dominguez, Òscar Andreu, Francesc Novell, Natza Farré, Queco Novell.
@@ -40409,9 +40474,6 @@
 · Productora: Minoría Absoluta, Televisió de Catalunya (TV3).</desc>
     <category>Información, Informativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTV3CATF4110960" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -40866,14 +40928,17 @@
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T4478553" />
 	</programme>
 	<programme start="20261217060000 +0100" stop="20261217060500 +0100" channel="Esport 3">
-    <title>ZZ · Zona Zàping</title>
-    <sub-title>2025 | ★6.2/10</sub-title>
+    <title>ZZ</title>
+    <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.
 · País: España
 · Dirección: Dani Barcón.
 · Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTV3CATF4110966" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
@@ -41122,14 +41187,17 @@
 		</star-rating>
 	</programme>
 	<programme start="20261217172500 +0100" stop="20261217180000 +0100" channel="Esport 3">
-    <title>ZZ · Zona Zàping</title>
-    <sub-title>2025 | ★6.2/10</sub-title>
+    <title>ZZ</title>
+    <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.
 · País: España
 · Dirección: Dani Barcón.
 · Productora: Televisió de Catalunya (TV3), TVC Televisió de Catalunya.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTV3CATF4110966" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
@@ -41180,15 +41248,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261217210000 +0100" stop="20261217212600 +0100" channel="Esport 3">
-    <title>Noticies · E3</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <title>E3 Noticies</title>
+    <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Documentales,Deportes) L'espai ofereix les notícies més destacades de l'actualitat esportiva.
 · País: España</desc>
     <category>Documentales, Deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T3905799" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -42529,7 +42594,7 @@
 	</programme>
 	<programme start="20261217224500 +0100" stop="20261218000000 +0100" channel="CMM TV">
     <title>El marqués</title>
-    <sub-title>2024 | ⑱ | ★6.0/10</sub-title>
+    <sub-title>2024 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Verano de 1975, cinco personas mueren en una finca de Paradas, Sevilla. Dos años después, Onofre regresa a su pueblo natal para indagar sobre el suceso, que ha provocado gran división entre los vecinos. Su investigación le lleva a diferentes entornos...
 · País: España
 · Dirección: Begoña Álvarez Rojas, José Ramón Ayerra.
@@ -42540,7 +42605,7 @@
     <category>Series, Drama</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MCASMANF3361057" />
 		<rating system="ES">
-			<value>18</value>
+			<value>16</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
@@ -44631,7 +44696,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261217052100 +0100" stop="20261217081500 +0100" channel="M+ Estrenos">
-    <title>El Padrino · El padrino</title>
+    <title>El Padrino</title>
     <sub-title>1972 | ⑯ | ★8.2/10</sub-title>
     <desc>(Cine,Drama) En la década de 1940, Vito Corleone es el respetado y temido jefe de una de las cinco familias de la mafia neoyorquina. Cuando se niega a entrar en el tráfico de drogas, se inicia una violenta guerra.
 · País: Estados Unidos
@@ -46464,7 +46529,7 @@
 	</programme>
 	<programme start="20261216202100 +0100" stop="20261216220000 +0100" channel="M+ Comedia">
     <title>Hora Punta</title>
-    <sub-title>1998 | ⑯ | ★6.4/10</sub-title>
+    <sub-title>1998 | ⑯ | ★6.6/10</sub-title>
     <desc>(Cine,Acción) El detective inspector Lee, de la Royal Hong Kong Police, viaja a Estados Unidos para liberar a la hija de su amigo, el cónsul chino, que ha sido secuestrada. Allí tendrá que trabajar junto al arrogante e impulsivo detective James Carter.
 · País: Estados Unidos
 · Dirección: Brett Ratner.
@@ -46479,7 +46544,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216220000 +0100" stop="20261217000100 +0100" channel="M+ Comedia">
@@ -46502,7 +46567,7 @@
 	</programme>
 	<programme start="20261217000100 +0100" stop="20261217003800 +0100" channel="M+ Comedia">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -46514,7 +46579,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.6/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217003800 +0100" stop="20261217022400 +0100" channel="M+ Comedia">
@@ -48640,7 +48705,7 @@
 	</programme>
 	<programme start="20261216212200 +0100" stop="20261216220000 +0100" channel="M+ Originales">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -48652,7 +48717,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.6/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216220000 +0100" stop="20261216223000 +0100" channel="M+ Originales">
@@ -48673,7 +48738,7 @@
 	<programme start="20261216223000 +0100" stop="20261216230000 +0100" channel="M+ Originales">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -49086,7 +49151,7 @@
 	</programme>
 	<programme start="20261217175800 +0100" stop="20261217183600 +0100" channel="M+ Originales">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -49098,7 +49163,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.6/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217183600 +0100" stop="20261217190500 +0100" channel="M+ Originales">
@@ -49201,7 +49266,7 @@
 	<programme start="20261217233900 +0100" stop="20261218000800 +0100" channel="M+ Originales">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Lidia Blanco y Carlos Palomo ofrecen en este programa semanal múltiples argumentos para divertirse con el golf. Las situaciones más surrealistas, los fallos más inimaginables y las historias más curiosas siempre tienen un hueco en Locos por el Golf.
+    <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
 · País: España
 · Presenta: Lidia Blanco, Carlos Palomo.</desc>
     <category>Deportes, Programa deportes</category>
@@ -49965,7 +50030,7 @@
 	</programme>
 	<programme start="20261216132100 +0100" stop="20261216145900 +0100" channel="TCM">
     <title>Balas sobre Broadway</title>
-    <sub-title>1994 | TP | ★6.8/10</sub-title>
+    <sub-title>1994 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Comedia dramática) A un joven dramaturgo se le brinda la oportunidad de dirigir en Broadway su última obra de teatro bajo los auspicios de un respetado productor. Sin embargo, existe una gran pega: debe darle un papel secundario a la novia corista de un gánster.
 · País: Estados Unidos
 · Dirección: Woody Allen.
@@ -49980,7 +50045,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216145900 +0100" stop="20261216165800 +0100" channel="TCM">
@@ -53768,7 +53833,7 @@
 	</programme>
 	<programme start="20261216152700 +0100" stop="20261216161700 +0100" channel="Cosmo">
     <title>Flemming T2 E3 · La casa de mi vida</title>
-    <sub-title>2011 | ⑯</sub-title>
+    <sub-title>2011 | ⑯ | ★10.0/10</sub-title>
     <desc>(Series,Policíaca) Jana, de seis años, y Jonas, de cuatro, hijos del matrimonio de empresarios formado por Senta y Matthias Warburg, son atacados por un helicóptero teledirigido mientras juegan en un prado para caballos.
 · País: Alemania
 · Dirección: Bernhard Stephan.
@@ -53781,6 +53846,9 @@
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261216161700 +0100" stop="20261216171600 +0100" channel="Cosmo">
     <title>Flemming T2 E4 · Adictos al sexo</title>
@@ -64451,19 +64519,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261216130035 +0000" stop="20261216145724 +0000" channel="Sony One Hits Comedia">
-    <title>Little Man</title>
-    <desc>Contratado para robar el fabuloso diamante Queen, el enano ladrón Calvin Sims (Marlon Wayans) y su tonto compañero Percy (Tracy Morgan) gu</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1294077433_0_20251031T214702712Z_107_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261216145724 +0000" stop="20261216164615 +0000" channel="Sony One Hits Comedia">
-    <title>Tess Y Su Guardaespaldas</title>
-    <desc>Narra la relación entre Tess Carlisle (MacLaine), una testaruda e incontrolable viuda, antigua primera dama de los Estados Unidos, y Dou</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1026801748_0_20250703T003850317Z_128_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
-  </programme>
   <programme start="20261216164615 +0000" stop="20261216183904 +0000" channel="Sony One Hits Comedia">
     <title>Ace Ventura: Operación Africa</title>
     <desc>África es el lugar donde Ace está en el caso, y se propone rescatar a un animal que detesta: ¡un murciélago! Jim Carrey vuelve a interpret</desc>
@@ -64480,18 +64535,18 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261216125333 +0000" stop="20261216144046 +0000" channel="Sony One Hits Acción">
-    <title>Ultravioleta</title>
-    <desc>A finales del siglo XXI, surge una subcultura de seres humanos con una mutación genética: están dotados de una asombrosa velocidad, una in</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1294012877_4_20251031T214703304Z_36_imageprocessorclient-tvplus-linear-5db7c6bc99-xrkqv.jpeg"/>
+  <programme start="20261216205151 +0000" stop="20261216230308 +0000" channel="Sony One Hits Comedia">
+    <title>Superfumado</title>
+    <desc>Un par de drogadictos se convierten en objetivo de una banda cuando uno de ellos presencia un asesinato y huye con su compañero de quienes</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1973776263_2_20260629T215715298Z_86_imageprocessorclient-tvplus-linear-66fc4d58c8-8mt5v.png"/>
     <rating>
-      <value>12</value>
+      <value>18</value>
     </rating>
   </programme>
-  <programme start="20261216144046 +0000" stop="20261216164843 +0000" channel="Sony One Hits Acción">
-    <title>Ghostbusters II</title>
-    <desc>¡Vuelven Los Cazafantasmas! Bill Murray, Dan Aykroyd, Harold Ramis, Rick Moranis y Sigourney Weaver. Son los auténticos cazadores de seres</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2059599977_0_20260729T171753017Z_1_imageprocessorclient-tvplus-linear-648598f6b5-zjk94.jpeg"/>
+  <programme start="20261216230308 +0000" stop="20261217010942 +0000" channel="Sony One Hits Comedia">
+    <title>Ishtar</title>
+    <desc>Rogers y Clarke (Warren Beatty y Dustin Hoffman) son dos ineptos compositores sin suerte y desesperados por dinero. El dúo acepta el conse</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1294012967_1_20251031T214702886Z_123_imageprocessorclient-tvplus-linear-5db7c6bc99-ztbvg.jpeg"/>
   </programme>
   <programme start="20261216164843 +0000" stop="20261216185452 +0000" channel="Sony One Hits Acción">
     <title>The Adventures Of Tintin</title>
@@ -64507,6 +64562,22 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1534440797_1_20260108T182649434Z_111_imageprocessorclient-tvplus-linear-85d7d49859-z5txn.jpeg"/>
     <rating>
       <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261216210101 +0000" stop="20261216230036 +0000" channel="Sony One Hits Acción">
+    <title>Resident Evil</title>
+    <desc>Una unidad militar especial lucha contra un poderoso superordenador fuera de control y contra cientos de científicos que han mutado en cri</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1534385878_3_20260108T182637528Z_132_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261216230036 +0000" stop="20261217011606 +0000" channel="Sony One Hits Acción">
+    <title>Driven</title>
+    <desc>Un joven piloto exitoso está en medio de una temporada de campeonato y se está desmoronando. Llaman a un ex campeón de CART para que lo gu</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293982899_0_20251031T214702712Z_82_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
+    <rating>
+      <value>12</value>
     </rating>
   </programme>
 	<programme start="20261216064000 +0100" stop="20261216072500 +0100" channel="National Geographic">
@@ -80873,27 +80944,6 @@
 			<value>4.4/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261216112203 +0000" stop="20261216130436 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>Valentine: venganza oscura</title>
-    <episode-num system="original-air-date">20170101000000 +0000</episode-num>
-    <desc>Una joven se involucra con un hombre con la idea de que va a hacer una película cuando lo que él pretende es convertirla en vigilante enmascarada.</desc>
-    <icon src="https://images.pluto.tv/episodes/6426c871fe0679001a24d58d/poster_1769574977353.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20170101</date>
-    <series-id system="pluto">6426c870fe0679001a24d56e</series-id>
-    <category>Comic Books and Superheroes</category>
-    <category>Action</category>
-    <category>Movie</category>
-  </programme>
-  <programme start="20261216130436 +0000" stop="20261216143600 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>Vuelo 192</title>
-    <episode-num system="original-air-date">20160101000000 +0000</episode-num>
-    <desc>Sarah Plummer, agente del FBI, ve cómo su familia es secuestrada durante un vuelo a Washington. Cuando una misteriosa pasajera se sienta a su lado, deberá tomar una decisión que puede costarle la vida de su marido y su hijo.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a4cc2e13aa4669fc73ad234/poster_1783415522432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20160101</date>
-    <series-id system="pluto">6a4cc2e03aa4669fc73ad214</series-id>
-    <category>Thriller</category>
-    <category>Movie</category>
-  </programme>
   <programme start="20261216143600 +0000" stop="20261216161900 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Rescate en Damasco</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
@@ -80901,8 +80951,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4f5cc2fa72a5001a5fd6fb/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f4f5cc2fa72a5001a5fd6f3</series-id>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216161900 +0000" stop="20261216183600 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Los tigres del tren</title>
@@ -80912,8 +80962,8 @@
     <date>00010101</date>
     <series-id system="pluto">5fe9b75d4aa70a001a4fd2c1</series-id>
     <category>Action Comedies</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216183600 +0000" stop="20261216203900 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Junglee: Alma Salvaje</title>
@@ -80922,8 +80972,8 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b7754aa70a001a4fd434/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190101</date>
     <series-id system="pluto">5fe9b7744aa70a001a4fd42c</series-id>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216203900 +0000" stop="20261216221817 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Bienvenido A Hamburgo</title>
@@ -80932,9 +80982,9 @@
     <icon src="https://images.pluto.tv/episodes/6aa8fc6b7102b85b82520d92/poster_1789459563929.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130310</date>
     <series-id system="pluto">6aa8fc6a7102b85b82520d6e</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216221817 +0000" stop="20261216234813 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>EFC Combate Extremo</title>
@@ -80943,9 +80993,9 @@
     <icon src="https://images.pluto.tv/episodes/6ad79f804452050dd5ffa61f/poster_1792515969243.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6ad79f804452050dd5ffa600</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216234813 +0000" stop="20261217011316 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Códigos de guerra</title>
@@ -80954,9 +81004,9 @@
     <icon src="https://images.pluto.tv/episodes/6abfecebda71d9a75fafa295/poster_1790962924609.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6abfeceada71d9a75fafa276</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261217011316 +0000" stop="20261217025236 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El Gran Dolor</title>
@@ -80965,9 +81015,9 @@
     <icon src="https://images.pluto.tv/episodes/6aa8ff38ef1ef94779e53192/poster_1789460324309.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20160101</date>
     <series-id system="pluto">6aa8ff38ef1ef94779e5316e</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261217025236 +0000" stop="20261217043134 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Gangster Nº 1</title>
@@ -80976,9 +81026,9 @@
     <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20000609</date>
     <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261217043134 +0000" stop="20261217065407 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El gran golpe</title>
@@ -80990,16 +81040,15 @@
     <category>Thriller</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261216125628 +0000" stop="20261216143428 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Jurassic Games</title>
-    <episode-num system="original-air-date">20180101000000 +0000</episode-num>
-    <desc>Cada año, diez condenados a muerte compiten por su libertad en Jurassic Games, un programa de televisión donde los concursantes deben sobrevivir a los dinosaurios y a las trampas de sus compañeros. El último superviviente recibe libertad, fama y fortuna.</desc>
-    <icon src="https://images.pluto.tv/episodes/5fe9b7734aa70a001a4fd419/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20180101</date>
-    <series-id system="pluto">5fe9b7724aa70a001a4fd413</series-id>
-    <category>Adventure</category>
-    <category>Science fiction</category>
+  <programme start="20261217065407 +0000" stop="20261217082855 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>El heredero del billón de dólares</title>
+    <episode-num system="original-air-date">19770303000000 +0000</episode-num>
+    <desc>Guido Falcone tiene que viajar, dentro de veinte días, a San Francisco desde su Italia natal para reclamar su herencia de un billón de dólares.</desc>
+    <icon src="https://images.pluto.tv/episodes/695b88d16a5d6e3860f6034a/poster_1767606482877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19770303</date>
+    <series-id system="pluto">695b88d06a5d6e3860f6032a</series-id>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216143428 +0000" stop="20261216175348 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Hijos de Dune</title>
@@ -81029,9 +81078,9 @@
     <icon src="https://images.pluto.tv/episodes/6abfae22e92f4736330608a1/poster_1790946918115.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">6abfae22e92f473633060882</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216214933 +0000" stop="20261216232323 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Amenaza en el espacio</title>
@@ -81041,8 +81090,8 @@
     <date>20201217</date>
     <series-id system="pluto">67d291e8e680c6d5f6eb544b</series-id>
     <category>Science fiction</category>
-    <category>Movie</category>
     <category>Sci-Fi Horror</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261216232323 +0000" stop="20261217005701 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Batalla espacial: La armada ataca</title>
@@ -81084,25 +81133,26 @@
     <category>Science fiction</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261216125034 +0000" stop="20261216142535 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Arcadia</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Greta, de 12 años, es llevada a través del país por su padre, quien intenta mantener unida a su familia tras la ruptura de su matrimonio.</desc>
-    <icon src="https://images.pluto.tv/episodes/6abc0d0d1d19e529844f10b3/poster_1790709188526.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">6abc0d0c1d19e529844f1092</series-id>
-    <category>Thriller</category>
+  <programme start="20261217061125 +0000" stop="20261217075225 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Moby Dick</title>
+    <episode-num system="original-air-date">20100101000000 +0000</episode-num>
+    <desc>Una adaptación moderna de la novela clásica del capitán de submarino de alta tecnología y su obsesiva búsqueda por destruir la enorme ballena prehistórica que lo hizo mutar.</desc>
+    <icon src="https://images.pluto.tv/episodes/608fa3936a72b000130cc99f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20100101</date>
+    <series-id system="pluto">608fa3926a72b000130cc999</series-id>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
-  <programme start="20261216142535 +0000" stop="20261216155343 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>La nación contra la tiranía</title>
-    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
-    <desc>Un periodista que entrevista a un candidato presidencial autoritario se ve obligado a tomar una decisión que podría arruinar su carrera pero salvar a su país.</desc>
-    <icon src="https://images.pluto.tv/episodes/6ad7b763a586c4b3c9191bb1/poster_1792522090587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20200101</date>
-    <series-id system="pluto">6ad7b763a586c4b3c9191b92</series-id>
-    <category>Thriller</category>
+  <programme start="20261217075225 +0000" stop="20261217100546 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Death Note</title>
+    <episode-num system="original-air-date">20060617000000 +0000</episode-num>
+    <desc>El brillante estudiante Light Yagami encuentra un "Death Note" con el que, asistido por el Shinigami Ryuk, decide matar criminales. Su plan se tuerce cuando L, un genio detective, inicia una cacería para descubrir su identidad.</desc>
+    <icon src="https://images.pluto.tv/episodes/6970a947b06fa36c2b679e13/poster_1777924441480.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20060617</date>
+    <series-id system="pluto">6970a945b06fa36c2b679df3</series-id>
+    <category>Anime Series</category>
     <category>Movie</category>
+    <category>Anime</category>
   </programme>
   <programme start="20261216155343 +0000" stop="20261216174449 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Redada mortal</title>
@@ -81111,9 +81161,9 @@
     <icon src="https://images.pluto.tv/episodes/6abc0b3cda71d9a75f2d54d6/poster_1790708657440.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20201001</date>
     <series-id system="pluto">6abc0955f57944823429bafc</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216174449 +0000" stop="20261216192957 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El intruso</title>
@@ -81122,9 +81172,9 @@
     <icon src="https://images.pluto.tv/episodes/69ef7e5024d9b7beb5b68be7/poster_1777303140286.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20040101</date>
     <series-id system="pluto">69ef7e4f24d9b7beb5b68bc8</series-id>
-    <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261216192957 +0000" stop="20261216211457 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Crupier</title>
@@ -81133,9 +81183,9 @@
     <icon src="https://images.pluto.tv/episodes/61aa2e496011980013254718/poster_1772192180704.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19980101</date>
     <series-id system="pluto">61aa2e486011980013254712</series-id>
-    <category>Drama</category>
     <category>Biographical Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261216211457 +0000" stop="20261216225355 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Gangster Nº 1</title>
@@ -81144,9 +81194,9 @@
     <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20000609</date>
     <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
+    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216225355 +0000" stop="20261217002914 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Red: Debieron decir la verdad</title>
@@ -81175,8 +81225,8 @@
     <icon src="https://images.pluto.tv/episodes/62b479d9cb0324001353e300/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130101</date>
     <series-id system="pluto">62b479d7cb0324001353e2f9</series-id>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261217043908 +0000" stop="20261217062108 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Enemy Within</title>
@@ -81188,26 +81238,14 @@
     <category>Thriller</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261216112815 +0000" stop="20261216133435 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>Rush</title>
-    <episode-num system="original-air-date">20130927000000 +0000</episode-num>
-    <desc>James Hunt y Niki Lauda, dos pilotos de Fórmula 1 extremadamente hábiles, mantienen entre sí una intensa rivalidad. Sin embargo, es su enemistad lo que les lleva al límite.</desc>
-    <icon src="https://images.pluto.tv/episodes/67371a41321c190013a008c1/poster_1776168361199.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20130927</date>
-    <series-id system="pluto">67371a40321c190013a008a0</series-id>
-    <category>Action</category>
-    <category>Movie</category>
-    <category>Blockbusters</category>
-  </programme>
-  <programme start="20261216133435 +0000" stop="20261216152853 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>Negación</title>
-    <episode-num system="original-air-date">20160930000000 +0000</episode-num>
-    <desc>La prestigiosa escritora e historiadora Deborah E. Lipstadt debe luchar por la verdad histórica para demostrar que el Holocausto ocurrió realmente cuando David Irving, un renombrado negacionista, la demanda por difamación.</desc>
-    <icon src="https://images.pluto.tv/episodes/673c49ba882f6d0013a70e7c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20160930</date>
-    <series-id system="pluto">673c49b8882f6d0013a70e5b</series-id>
-    <category>Drama</category>
-    <category>Biographical Drama</category>
+  <programme start="20261217062108 +0000" stop="20261217080608 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>10.000 días</title>
+    <episode-num system="original-air-date">20140101000000 +0000</episode-num>
+    <desc>Hace 10.000 días, un cometa impactó con la Tierra en pleno océano Pacífico con la fuerza de incontables bombas nucleares, sumiendo al planeta en nieve y hielo.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f4948bf61f1b1001afec82f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20140101</date>
+    <series-id system="pluto">5f4948bb61f1b1001afec827</series-id>
+    <category>Science fiction</category>
     <category>Movie</category>
   </programme>
   <programme start="20261216152853 +0000" stop="20261216174337 +0000" channel="5f1ac1f1b66c76000790ef27">
@@ -81249,8 +81287,8 @@
     <icon src="https://images.pluto.tv/episodes/68e8bb9971d0752d87721a1f/poster_1760085033672.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20111212</date>
     <series-id system="pluto">68e8bb9871d0752d877219ff</series-id>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
   </programme>
   <programme start="20261216234526 +0000" stop="20261217012027 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Arcadia</title>
@@ -81272,9 +81310,9 @@
     <date>19990516</date>
     <series-id system="pluto">68ef5b8833c9798391286c00</series-id>
     <sub-title>Parte 1</sub-title>
-    <category>Series</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Series</category>
   </programme>
   <programme start="20261217030744 +0000" stop="20261217045441 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Juana de Arco</title>
@@ -81286,9 +81324,9 @@
     <date>00010101</date>
     <series-id system="pluto">68ef5b8833c9798391286c00</series-id>
     <sub-title>Parte 2</sub-title>
-    <category>Series</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Series</category>
   </programme>
   <programme start="20261217045441 +0000" stop="20261217045741 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Fillers Pluto TV ES</title>
@@ -81312,19 +81350,20 @@
     <icon src="https://images.pluto.tv/series/6135c115dc29d20013b97d86/tile_1769571361977.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>00010101</date>
     <series-id system="pluto">6135c115dc29d20013b97d86</series-id>
-    <category>Series</category>
     <category>Documentary</category>
+    <category>Series</category>
   </programme>
-  <programme start="20261216121902 +0000" stop="20261216143702 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>El sueño de una noche de verano</title>
-    <episode-num system="original-air-date">19990426000000 +0000</episode-num>
-    <desc>La obra más famosa de Shakespeare ha sido llevada a la luz dorada de las terrazas del norte de Italia a finales del s.XIX.</desc>
-    <icon src="https://images.pluto.tv/episodes/6076b655235736001ac4417d/poster_1779467402315.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19990426</date>
-    <series-id system="pluto">6076b654235736001ac44177</series-id>
-    <category>Science fiction</category>
-    <category>Classic Sci-Fi &amp; Fantasy</category>
-    <category>Movie</category>
+  <programme start="20261217063841 +0000" stop="20261217081941 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Hitler: El ascenso del mal - Parte 2</title>
+    <episode-num system="onscreen">S01E02</episode-num>
+    <episode-num system="pluto">6135c116dc29d20013b97d90</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Una perspectiva única, que perfila la vida de Adolf Hitler como un niño y su ascenso a través de las filas del Partido Nacional Alemán de los Trabajadores antes de la Segunda Guerra Mundial.</desc>
+    <icon src="https://images.pluto.tv/series/6135c115dc29d20013b97d86/tile_1769571361977.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6135c115dc29d20013b97d86</series-id>
+    <category>Documentary</category>
+    <category>Series</category>
   </programme>
   <programme start="20261216143702 +0000" stop="20261216162802 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El valor del honor</title>
@@ -81333,9 +81372,9 @@
     <icon src="https://images.pluto.tv/episodes/61ea6dd8161b65001a9c2b37/poster_1779319081434.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19910215</date>
     <series-id system="pluto">61ea6dd7161b65001a9c2b31</series-id>
-    <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261216162802 +0000" stop="20261216182702 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Decisión final</title>
@@ -81344,9 +81383,9 @@
     <icon src="https://images.pluto.tv/episodes/68beec288eef10068fe10ae1/poster_1769192283295.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20140411</date>
     <series-id system="pluto">68beec268eef10068fe10ac1</series-id>
-    <category>Drama</category>
     <category>Inspirational Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261216182702 +0000" stop="20261216201705 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Cara A Cara Con Ali</title>
@@ -81355,8 +81394,8 @@
     <icon src="https://images.pluto.tv/episodes/68c035b206254fd0f637f78f/poster_1760107081461.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20090821</date>
     <series-id system="pluto">68c035b006254fd0f637f770</series-id>
-    <category>Documentary</category>
     <category>Movie</category>
+    <category>Documentary</category>
   </programme>
   <programme start="20261216201705 +0000" stop="20261216220105 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Empire Records</title>
@@ -81365,9 +81404,9 @@
     <icon src="https://images.pluto.tv/episodes/60780ca8f96a44001a1d815a/poster_1778889962184.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19950922</date>
     <series-id system="pluto">60780ca7f96a44001a1d8154</series-id>
-    <category>Drama</category>
-    <category>Dramedy</category>
     <category>Movie</category>
+    <category>Dramedy</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261216220105 +0000" stop="20261217012705 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>JFK: Caso abierto</title>
@@ -81376,9 +81415,9 @@
     <icon src="https://images.pluto.tv/episodes/6062dc48a224c9001bb82a4a/poster_1778904722257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19911219</date>
     <series-id system="pluto">6062dc47a224c9001bb82a44</series-id>
-    <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217012705 +0000" stop="20261217034605 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>La fuerza de uno</title>
@@ -81387,9 +81426,9 @@
     <icon src="https://images.pluto.tv/episodes/637e3423eaede800137892c8/poster_1769194524077.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19920327</date>
     <series-id system="pluto">637e3422eaede800137892c1</series-id>
-    <category>Drama</category>
     <category>Inspirational Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217034605 +0000" stop="20261217055105 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El rey de la comedia</title>
@@ -81398,30 +81437,58 @@
     <icon src="https://images.pluto.tv/episodes/6065b6943bbc1b001aee0231/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19830211</date>
     <series-id system="pluto">6065b6933bbc1b001aee022b</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
-  <programme start="20261216114513 +0000" stop="20261216131334 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>V.O.S.: Versión original subtitulada</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Un juego entre dos parejas, entre cuatro personajes. Cuatro visiones de una misma historia. Cuatro maneras de vivirla. Una comedia centrada en las relaciones personales, el amor y la amistad.</desc>
-    <icon src="https://images.pluto.tv/episodes/67ef8a7e89ba442cd928c0d6/poster_1778873416351.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">67ef8a7d89ba442cd928c0b3</series-id>
-    <category>Comedy</category>
-    <category>Romantic comedy</category>
+  <programme start="20261217055105 +0000" stop="20261217074605 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Tigerland</title>
+    <episode-num system="original-air-date">20001006000000 +0000</episode-num>
+    <desc>La guerra en Vietnam divide a la nación y opiniones contrastantes surgen entre empleados de una empresa, lo cual traerá consecuencias imprevistas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6076b6a7235736001ac44965/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20001006</date>
+    <series-id system="pluto">6076b6a5235736001ac4495f</series-id>
     <category>Movie</category>
+    <category>War Drama</category>
+    <category>Drama</category>
   </programme>
-  <programme start="20261216131334 +0000" stop="20261216151947 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Una casa de locos</title>
+  <programme start="20261217074605 +0000" stop="20261217075405 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Fillers Pluto TV ES</title>
+    <episode-num system="onscreen">S01E105</episode-num>
+    <episode-num system="pluto">685bb385c28550566149060e</episode-num>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Un estudiante francés de principios estrictos se muda a un apartamento en Barcelona con un elenco de otros seis personajes de toda Europa. Juntos, hablan el idioma internacional del amor y la amistad.</desc>
-    <icon src="https://images.pluto.tv/episodes/67ef8a7989ba442cd927ece3/poster_1778872448459.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>Fillers Pluto TV ES</desc>
+    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
     <date>00010101</date>
-    <series-id system="pluto">67ef8a7889ba442cd927ecbe</series-id>
-    <category>Comedy</category>
-    <category>Romantic comedy</category>
-    <category>Movie</category>
+    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
+    <sub-title>Disponible en Pluto TV</sub-title>
+    <category>Series</category>
+    <category>News &amp; Information</category>
+  </programme>
+  <programme start="20261217075405 +0000" stop="20261217075905 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Fillers Pluto TV ES</title>
+    <episode-num system="onscreen">S01E106</episode-num>
+    <episode-num system="pluto">685bc319e454af924e33dee7</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Fillers Pluto TV</desc>
+    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
+    <sub-title>Disponible en Pluto TV</sub-title>
+    <category>Series</category>
+    <category>News &amp; Information</category>
+  </programme>
+  <programme start="20261217075905 +0000" stop="20261217080205 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Fillers Pluto TV ES</title>
+    <episode-num system="onscreen">S01E107</episode-num>
+    <episode-num system="pluto">685bc059156c3ca040eaeb9e</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Fillers Pluto TV ES</desc>
+    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
+    <sub-title>Disponible en Pluto TV</sub-title>
+    <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
   <programme start="20261216151947 +0000" stop="20261216165547 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Los Dalton Contra Lucky Luke</title>
@@ -81430,8 +81497,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4eaccbdb45a1001a79515d/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f4eacc9db45a1001a795155</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216165547 +0000" stop="20261216184804 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Tras la pista del zorro</title>
@@ -81440,8 +81507,8 @@
     <icon src="https://images.pluto.tv/episodes/695b86016a5d6e3860f5a155/poster_1767605762352.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b86006a5d6e3860f5a134</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216184804 +0000" stop="20261216203204 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Carpool, todos al coche</title>
@@ -81450,8 +81517,8 @@
     <icon src="https://images.pluto.tv/episodes/608930e7dfb0ed001b306fc8/poster_1768603322194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19960823</date>
     <series-id system="pluto">608930e5dfb0ed001b306fc2</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216203204 +0000" stop="20261216220604 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Híncame el diente</title>
@@ -81460,9 +81527,9 @@
     <icon src="https://images.pluto.tv/episodes/6076b6a8235736001ac44991/poster_1779466686607.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20100719</date>
     <series-id system="pluto">6076b6a7235736001ac4498b</series-id>
+    <category>Movie</category>
     <category>Vampires</category>
     <category>Horror</category>
-    <category>Movie</category>
   </programme>
   <programme start="20261216220604 +0000" stop="20261217001704 +0000" channel="5f1ac8099c49f600076579b2">
     <title>El precio de la fama</title>
@@ -81471,8 +81538,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0436f28f1d30013ed39c3/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20151002</date>
     <series-id system="pluto">60d0436f28f1d30013ed39bd</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261217001704 +0000" stop="20261217021004 +0000" channel="5f1ac8099c49f600076579b2">
     <title>El viaje del director de recursos humanos</title>
@@ -81481,9 +81548,9 @@
     <icon src="https://images.pluto.tv/episodes/60d2d7c9fad1f80013b321de/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d2d7c9fad1f80013b321d8</series-id>
-    <category>Drama</category>
-    <category>Foreign Drama</category>
     <category>Movie</category>
+    <category>Foreign Drama</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217021004 +0000" stop="20261217041304 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Mi casa en París</title>
@@ -81492,8 +81559,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0438028f1d30013ed3e46/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d0437e28f1d30013ed3e40</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261217041304 +0000" stop="20261217054808 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Querida Elisabeth</title>
@@ -81502,19 +81569,30 @@
     <icon src="https://images.pluto.tv/episodes/6502c8c53b20050013826194/poster_1768604674409.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200101</date>
     <series-id system="pluto">6502c8c33b20050013826175</series-id>
-    <category>Comedy</category>
     <category>Dark Humor &amp; Black Comedies</category>
     <category>Movie</category>
-  </programme>
-  <programme start="20261216123954 +0000" stop="20261216141036 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>Sí quiero, pero no quiero</title>
-    <episode-num system="original-air-date">20040913000000 +0000</episode-num>
-    <desc>Lauren, una joven divorciada que trabaja organizando bodas, se enamora del novio de una de sus clientas.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a21a1057c1064824542ed91/poster_1780588806130.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20040913</date>
-    <series-id system="pluto">6a21a1047c1064824542ed71</series-id>
     <category>Comedy</category>
+  </programme>
+  <programme start="20261217054808 +0000" stop="20261217073004 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Los líos de Gray</title>
+    <episode-num system="original-air-date">20061021000000 +0000</episode-num>
+    <desc>Gray y Sam (Heather Graham y Tom Cavanagh) son hermanos, pero tan compatibles e inseparables que la gente cree que son pareja.</desc>
+    <icon src="https://images.pluto.tv/episodes/6735dc77b7ea5e0013a6b8e6/poster_1768606204192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20061021</date>
+    <series-id system="pluto">6735dc76b7ea5e0013a6b8c5</series-id>
+    <category>Romance</category>
     <category>Movie</category>
+    <category>Romantic comedy</category>
+  </programme>
+  <programme start="20261217073004 +0000" stop="20261217085941 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Atraco por duplicado</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Cuando le toman como rehén durante el atraco a un banco, un hombre se propone proteger a la guapa cajera de la que se ha enamorado perdidamente.</desc>
+    <icon src="https://images.pluto.tv/episodes/6729fc20321c1900139e5102/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6729fc1e321c1900139e50e1</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216141036 +0000" stop="20261216160453 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>La felicidad nunca viene sola</title>
@@ -81523,8 +81601,8 @@
     <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120627</date>
     <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216160453 +0000" stop="20261216173736 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Aprendiz de gigoló</title>
@@ -81533,8 +81611,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130831</date>
     <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216173736 +0000" stop="20261216192436 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>El amor no es lo que era</title>
@@ -81543,8 +81621,8 @@
     <icon src="https://images.pluto.tv/episodes/61a4a4efeeb8a3001307b624/poster_1769039282180.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130101</date>
     <series-id system="pluto">61a4a4eeeeb8a3001307b61e</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216192436 +0000" stop="20261216210425 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Will You Merry Me</title>
@@ -81553,8 +81631,8 @@
     <icon src="https://images.pluto.tv/episodes/697351e4f65a7c96c689128f/poster_1769165284842.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20081208</date>
     <series-id system="pluto">697351e3f65a7c96c689126f</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
   </programme>
   <programme start="20261216210425 +0000" stop="20261216232825 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>La excepción a la regla</title>
@@ -81564,8 +81642,8 @@
     <date>20161123</date>
     <series-id system="pluto">6076b693235736001ac44797</series-id>
     <category>Romance</category>
-    <category>Romantic comedy</category>
     <category>Movie</category>
+    <category>Romantic comedy</category>
   </programme>
   <programme start="20261216232825 +0000" stop="20261217005425 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Amor en pleno vuelo</title>
@@ -81574,9 +81652,9 @@
     <icon src="https://images.pluto.tv/episodes/63d7c0b9e2a3e1001a7c5a2e/poster_1769036042856.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200101</date>
     <series-id system="pluto">63d7c0b8e2a3e1001a7c5a10</series-id>
-    <category>Drama</category>
     <category>Romance</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217005425 +0000" stop="20261217023425 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Un amor de verano</title>
@@ -81586,8 +81664,8 @@
     <date>20190101</date>
     <series-id system="pluto">63ce68b0798844001b1945f5</series-id>
     <category>Romance</category>
-    <category>Foreign Romance</category>
     <category>Movie</category>
+    <category>Foreign Romance</category>
   </programme>
   <programme start="20261217023425 +0000" stop="20261217040749 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Encuentra el amor en Valentine</title>
@@ -81619,8 +81697,29 @@
     <icon src="https://images.pluto.tv/episodes/6a4cc7193aa4669fc73bbef4/poster_1783416602842.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a4cc7183aa4669fc73bbed4</series-id>
-    <category>Comedy</category>
     <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261217055016 +0000" stop="20261217072022 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Corazones perdidos</title>
+    <episode-num system="original-air-date">20171203000000 +0000</episode-num>
+    <desc>Tras una ruptura sentimental, Marie pierde la Navidad; su madre le envía los adornos de su infancia con milagros.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a22ac370eeacb372363d01f/poster_1785234601801.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20171203</date>
+    <series-id system="pluto">6a22a691a87694f9965e52eb</series-id>
+    <category>Romance</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261217072022 +0000" stop="20261217085034 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Navidad vuelve a casa</title>
+    <episode-num system="original-air-date">20201221000000 +0000</episode-num>
+    <desc>Con la ayuda de su amor de la infancia y su hijo de seis años, ABBEY redescubre su espíritu navideño mientras recrea los adornos hechos a mano por su abuela para la feria navideña anual de su ciudad natal.</desc>
+    <icon src="https://images.pluto.tv/episodes/68e61a03a44f8dcccdcfb835/poster_1760013583110.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20201221</date>
+    <series-id system="pluto">68e61a02a44f8dcccdcfb815</series-id>
+    <category>Romance</category>
+    <category>Movie</category>
+    <category>Romantic comedy</category>
   </programme>
 	<programme start="20261216020400 +0100" stop="20261216040800 +0100" channel="Cines Verdi TV">
     <title>La mujer zurda</title>
@@ -86400,34 +86499,6 @@
     <episode-num system="dd_progid">EP02215724.2125</episode-num>
     <previously-shown />
   </programme>
-  <programme start="20261215083000 +0000" stop="20261215084500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">SKY Sports.</desc>
-    <title lang="es">SKY Sports</title>
-  </programme>
-  <programme start="20261215084500 +0000" stop="20261215091500 +0000" channel="SKY SPORTS 1 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <desc lang="es">Desde el estadio San Mamés ubicado en la ciudad de Bilbao en el País Vasco en España, se enfrentan los equipos Athletic Club de Bilbao versus Real Madrid Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/t2Ueu27N-aUQkJ5BBR7LWppnfTYbIEcHnDqaCfjxfQl91-3gxkrMnUi8CyTlMUzLvYaR_1t2PuEorCBYAy2stQ88ypzIYxVlPDrlZEp_2jgzvZiRgHIgRgosRrhTCKWMEaCQDupKcE0QJqMjBmfzFCaG87nq-g"/>
-    <title lang="es">Athletic Club vs. Real Madrid</title>
-  </programme>
-  <programme start="20261215091500 +0000" stop="20261215111500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Gran Bretaña vs. Alemania.</desc>
-    <title lang="es">Gran Bretaña vs. Alemania</title>
-  </programme>
-  <programme start="20261215111500 +0000" stop="20261215124500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Gran Bretaña vs. Alemania.</desc>
-    <title lang="es">Gran Bretaña vs. Alemania</title>
-  </programme>
-  <programme start="20261215124500 +0000" stop="20261215144500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Gran Bretaña vs. Alemania.</desc>
-    <title lang="es">Gran Bretaña vs. Alemania</title>
-  </programme>
-  <programme start="20261215144500 +0000" stop="20261215174500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Utah Mammoth vs. Colorado Avala.</desc>
-    <title lang="es">Utah Mammoth vs. Colorado Avala</title>
-  </programme>
   <programme start="20261215174500 +0000" stop="20261215180000 +0000" channel="SKY SPORTS 1 MX">
     <desc lang="es">Previo.</desc>
     <title lang="es">Previo</title>
@@ -86577,32 +86648,6 @@ New York Rangers vs. Philadelphia Flyers.</desc>
     <desc lang="es">Hockey NHL
 Dallas Stars vs. Edmonton Oilers.</desc>
     <title lang="es">Dallas Stars vs. Edmonton Oilers</title>
-  </programme>
-  <programme start="20261215090000 +0000" stop="20261215110000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/4a0WGph3f-zc_3ChV2_EtXq45-E0gMuJekqqKt7vzlJ7QrD7YZh6T2ixcGnDYWgv8bJ54IUg34ptwQD4uoxSgUWTlGejoYl7TYd7BGVN72C-pEJSGRYxrI78KOY6Byo5HuL0FJ_L7Th9iB67Mc495qwE0l9k3K3Fkc9l"/>
-    <title lang="es">Real Betis vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261215110000 +0000" stop="20261215114500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Sky Sports 16.</desc>
-    <title lang="es">Sky Sports 16</title>
-  </programme>
-  <programme start="20261215114500 +0000" stop="20261215134500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Fútbol LaLiga
-Espanyol vs. Celta de Vigo.</desc>
-    <title lang="es">Espanyol vs. Celta de Vigo</title>
-  </programme>
-  <programme start="20261215134500 +0000" stop="20261215154500 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
-    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
-    <title lang="es">Elche vs. Sevilla</title>
-  </programme>
-  <programme start="20261215154500 +0000" stop="20261215174500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Villarreal vs. Rayo Vallecan.</desc>
-    <title lang="es">Villarreal vs. Rayo Vallecan</title>
   </programme>
   <programme start="20261215174500 +0000" stop="20261215194500 +0000" channel="SKY SPORTS 16 MX">
     <desc lang="es">Deportivo de La Coruña vs. Athleti.</desc>
@@ -86792,32 +86837,6 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
 Desde el estadio “La Rosaleda” en la ciudad de Málaga, España. Se enfrentan los Equipos Málaga Club de Fútbol versus el Fútbol Club Barcelona.</desc>
     <icon src="https://iptv-epg.org/images/icNH8t22ogfS2S41KKk9Y0RRmwxqQXRVm2YdjaRgYJqETB3gqZ9lhKEyL57_10Gw6l4uaWpJAvNSogJ5wtynRE5Vfxdlt6xlW9L6A8yzoNmRjRPdnRF3os7udiXGJlFvABIquVzVs0QJ0mYr0A"/>
     <title lang="es">Málaga vs. Barcelona</title>
-  </programme>
-  <programme start="20261215100000 +0000" stop="20261215110000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261215110000 +0000" stop="20261215130000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/4a0WGph3f-zc_3ChV2_EtXq45-E0gMuJekqqKt7vzlJ7QrD7YZh6T2ixcGnDYWgv8bJ54IUg34ptwQD4uoxSgUWTlGejoYl7TYd7BGVN72C-pEJSGRYxrI78KOY6Byo5HuL0FJ_L7Th9iB67Mc495qwE0l9k3K3Fkc9l"/>
-    <title lang="es">Real Betis vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261215130000 +0000" stop="20261215134500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261215134500 +0000" stop="20261215154500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Fútbol LaLiga
-Espanyol vs. Celta de Vigo.</desc>
-    <title lang="es">Espanyol vs. Celta de Vigo</title>
-  </programme>
-  <programme start="20261215154500 +0000" stop="20261215174500 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
-    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
-    <title lang="es">Elche vs. Sevilla</title>
   </programme>
   <programme start="20261215174500 +0000" stop="20261215194500 +0000" channel="SKY SPORTS 24 MX">
     <desc lang="es">Villarreal vs. Rayo Vallecan.</desc>
@@ -108295,6 +108314,423 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FO3YDGME1MC3TZ48AMYZ.jpg/a:p/im:i:c_limit,w_1920/FO3YDGME1MC3TZ48AMYZ_reference_keyframe.jpg" />
 	</programme>
+	<programme start="20261217053500 +0100" stop="20261217071500 +0100" channel="Be Mad">
+    <title>Replicantes</title>
+    <sub-title>2023 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Cine,Ciencia ficción) Faye intenta reemplazar a su esposo recién fallecido, Evan, con un replicante, androide SIM. Aunque el replicante Evan parece un Evan humano en todos los sentidos, Faye no siente el mismo amor por él.
+· País: Canadá
+· Dirección: John Fortenberry, Leslie Libman, Bill Roe, Sylvain White, Steve Robin, Toa Fraser.
+· Reparto: Zarrin Darnell-Martin, El Perro, Elizabeth Banks, Fode Bangoura, Koari Noguchi, Keethan Krish.
+· Guion: Ryan Christopher Churchill.
+· Productora: Sammi Farber, Jack C Preston, Rich Goldberg, Vanessa Amodeo, Mark Gingras, Kyle Pak.</desc>
+    <category>Cine, Ciencia ficción</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF3095096" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217071500 +0100" stop="20261217090000 +0100" channel="Be Mad">
+    <title>Corre o muere</title>
+    <sub-title>2024 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Cine,Drama) Una chica con un pasado trágico se convierte en el objetivo de un asesino en serie. Ahora necesita reunir todas sus fuerzas para sobrevivir y escapar de él en medio del bosque.
+· País: Estados Unidos
+· Dirección: Michelle Schumacher.
+· Reparto: J.K. Simmons, Fernanda Urrejola, Allen Leech, Johanna Ciampa, Sean Manny Manraksa, Andy Taylor.
+· Guion: Carolyn Carpenter.
+· Productora: Rubber Tree Productions, Randle Schumacher.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF3906148" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217090000 +0100" stop="20261217120000 +0100" channel="Be Mad">
+    <title>El último emperador</title>
+    <sub-title>1987 | TP | ★6.6/10</sub-title>
+    <desc>(Cine,Drama) Pekín, 1908. El niño Pu Yi, de dos años de edad, es conducido a la Ciudad Prohibida, donde la anciana Emperatriz proclama al pequeño futuro Emperador de China.
+· País: China, Francia, Hong Kong, Italia y Reino Unido
+· Dirección: Bernardo Bertolucci.
+· Reparto: John Lone, Joan Chen, Peter O'Toole, Ying Ruocheng, Victor Wong, Ryuichi Sakamoto.
+· Guion: Bernardo Bertolucci, Mark Peploe.
+· Música: Ryuichi Sakamoto, David Byrne, Cong Su.
+· Producción: Jeremy Thomas.
+· Productora: Columbia Pictures, Hemdale Corporation, Recorded Picture Company, Tao Film.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3942423" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217120000 +0100" stop="20261217134500 +0100" channel="Be Mad">
+    <title>El ladrón de palabras</title>
+    <sub-title>2012 | TP | ★6.2/10</sub-title>
+    <desc>(Cine,Drama) Un famoso escritor lee su nuevo libro ante una multitud de admiradores. Se trata de la historia de un novelista fracasado que encuentra un manuscrito. Decide publicarlo como suyo y consigue un gran éxito.
+· País: Estados Unidos
+· Dirección: Brian Klugman, Lee Sternthal.
+· Reparto: Bradley Cooper, Jeremy Irons, Dennis Quaid, Gianpaolo Venuta, Olivia Wilde, Gloria Cooper.
+· Guion: Brian Klugman, Lee Sternthal.
+· Productora: Tatiana Kelly, François Sylvestre, Lisa Wilson, Laura Rister, Cassian Elwes, Jim Young.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3821548" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217134500 +0100" stop="20261217153000 +0100" channel="Be Mad">
+    <title>Héroes del cielo</title>
+    <sub-title>2005 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Cine,Aventuras) Un avión desaparece durante una demostración aeronáutica y dos pilotos descubren que hay una trama terrorista por medio.
+· País: Alemania y Francia
+· Dirección: Gérard Pirès.
+· Reparto: Benoît Magimel, Clovis Cornillac, Eric Poulain, Géraldine Pailhas, Jean Barat, Alice Taglioni, Ashley Wanninger, Philippe Torreton, Oulage Abour, Frédéric van den Driessche, Joseph Beddelem, Omar Berdouni, Arben Bajraktaraj, Hervé Berty.
+· Guion: Gilles Malençon, Gérard Pirès.
+· Música: Chris Corner.
+· Producción: Laurent Brochand, Nicolas Altmeyer, Eric Altmeyer.
+· Productora: Mandarin Films, Outsider Productions, CMW Films, Black Forest Films.</desc>
+    <category>Cine, Aventuras</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF611734" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217153000 +0100" stop="20261217173000 +0100" channel="Be Mad">
+    <title>Kon-Tiki</title>
+    <sub-title>2012 | ⑦ | ★6.6/10</sub-title>
+    <desc>(Cine,Aventuras) En 1947, un explorador noruego cruzó el Pacífico en una balsa de madera para demostrar que los indígenas de Sudamérica anteriores a Colón podían haberlo cruzado para instalarse en la Polinesia.
+· País: Alemania, Dinamarca, Noruega y Reino Unido
+· Dirección: Joachim Rønning, Espen Sandberg.
+· Reparto: Pål Sverre Hagen, Anders Baasmo Christiansen, Jo Hannah Emblem Rønning, Jakob Oftebro, Anders Baasmo, Tobias Santelmann.
+· Guion: Petter Skavlan, Allan Scott.
+· Música: Johan Söderqvist.
+· Producción: Jeremy Thomas, Aage Aaberge.
+· Productora: Alainée Kent, DCM Productions, Henrik Bergesen, Film i Väst, Recorded Picture Company (RPC), Roenbergfilm.</desc>
+    <category>Cine, Aventuras</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF1086693" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217173000 +0100" stop="20261217200000 +0100" channel="Be Mad">
+    <title>Conan, el bárbaro</title>
+    <sub-title>1982 | ⑯ | ★7.0/10</sub-title>
+    <desc>(Cine,Fantástico) Conan es un corpulento guerrero que no cesará en su empeño de vengar la muerte de su familia, asesinada por una tribu enemiga.
+· País: Estados Unidos, España y México
+· Dirección: John Milius.
+· Reparto: Arnold Schwarzenegger, James Earl Jones, Max von Sydow, Sandahl Bergman, William Smith, Ben Davidson, Gerry Lopez, Mako, Akio Mitamura.
+· Guion: John Milius, Oliver Stone, Robert E. Howard.
+· Música: Basil Poledouris.
+· Producción: Ed Summer, Edward R. Pressman, Buzz Feitshans, Raffaella De Laurentiis.
+· Productora: Universal Pictures.</desc>
+    <category>Cine, Fantástico</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4074410" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217200000 +0100" stop="20261217220000 +0100" channel="Be Mad">
+    <title>Un golpe sobrenatural</title>
+    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Cine,Acción) En el Moscú actual, un talentoso jugador reúne a un equipo de personas con poderes sobrenaturales para ganar a lo grande en un casino. Pero su objetivo tropezará con un rival mucho más fuerte.
+· País: Rusia
+· Dirección: Aleksandr Boguslavskiy, Francesco Cinquemani.
+· Reparto: Milos Bikovic, Antonio Banderas, Lyubov Aksyonova, Evgeniy Stychkin, Sergey Astakhov, Maksim Al-Names, Yuriy Chursin, Anastasiya Anikhovskaya, Vilen Babichev.
+· Guion: Francesco Cinquemani, Mikhail Zubko, Aleksandr Boguslavskiy.
+· Música: Alex HarDrum.
+· Producción: Viktor Denisyuk, Vladimir Denisyuk, Alexander Kurinskiy, Evgeniy Melentev, Nikolay Tabashnikov.
+· Productora: Ares Film, Premiere Picture, Kinodanz.</desc>
+    <category>Cine, Acción</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF1496716" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217220000 +0100" stop="20261217235000 +0100" channel="Be Mad">
+    <title>Jack el cazagigantes</title>
+    <sub-title>2013 | ⑦ | ★6.6/10</sub-title>
+    <desc>(Cine,Aventuras) Una milenaria guerra renace cuando Jack, un joven peón de labranza, abre involuntariamente un portal entre nuestro mundo y el de una temible raza de gigantes. Libres por primera vez en siglos, los gigantes buscan reclamar la tierra que perdieron una vez.
+· País: Estados Unidos y Reino Unido
+· Dirección: Bryan Singer.
+· Reparto: Nicholas Hoult, Eleanor Tomlinson, Ewan McGregor, Stanley Tucci, Ian McShane, Andrew Brooke, Jody Halse, Christopher Drake, Cornell John, Angus Barnett, Peter Elliott, Ben Daniels, Ewen Bremner, Eddie Marsan.
+· Guion: Darren Lemke, Christopher McQuarrie, Dan Studney.
+· Música: John Ottman.
+· Productora: New Line Cinema, Legendary Entertainment, Richard Brener, Ori Marmur, Michael Disco, Legendary Pictures, Original Film.</desc>
+    <category>Cine, Aventuras</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF1086154" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217235000 +0100" stop="20261218011500 +0100" channel="Be Mad">
+    <title>Shoot 'Em Up</title>
+    <sub-title>2007 | ⑱ | ★6.4/10</sub-title>
+    <desc>(Cine,Acción) Al señor Smith, el hombre más amargado y duro del mundo, le confían la protección del ser más inocente: un niño recién nacido al que ha ayudado a nacer en medio de un tiroteo. A pesar de su constante irritación con el mundo, Smith acepta el compromiso.
+· País: Estados Unidos
+· Dirección: Michael Davis.
+· Reparto: Clive Owen, Paul Giamatti, David Collins, Monica Bellucci, Dean Copkov, Stephen McHattie.
+· Guion: Michael Davis.
+· Música: Paul Haslinger.
+· Producción: Rick Benattar, Susan Montford, Don Murphy.
+· Productora: New Line Cinema, Angry Films, Don Murphy, Rick Benattar, Toby Emmerich, Douglas Curtis.</desc>
+    <category>Cine, Acción</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF695902" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261218011500 +0100" stop="20261218033000 +0100" channel="Be Mad">
+    <title>Ajuste de cuentas</title>
+    <sub-title>2001 | ⑱ | ★6.0/10</sub-title>
+    <desc>(Cine,Thriller) Cuatro jóvenes criados en el hampa de Nueva York deben hacerse cargo de un importante asunto en el salvaje Oeste.
+· País: Estados Unidos
+· Dirección: Brian Koppelman, David Levien.
+· Reparto: Vin Diesel, Dennis Hopper, Barry Pepper, George Buza, Joe Pingue, Kim Kopyl, Hayley Verlyn, Tony Nappo, Robert Hilton, Mélanie Thierry, Michelle Rodriguez, John Malkovich, Seth Green, Tom Noonan, Andrew Davoli.
+· Guion: Brian Koppelman, David Levien.
+· Música: Clint Mansell.
+· Producción: Brian Koppelman, Lawrence Bender, David Levien.
+· Productora: Michael De Luca, Stan Wlodkowski, Brian Witten, New Line Cinema, Lawrence Bender Productions.</desc>
+    <category>Cine, Thriller</category>
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217120000 +0100" stop="20261217160000 +0100" channel="Real Madrid TV">
+    <title>Real Madrid TV</title>
+    <sub-title>2019 | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217160000 +0100" stop="20261217200000 +0100" channel="Real Madrid TV">
+    <title>Real Madrid TV</title>
+    <sub-title>2019 | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261218000000 +0100" stop="20261218040000 +0100" channel="Real Madrid TV">
+    <title>Real Madrid TV</title>
+    <sub-title>2019 | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Real Madrid TV -.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MREALMF1635667" />
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+  <programme start="20261216130035 +0000" stop="20261216145724 +0000" channel="Sony One Hits Comedia">
+    <title>Little Man</title>
+    <desc>Contratado para robar el fabuloso diamante Queen, el enano ladrón Calvin Sims (Marlon Wayans) y su tonto compañero Percy (Tracy Morgan) gu</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1294077433_0_20251031T214702712Z_107_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261216145724 +0000" stop="20261216164615 +0000" channel="Sony One Hits Comedia">
+    <title>Tess Y Su Guardaespaldas</title>
+    <desc>Narra la relación entre Tess Carlisle (MacLaine), una testaruda e incontrolable viuda, antigua primera dama de los Estados Unidos, y Dou</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1026801748_0_20250703T003850317Z_128_imageprocessorclient-tvplus-linear-5db7c6bc99-xsvxn.jpeg"/>
+  </programme>
+  <programme start="20261216125333 +0000" stop="20261216144046 +0000" channel="Sony One Hits Acción">
+    <title>Ultravioleta</title>
+    <desc>A finales del siglo XXI, surge una subcultura de seres humanos con una mutación genética: están dotados de una asombrosa velocidad, una in</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1294012877_4_20251031T214703304Z_36_imageprocessorclient-tvplus-linear-5db7c6bc99-xrkqv.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261216144046 +0000" stop="20261216164843 +0000" channel="Sony One Hits Acción">
+    <title>Ghostbusters II</title>
+    <desc>¡Vuelven Los Cazafantasmas! Bill Murray, Dan Aykroyd, Harold Ramis, Rick Moranis y Sigourney Weaver. Son los auténticos cazadores de seres</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2059599977_0_20260729T171753017Z_1_imageprocessorclient-tvplus-linear-648598f6b5-zjk94.jpeg"/>
+  </programme>
+  <programme start="20261216112203 +0000" stop="20261216130436 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Valentine: venganza oscura</title>
+    <episode-num system="original-air-date">20170101000000 +0000</episode-num>
+    <desc>Una joven se involucra con un hombre con la idea de que va a hacer una película cuando lo que él pretende es convertirla en vigilante enmascarada.</desc>
+    <icon src="https://images.pluto.tv/episodes/6426c871fe0679001a24d58d/poster_1769574977353.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170101</date>
+    <series-id system="pluto">6426c870fe0679001a24d56e</series-id>
+    <category>Comic Books and Superheroes</category>
+    <category>Action</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216130436 +0000" stop="20261216143600 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Vuelo 192</title>
+    <episode-num system="original-air-date">20160101000000 +0000</episode-num>
+    <desc>Sarah Plummer, agente del FBI, ve cómo su familia es secuestrada durante un vuelo a Washington. Cuando una misteriosa pasajera se sienta a su lado, deberá tomar una decisión que puede costarle la vida de su marido y su hijo.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a4cc2e13aa4669fc73ad234/poster_1783415522432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160101</date>
+    <series-id system="pluto">6a4cc2e03aa4669fc73ad214</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216125628 +0000" stop="20261216143428 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Jurassic Games</title>
+    <episode-num system="original-air-date">20180101000000 +0000</episode-num>
+    <desc>Cada año, diez condenados a muerte compiten por su libertad en Jurassic Games, un programa de televisión donde los concursantes deben sobrevivir a los dinosaurios y a las trampas de sus compañeros. El último superviviente recibe libertad, fama y fortuna.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fe9b7734aa70a001a4fd419/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180101</date>
+    <series-id system="pluto">5fe9b7724aa70a001a4fd413</series-id>
+    <category>Adventure</category>
+    <category>Science fiction</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216125034 +0000" stop="20261216142535 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Arcadia</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Greta, de 12 años, es llevada a través del país por su padre, quien intenta mantener unida a su familia tras la ruptura de su matrimonio.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abc0d0d1d19e529844f10b3/poster_1790709188526.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6abc0d0c1d19e529844f1092</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216142535 +0000" stop="20261216155343 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>La nación contra la tiranía</title>
+    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
+    <desc>Un periodista que entrevista a un candidato presidencial autoritario se ve obligado a tomar una decisión que podría arruinar su carrera pero salvar a su país.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ad7b763a586c4b3c9191bb1/poster_1792522090587.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20200101</date>
+    <series-id system="pluto">6ad7b763a586c4b3c9191b92</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216112815 +0000" stop="20261216133435 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Rush</title>
+    <episode-num system="original-air-date">20130927000000 +0000</episode-num>
+    <desc>James Hunt y Niki Lauda, dos pilotos de Fórmula 1 extremadamente hábiles, mantienen entre sí una intensa rivalidad. Sin embargo, es su enemistad lo que les lleva al límite.</desc>
+    <icon src="https://images.pluto.tv/episodes/67371a41321c190013a008c1/poster_1776168361199.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130927</date>
+    <series-id system="pluto">67371a40321c190013a008a0</series-id>
+    <category>Action</category>
+    <category>Movie</category>
+    <category>Blockbusters</category>
+  </programme>
+  <programme start="20261216133435 +0000" stop="20261216152853 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Negación</title>
+    <episode-num system="original-air-date">20160930000000 +0000</episode-num>
+    <desc>La prestigiosa escritora e historiadora Deborah E. Lipstadt debe luchar por la verdad histórica para demostrar que el Holocausto ocurrió realmente cuando David Irving, un renombrado negacionista, la demanda por difamación.</desc>
+    <icon src="https://images.pluto.tv/episodes/673c49ba882f6d0013a70e7c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160930</date>
+    <series-id system="pluto">673c49b8882f6d0013a70e5b</series-id>
+    <category>Drama</category>
+    <category>Biographical Drama</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216121902 +0000" stop="20261216143702 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>El sueño de una noche de verano</title>
+    <episode-num system="original-air-date">19990426000000 +0000</episode-num>
+    <desc>La obra más famosa de Shakespeare ha sido llevada a la luz dorada de las terrazas del norte de Italia a finales del s.XIX.</desc>
+    <icon src="https://images.pluto.tv/episodes/6076b655235736001ac4417d/poster_1779467402315.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19990426</date>
+    <series-id system="pluto">6076b654235736001ac44177</series-id>
+    <category>Science fiction</category>
+    <category>Classic Sci-Fi &amp; Fantasy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216114513 +0000" stop="20261216131334 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>V.O.S.: Versión original subtitulada</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un juego entre dos parejas, entre cuatro personajes. Cuatro visiones de una misma historia. Cuatro maneras de vivirla. Una comedia centrada en las relaciones personales, el amor y la amistad.</desc>
+    <icon src="https://images.pluto.tv/episodes/67ef8a7e89ba442cd928c0d6/poster_1778873416351.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">67ef8a7d89ba442cd928c0b3</series-id>
+    <category>Comedy</category>
+    <category>Romantic comedy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216131334 +0000" stop="20261216151947 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Una casa de locos</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un estudiante francés de principios estrictos se muda a un apartamento en Barcelona con un elenco de otros seis personajes de toda Europa. Juntos, hablan el idioma internacional del amor y la amistad.</desc>
+    <icon src="https://images.pluto.tv/episodes/67ef8a7989ba442cd927ece3/poster_1778872448459.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">67ef8a7889ba442cd927ecbe</series-id>
+    <category>Comedy</category>
+    <category>Romantic comedy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261216123954 +0000" stop="20261216141036 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Sí quiero, pero no quiero</title>
+    <episode-num system="original-air-date">20040913000000 +0000</episode-num>
+    <desc>Lauren, una joven divorciada que trabaja organizando bodas, se enamora del novio de una de sus clientas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a21a1057c1064824542ed91/poster_1780588806130.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20040913</date>
+    <series-id system="pluto">6a21a1047c1064824542ed71</series-id>
+    <category>Comedy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261215091500 +0000" stop="20261215111500 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Gran Bretaña vs. Alemania.</desc>
+    <title lang="es">Gran Bretaña vs. Alemania</title>
+  </programme>
+  <programme start="20261215111500 +0000" stop="20261215124500 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Gran Bretaña vs. Alemania.</desc>
+    <title lang="es">Gran Bretaña vs. Alemania</title>
+  </programme>
+  <programme start="20261215124500 +0000" stop="20261215144500 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Gran Bretaña vs. Alemania.</desc>
+    <title lang="es">Gran Bretaña vs. Alemania</title>
+  </programme>
+  <programme start="20261215144500 +0000" stop="20261215174500 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Utah Mammoth vs. Colorado Avala.</desc>
+    <title lang="es">Utah Mammoth vs. Colorado Avala</title>
+  </programme>
+  <programme start="20261215134500 +0000" stop="20261215154500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
+    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
+    <title lang="es">Elche vs. Sevilla</title>
+  </programme>
+  <programme start="20261215154500 +0000" stop="20261215174500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Villarreal vs. Rayo Vallecan.</desc>
+    <title lang="es">Villarreal vs. Rayo Vallecan</title>
+  </programme>
+  <programme start="20261215154500 +0000" stop="20261215174500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
+    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
+    <title lang="es">Elche vs. Sevilla</title>
+  </programme>
 	<programme start="20261215075000 +0100" stop="20261215103700 +0100" channel="La 1">
     <title>La hora de La 1: La hora de la actualidad T10 E247</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
@@ -128130,32 +128566,6 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Movie</category>
     <category>Romantic comedy</category>
     <category>Comedy</category>
-  </programme>
-  <programme start="20261216075802 +0000" stop="20261216080102 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Fillers Pluto TV ES</title>
-    <episode-num system="onscreen">S01E107</episode-num>
-    <episode-num system="pluto">685bc059156c3ca040eaeb9e</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Fillers Pluto TV ES</desc>
-    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
-    <sub-title>Disponible en Pluto TV</sub-title>
-    <category>Series</category>
-    <category>News &amp; Information</category>
-  </programme>
-  <programme start="20261216080102 +0000" stop="20261216080302 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Fillers Pluto TV ES</title>
-    <episode-num system="onscreen">S01E108</episode-num>
-    <episode-num system="pluto">685bc16a7dbad288430551ad</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Fillers Pluto TV ES</desc>
-    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
-    <sub-title>Disponible en Pluto TV</sub-title>
-    <category>Series</category>
-    <category>News &amp; Information</category>
   </programme>
   <programme start="20261216080302 +0000" stop="20261216102402 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fuera de control</title>
@@ -162702,43 +163112,6 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Movie</category>
     <category>Science fiction</category>
     <category>Action</category>
-  </programme>
-  <programme start="20261216055002 +0000" stop="20261216074502 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Tigerland</title>
-    <episode-num system="original-air-date">20001006000000 +0000</episode-num>
-    <desc>La guerra en Vietnam divide a la nación y opiniones contrastantes surgen entre empleados de una empresa, lo cual traerá consecuencias imprevistas.</desc>
-    <icon src="https://images.pluto.tv/episodes/6076b6a7235736001ac44965/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20001006</date>
-    <series-id system="pluto">6076b6a5235736001ac4495f</series-id>
-    <category>War Drama</category>
-    <category>Movie</category>
-    <category>Drama</category>
-  </programme>
-  <programme start="20261216074502 +0000" stop="20261216075302 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Fillers Pluto TV ES</title>
-    <episode-num system="onscreen">S01E105</episode-num>
-    <episode-num system="pluto">685bb385c28550566149060e</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Fillers Pluto TV ES</desc>
-    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
-    <sub-title>Disponible en Pluto TV</sub-title>
-    <category>News &amp; Information</category>
-    <category>Series</category>
-  </programme>
-  <programme start="20261216075302 +0000" stop="20261216075802 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Fillers Pluto TV ES</title>
-    <episode-num system="onscreen">S01E106</episode-num>
-    <episode-num system="pluto">685bc319e454af924e33dee7</episode-num>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Fillers Pluto TV</desc>
-    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>00010101</date>
-    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
-    <sub-title>Disponible en Pluto TV</sub-title>
-    <category>News &amp; Information</category>
-    <category>Series</category>
   </programme>
   <programme start="20261216034113 +0000" stop="20261216053613 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Storm y la carta prohibida de Lutero</title>
