@@ -1707,7 +1707,7 @@
 	</programme>
 	<programme start="20261217205000 +0100" stop="20261217230000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Dieciseisavos: Real Ávila - Real Madrid T26/27 · Copa del Rey Mapfre</title>
-    <sub-title>2026 | TP | ★8.8/10</sub-title>
+    <sub-title>2026 | TP | ★9.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1716,7 +1716,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.8/10</value>
+			<value>9.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217230000 +0100" stop="20261218000000 +0100" channel="M+ LaLiga">
@@ -1807,7 +1807,7 @@
 	</programme>
 	<programme start="20261218083000 +0100" stop="20261218103000 +0100" channel="M+ LaLiga">
     <title>Dieciseisavos: Real Ávila - Real Madrid T26/27 · Copa del Rey Mapfre</title>
-    <sub-title>2026 | TP | ★8.8/10</sub-title>
+    <sub-title>2026 | TP | ★9.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1816,7 +1816,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.8/10</value>
+			<value>9.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261218103000 +0100" stop="20261218123500 +0100" channel="M+ LaLiga">
@@ -2694,7 +2694,18 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217112500 +0100" stop="20261217133300 +0100" channel="Movistar Plus">
+	<programme start="20261217112500 +0100" stop="20261217112900 +0100" channel="Movistar Plus">
+    <title>Un reparto de lujo</title>
+    <sub-title>2026 | ⑦</sub-title>
+    <desc>(Entretenimiento) Eduard Fernández, Maria Rodríguez Soto y el resto del elenco, junto a actores locales y no profesionales, dieron forma a una producción tan ambiciosa como enriquecedora.
+· País: España</desc>
+    <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4524965" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
+	</programme>
+	<programme start="20261217112900 +0100" stop="20261217133700 +0100" channel="Movistar Plus">
     <title>As bestas</title>
     <sub-title>2022 | ⑫ | ★6.6/10</sub-title>
     <desc>(Cine,Thriller) Antoine y Olga son una pareja francesa que lleva años viviendo en una aldea gallega, trabajando sus tierras de forma sostenible y negándose a venderlas para la instalación de un parque eólico, algo que los ha enfrentado a algunos vecinos.
@@ -2714,7 +2725,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217133300 +0100" stop="20261217145400 +0100" channel="Movistar Plus">
+	<programme start="20261217133700 +0100" stop="20261217145800 +0100" channel="Movistar Plus">
     <title>Santoalla</title>
     <sub-title>2017 | ⑫ | ★7.4/10</sub-title>
     <desc>(Documentales,Sociedad) Una pareja de holandeses encuentra en un pequeño pueblo de Orense prácticamente abandonado, el lugar ideal para vivir. Pero su utopía se convierte en pesadilla al descubrir la verdadera cara de sus vecinos. La historia real en la que se basa "As bestas".
@@ -2732,9 +2743,9 @@
 			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217145400 +0100" stop="20261217153700 +0100" channel="Movistar Plus">
+	<programme start="20261217145800 +0100" stop="20261217154100 +0100" channel="Movistar Plus">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: 16/12/2026</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -2742,11 +2753,8 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>8.0/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261217153700 +0100" stop="20261217171000 +0100" channel="Movistar Plus">
+	<programme start="20261217154100 +0100" stop="20261217171400 +0100" channel="Movistar Plus">
     <title>Un loco a domicilio</title>
     <sub-title>1996 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Steven Kovacs acaba de romper con su novia y para compensar la soledad pretende instalar en su casa un sintonizador de televisión por cable de forma gratuita.
@@ -2766,7 +2774,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217171000 +0100" stop="20261217174700 +0100" channel="Movistar Plus">
+	<programme start="20261217171400 +0100" stop="20261217175100 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Bilbao</title>
     <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
@@ -2783,7 +2791,7 @@
 			<value>8.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217174700 +0100" stop="20261217183200 +0100" channel="Movistar Plus">
+	<programme start="20261217175100 +0100" stop="20261217183600 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El premio gordo</title>
     <sub-title>2026 | ⑦</sub-title>
     <desc>(Documentales,Actualidad) El 22 de diciembre de 2025 cae el Gordo de la Lotería en Villamanín, León. La comisión de fiestas del pueblo ha vendido el número premiado. Pero la alegría dura poco, han vendido 50 papeletas de más y ahora tienen que explicárselo a todo el mundo.
@@ -2795,7 +2803,7 @@
 			<value>7</value>
 		</rating>
 	</programme>
-	<programme start="20261217183200 +0100" stop="20261217191200 +0100" channel="Movistar Plus">
+	<programme start="20261217183600 +0100" stop="20261217191600 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El lío gordo</title>
     <sub-title>2026 | ⑦</sub-title>
     <desc>(Documentales,Actualidad) Comienza el registro de papeletas y la tensión se apodera de Villamanín, que tiene que decidir si acepta la solución propuesta por la comisión. Además, se añade la tentación de la compra-venta de papeletas, que es considerada un delito.
@@ -2807,7 +2815,7 @@
 			<value>7</value>
 		</rating>
 	</programme>
-	<programme start="20261217191200 +0100" stop="20261217200000 +0100" channel="Movistar Plus">
+	<programme start="20261217191600 +0100" stop="20261217200000 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El día gordo</title>
     <sub-title>2026 | ⑦ | ★10.0/10</sub-title>
     <desc>(Documentales,Actualidad) La primavera llega a Villamanín y comienza el cobro del premio. Mientras persiste el miedo a una denuncia, la comisión debe decidir si organizará las fiestas. Si todo sale bien, cumplirán su promesa y traer a Carolina Durante a tocar en el pueblo.
@@ -2845,7 +2853,7 @@
 	</programme>
 	<programme start="20261217205000 +0100" stop="20261217230000 +0100" channel="Movistar Plus">
     <title>DIRECTO Dieciseisavos: Real Ávila - Real Madrid T26/27 · Copa del Rey Mapfre</title>
-    <sub-title>2026 | TP | ★8.8/10</sub-title>
+    <sub-title>2026 | TP | ★9.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -2854,7 +2862,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.8/10</value>
+			<value>9.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217230000 +0100" stop="20261218000500 +0100" channel="Movistar Plus">
@@ -2892,7 +2900,7 @@
 			<value>7</value>
 		</rating>
 	</programme>
-	<programme start="20261218013000 +0100" stop="20261218021300 +0100" channel="Movistar Plus">
+	<programme start="20261218013000 +0100" stop="20261218021400 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El día gordo</title>
     <sub-title>2026 | ⑦ | ★10.0/10</sub-title>
     <desc>(Documentales,Actualidad) La primavera llega a Villamanín y comienza el cobro del premio. Mientras persiste el miedo a una denuncia, la comisión debe decidir si organizará las fiestas. Si todo sale bien, cumplirán su promesa y traer a Carolina Durante a tocar en el pueblo.
@@ -2907,7 +2915,7 @@
 			<value>10.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218021300 +0100" stop="20261218033600 +0100" channel="Movistar Plus">
+	<programme start="20261218021400 +0100" stop="20261218033600 +0100" channel="Movistar Plus">
     <title>Polyester</title>
     <sub-title>1981 | ⑱ | ★5.8/10</sub-title>
     <desc>(Cine,Comedia) Una mujer hace frente a sus problemas: su marido regenta un cine x, su hijo es drogadicto y su hija está embarazada.
@@ -3502,7 +3510,7 @@
 	</programme>
 	<programme start="20261217094700 +0100" stop="20261217103100 +0100" channel="M+ Vamos">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: 16/12/2026</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -3510,9 +3518,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>8.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217103100 +0100" stop="20261217120100 +0100" channel="M+ Vamos">
     <title>Bela: El Boss</title>
@@ -3569,7 +3574,7 @@
 	</programme>
 	<programme start="20261217164400 +0100" stop="20261217172900 +0100" channel="M+ Vamos">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: 16/12/2026</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -3577,9 +3582,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>8.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217172900 +0100" stop="20261217182200 +0100" channel="M+ Vamos">
     <title>Informe Plus+. México 86 el vuelo del Buitre</title>
@@ -5224,7 +5226,7 @@
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Arranca la NCAA, la competición que nos hace disfrutar del mejor baloncesto universitario del mundo. 68 equipos luchan por llegar a la gran final de esta 80ª edición, donde North Carolina defiende título.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/M271669H4442935" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/M2735627H4442935" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -6100,16 +6102,13 @@
 	</programme>
 	<programme start="20261217110500 +0100" stop="20261217131700 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de China: Carrera</title>
-    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4200441" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217131700 +0100" stop="20261217135000 +0100" channel="DAZN F1">
     <title>Gearbox T2026 E27</title>
@@ -6639,7 +6638,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261218163000 +0100" stop="20261218193000 +0100" channel="DAZN 1">
-    <title>Jornada 15: Los Angeles Chargers - San Francisco 49ers T26/27 · NFL</title>
+    <title>Jornada 15: San Francisco 49ers @ Los Angeles Chargers T26/27 · NFL</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol americano) Los Chargers reciben a los 49ers abriendo la decimoquinta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
@@ -6742,7 +6741,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261218021100 +0100" stop="20261218054500 +0100" channel="DAZN 2">
-    <title>DIRECTO Jornada 15: Los Angeles Chargers - San Francisco 49ers T26/27 · NFL</title>
+    <title>DIRECTO Jornada 15: San Francisco 49ers @ Los Angeles Chargers T26/27 · NFL</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol americano) Los Chargers reciben a los 49ers abriendo la decimoquinta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
@@ -7412,7 +7411,7 @@
 		</rating>
 	</programme>
 	<programme start="20261217114500 +0100" stop="20261217140000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Descenso - Día 1 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -7563,7 +7562,7 @@
 		</rating>
 	</programme>
 	<programme start="20261218093000 +0100" stop="20261218101500 +0100" channel="Eurosport 1">
-    <title>Descenso - Día 1 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -8443,7 +8442,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="M+ Baloncesto">
-    <title>T26/27 E13 · Eurofighters Live</title>
+    <title>DIRECTO T26/27 E13 · Eurofighters Live</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters Live llega a Movistar Plus para acompañarte durante el tramo final de cada jornada. Todos los viernes, lo más destacado de cada semana y las imágenes más espectaculares del mejor baloncesto masculino y femenino de Europa.
 · País: España
@@ -10563,30 +10562,36 @@
     <desc>Sin detalles...</desc>
     <icon src="https://cdn.sincroguia.tv/storage/49723/57_2.jpg" />
 	</programme>
-	<programme start="20261217075000 +0100" stop="20261217103500 +0100" channel="La 1">
+	<programme start="20261217075000 +0100" stop="20261217103600 +0100" channel="La 1">
     <title>La hora de La 1: La hora de la actualidad T10 E249</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4385025" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483433" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261217103500 +0100" stop="20261217145500 +0100" channel="La 1">
+	<programme start="20261217103600 +0100" stop="20261217145500 +0100" channel="La 1">
     <title>Mañaneros 360 T3 E84</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Información,Informativo) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Rosa Balsera, Joseba Gast, Juan Lopez-Pastor.
 · Productora: Belén Cruz.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4383283" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483447" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261217145500 +0100" stop="20261217153000 +0100" channel="La 1">
     <title>Telediario 1</title>
@@ -10651,7 +10656,7 @@
     <desc>(Información,Informativo) Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
 · País: España</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4383285" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483435" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -10664,7 +10669,7 @@
 · Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
 · Productora: Bambú Producciones.</desc>
     <category>Series, Telenovela</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4314916" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483431" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -10675,7 +10680,7 @@
     <desc>(Series,Drama) Alonso explica a Curro que si Ángela no lo ha visitado es porque Leocadia y él pensaron que lo mejor era comprobar su estado antes. Curro jura su inocencia y confiesa que se hirió la cabeza tras la visita de Lorenzo, que lo angustió aposta.
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF2162814" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483437" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -10686,7 +10691,7 @@
     <desc>(Entretenimiento,Magacín) Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4387639" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483439" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -10697,7 +10702,7 @@
     <desc>(Entretenimiento,Magacín) Magacine de naturaleza e información meteorológica.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4338882" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483441" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -10738,7 +10743,7 @@
 · País: España
 · Productora: Lydia Cerrudo.</desc>
     <category>Entretenimiento, Variedades</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4453713" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4385110" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -10751,7 +10756,7 @@
 · Dirección: Mercè Llorens.
 · Productora: Manuel Ramos.</desc>
     <category>Entretenimiento, Tertulia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4391680" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVEF4483445" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -11081,6 +11086,22 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
+	<programme start="20261217060400 +0100" stop="20261217062900 +0100" channel="La 2">
+    <title>La aventura del saber</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Cultural/Educativo,Programa cultural) Entrevistas y series documentales educativas sobre cultura y sociedad.
+· País: España
+· Dirección: Mara Peterssen, Lurdes Martín.
+· Productora: Televisión Española (TVE).</desc>
+    <category>Cultural/Educativo, Programa cultural</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4125031" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
 	<programme start="20261217062900 +0100" stop="20261217064400 +0100" channel="La 2">
     <title>That's English</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
@@ -11151,14 +11172,14 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261217081000 +0100" stop="20261217090000 +0100" channel="La 2">
+	<programme start="20261217081000 +0100" stop="20261217090100 +0100" channel="La 2">
     <title>De parque en parque: Parque Nacional de Sierra Nevada</title>
     <sub-title>2022 | TP | ★5.8/10</sub-title>
     <desc>(Documentales,Naturaleza) Este parque nacional es un macizo montañoso al sur de la península que guarda en su interior una gran representación de flora y fauna en un ambiente mediterráneo. Los canales de agua a lo largo del parque favorecen a la ganadería y la agricultura.
 · País: España
 · Productora: Radio Televisión Española (RTVE), Nubla Films, Tarabilla 97.</desc>
     <category>Documentales, Naturaleza</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2067678" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2085330" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11166,7 +11187,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217090000 +0100" stop="20261217093000 +0100" channel="La 2">
+	<programme start="20261217090100 +0100" stop="20261217092900 +0100" channel="La 2">
     <title>Castillos de leyenda: Amores desgraciados</title>
     <sub-title>2022 | TP | ★7.6/10</sub-title>
     <desc>(Documentales,Viajes) El castillo de Caerphilly es la fortaleza más grande de Gales y una de las más grandes del Reino Unido. Ocupa 12 hectáreas, la mitad de ellas de foso de agua. Manzanares el Real es todo un símbolo visual de Madrid.
@@ -11181,7 +11202,7 @@
 			<value>7.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217093000 +0100" stop="20261217095500 +0100" channel="La 2">
+	<programme start="20261217092900 +0100" stop="20261217095500 +0100" channel="La 2">
     <title>Aquí hay trabajo</title>
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Información,Magacín) Programa de empleo al alcance de los telespectadores que pueden no sólo conseguir un empleo, sino tener una completa visión del complejo mundo del trabajo.
@@ -11198,7 +11219,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217095500 +0100" stop="20261217105500 +0100" channel="La 2">
+	<programme start="20261217095500 +0100" stop="20261217105300 +0100" channel="La 2">
     <title>La aventura del saber</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Cultural/Educativo,Programa cultural) Entrevistas y series documentales educativas sobre cultura y sociedad.
@@ -11214,7 +11235,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217105500 +0100" stop="20261217111000 +0100" channel="La 2">
+	<programme start="20261217105300 +0100" stop="20261217111100 +0100" channel="La 2">
     <title>La 2 express</title>
     <sub-title>2019 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento) En este espacio de corta duración se ofrece un adelanto de los contenidos que se van a emitir en la cadena. También hay lugar para resúmenes y momentos destacados de programas ya emitidos.
@@ -11228,14 +11249,14 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217111000 +0100" stop="20261217120000 +0100" channel="La 2">
+	<programme start="20261217111100 +0100" stop="20261217120000 +0100" channel="La 2">
     <title>Un país para comérselo: León. En el camino</title>
     <sub-title>2013 | TP | ★3.0/10</sub-title>
     <desc>(Documentales,Gastronomía) Ana Duato se adentra en tierras leonesas. En la capital, la actriz disfrutará de una mezcla de cultura y tapas. Además, visitará Sahagún, Hospital de Órbigo y las cuevas de Valporquero. Gastronómicamente descubrirá la sopa de trucha y el cocido maragato.
 · País: España
 · Dirección: Juan Echanove.</desc>
     <category>Documentales, Gastronomía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F1114079" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F1121627" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11270,7 +11291,7 @@
 · Presenta: Rodrigo Vázquez.
 · Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2070065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2177025" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11283,7 +11304,7 @@
 · Presenta: Rodrigo Vázquez.
 · Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2070065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2177381" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11294,7 +11315,7 @@
     <desc>(Entretenimiento,Concurso) Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental.
 · País: España</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4400076" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483809" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11307,7 +11328,7 @@
 · Presenta: David Attenborough.
 · Producción: Elizabeth White.</desc>
     <category>Documentales, Naturaleza</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2091381" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F2091383" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -11322,7 +11343,7 @@
 · País: Estados Unidos
 · Dirección: Paul Dean.</desc>
     <category>Documentales, Naturaleza</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4481769" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483817" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -11333,7 +11354,7 @@
     <desc>(Entretenimiento,Magacín) Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4387639" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483439" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -11344,7 +11365,7 @@
     <desc>(Ocio y Aficiones,Salud y bienestar) Programa cultural y divulgativo SUKHA.
 · País: España</desc>
     <category>Ocio y Aficiones, Salud y bienestar</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4400082" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483811" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11392,7 +11413,7 @@
 · Dirección: Alfredo Alcelay, Mikel Ciganda.
 · Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4113237" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4293161" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11406,7 +11427,7 @@
     <desc>(Entretenimiento,Concurso) Un nuevo aspirante, un jugoso bote y muchas cifras y letras. En el programa de hoy, David Calle y Elena Herraiz validarán las respuestas de los concursantes y contarán interesantes curiosidades lingüísticas y numéricas.
 · País: España</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4397167" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483813" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11437,7 +11458,7 @@
     <desc>(Series,Drama) Durante la ¿ltima noche de estancia en su pueblo, el joven Daniel, apodado "El Mochuelo", pasa revista a las cosas que han llenado los a¿os de.
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4481765" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483819" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11448,7 +11469,7 @@
     <desc>(Series,Drama) La atracci¿n que Irene Guindilla siente por Dimas, el joven empleado de banca, es motivo de los reproches y de la irritaci¿n de su hermana Lola, que no cesa de advertirle sobre las terribles consecuencias que tendria un escandalo.
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4481765" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483821" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11459,7 +11480,7 @@
     <desc>(Series,Drama) La noticia de que Daniel se ha enamorado de Mica corre por el pueblo como un reguero de p¿lvora, y a la ¿nica persona a la que la noticia no le hace gracia es a Mariuca, porque siempre ha estado enamorada de Daniel "El Mochuelo".
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4481765" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483823" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11470,7 +11491,7 @@
     <desc>(Series,Drama) Ante la impiedad que cree advertir entre sus feligreses, el parroco Don Jos¿, inicia una campa¿a llena de peque¿os trucos para atraer a sus conciudadanos al buen camino.
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4481765" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483825" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11481,7 +11502,7 @@
     <desc>(Series,Drama) Una vez que los animos est¿n aplacados y coincidiendo con la festividad de la patrona del Valle, Nuestra Se¿ora del Camino, Don Jos¿, Moises y Lola.
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4481765" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483827" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -11492,7 +11513,7 @@
     <desc>(Música,Concierto) Actuaciones del más actual panorama musical al margen de las listas de ventas.
 · País: España</desc>
     <category>Música, Concierto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4133217" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F4483815" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -11732,6 +11753,7 @@
 · Música: Ennio Morricone.
 · Productora: Tulio Demicheli P.C., Rome Produizone Cinematografica, Produzioni Europee Associati (PEA).</desc>
     <category>Cine, Oeste</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MLA2F273181" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -11966,7 +11988,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217061400 +0100" stop="20261217085500 +0100" channel="Antena 3">
+	<programme start="20261217061400 +0100" stop="20261217085600 +0100" channel="Antena 3">
     <title>Las noticias de la mañana</title>
     <sub-title>2014 | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Primer noticiario de la jornada, en el que se ofrece un avance de las principales noticias del día. Manu Sánchez dirige y conduce este informativo matinal. Con la información del tiempo a cargo de Mercedes Martín.
@@ -11978,7 +12000,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217085500 +0100" stop="20261217132000 +0100" channel="Antena 3">
+	<programme start="20261217085600 +0100" stop="20261217132000 +0100" channel="Antena 3">
     <title>Espejo Público T21 E4921</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Magacín) Magacín matinal con información de actualidad y reportajes de sociedad.
@@ -12481,7 +12503,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217074800 +0100" stop="20261217081500 +0100" channel="Cuatro">
+	<programme start="20261217074800 +0100" stop="20261217081900 +0100" channel="Cuatro">
     <title>¡Toma Salami! T1 E5</title>
     <sub-title>2019 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Zapping) Espacio vespertino que ofrece en tira diaria los momentos más destacados de los 30 años de historia de Mediaset España. Se recuperan momentos míticos y estará narrado por Javier Capitán.
@@ -12497,7 +12519,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217081500 +0100" stop="20261217090000 +0100" channel="Cuatro">
+	<programme start="20261217081900 +0100" stop="20261217090400 +0100" channel="Cuatro">
     <title>Alerta Cobra T26 E5 · Totalmente indoloro</title>
     <sub-title>2021 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Policíaca) Serie que muestra las vivencias de una brigada especial de carreteras.
@@ -12507,7 +12529,6 @@
 · Guion: Suki M Roessel, Sabrina Roessel, Andreas Knop, Sabine Leipert.
 · Productora: Nico Grein, Stefan Weidenbacher, Hermann Joha, Heiko Schmidt, RTL, Action Concept GmbH.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MC4F1963988" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -12515,7 +12536,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217090000 +0100" stop="20261217100000 +0100" channel="Cuatro">
+	<programme start="20261217090400 +0100" stop="20261217095500 +0100" channel="Cuatro">
     <title>Alerta Cobra T26 E6 · Enemigo interior</title>
     <sub-title>2021 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Policíaca) Serie que muestra las vivencias de una brigada especial de carreteras.
@@ -12525,7 +12546,6 @@
 · Guion: Suki M Roessel, Sabine Leipert, Sabrina Roessel.
 · Productora: Nico Grein, Stefan Weidenbacher, Polyphon Film GmbH, Heiko Schmidt, Hermann Joha, RTL, Action Concept GmbH.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MC4F1965094" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -12533,9 +12553,9 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217100000 +0100" stop="20261217140000 +0100" channel="Cuatro">
+	<programme start="20261217095500 +0100" stop="20261217140000 +0100" channel="Cuatro">
     <title>En boca de todos T8 E98</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★8.0/10</sub-title>
     <desc>(Información,Política) Programa diario de actualidad que acerca a los espectadores las noticias principales.
 · País: España</desc>
     <category>Información, Política</category>
@@ -12543,6 +12563,9 @@
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>8.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261217140000 +0100" stop="20261217145500 +0100" channel="Cuatro">
     <title>Noticias Cuatro mediodía</title>
@@ -12739,7 +12762,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218074500 +0100" stop="20261218082000 +0100" channel="Cuatro">
+	<programme start="20261218074500 +0100" stop="20261218081500 +0100" channel="Cuatro">
     <title>¡Toma Salami! T1 E7</title>
     <sub-title>2019 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Zapping) Espacio vespertino que ofrece en tira diaria los momentos más destacados de los 30 años de historia de Mediaset España. Se recuperan momentos míticos y estará narrado por Javier Capitán.
@@ -12755,7 +12778,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218082000 +0100" stop="20261218090500 +0100" channel="Cuatro">
+	<programme start="20261218081500 +0100" stop="20261218090000 +0100" channel="Cuatro">
     <title>Alerta Cobra T26 E7 · El equipo. Primera parte</title>
     <sub-title>2021 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Policíaca) Serie que muestra las vivencias de una brigada especial de carreteras.
@@ -12773,7 +12796,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218090500 +0100" stop="20261218100000 +0100" channel="Cuatro">
+	<programme start="20261218090000 +0100" stop="20261218100000 +0100" channel="Cuatro">
     <title>Alerta Cobra T26 E8 · El equipo. Parte 2</title>
     <sub-title>2021 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Policíaca) Serie que muestra las vivencias de una brigada especial de carreteras.
@@ -12911,12 +12934,41 @@
 		</rating>
 	</programme>
 	<programme start="20261218230000 +0100" stop="20261219012000 +0100" channel="Cuatro">
-    <title>Cine</title>
-    <desc>Programa por determinar...</desc>
+    <title>Jurassic World</title>
+    <sub-title>2015 | ⑫ | ★7.2/10</sub-title>
+    <desc>(Cine,Aventuras) Han pasado 22 años desde que Jurassic Park sucumbiese al ataque de los dinosaurios. Ahora ha reabierto sus puertas más espectacular, más seguro y con una nueva y aterradora atracción en ciernes: el 'Indominus rex', un híbrido modificado genéticamente.
+· País: Estados Unidos
+· Dirección: Colin Trevorrow.
+· Reparto: Chris Pratt, Bryce Dallas Howard, Nick Robinson, Ty Simpkins, Irrfan Khan, Vincent D'Onofrio, Omar Sy, Jake Johnson, Katie McGrath, Judy Greer, Lauren Lapkus, Eric Edelstein, Andy Buckley.
+· Guion: Colin Trevorrow, Amanda Silver, Rick Jaffa, Derek Connolly.
+· Música: Michael Giacchino.
+· Producción: Frank Marshall, Patrick Crowley.
+· Productora: Universal Pictures, Dentsu, Amblin Entertainment, Legendary Pictures.</desc>
+    <category>Cine, Aventuras</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3847936" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.2/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219012000 +0100" stop="20261219034500 +0100" channel="Cuatro">
-    <title>Cine</title>
-    <desc>Programa por determinar...</desc>
+    <title>Corre o muere</title>
+    <sub-title>2024 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Cine,Drama) Una chica con un pasado trágico se convierte en el objetivo de un asesino en serie. Ahora necesita reunir todas sus fuerzas para sobrevivir y escapar de él en medio del bosque.
+· País: Estados Unidos
+· Dirección: Michelle Schumacher.
+· Reparto: J.K. Simmons, Fernanda Urrejola, Allen Leech, Johanna Ciampa, Sean Manny Manraksa, Andy Taylor.
+· Guion: Carolyn Carpenter.
+· Productora: Rubber Tree Productions, Randle Schumacher.</desc>
+    <category>Cine, Drama</category>
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261217080000 +0100" stop="20261217090000 +0100" channel="Telecinco">
     <title>La mirada crítica T7 E78</title>
@@ -13592,6 +13644,7 @@
 · Música: Rhyan D'Errico, Jared Forman.
 · Productora: Emmett/Furla/Oasis Films (EFO Films), Charlie Dombek, Ted Fox, Grindstone Entertainment Group, Herrick Entertainment, Three Point Capital, Five Star Films.</desc>
     <category>Cine, Acción</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MSEXTAF2155284" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -13852,9 +13905,10 @@
 	<programme start="20261218213000 +0100" stop="20261218223000 +0100" channel="La Sexta">
     <title>laSexta Columna T15 E529</title>
     <sub-title>2026 | ⑯</sub-title>
-    <desc>(Información,Reportaje) Espacio que emite un reportaje que analiza en profundidad un tema de máxima actualidad. Cada entrega, con una periodicidad determinada por la actualidad, vendrá marcada por el estilo dinámico e incisivo característico de la cadena.</desc>
+    <desc>(Información,Reportaje) Espacio que emite un reportaje que analiza en profundidad un tema de máxima actualidad. Cada entrega, con una periodicidad determinada por la actualidad, vendrá marcada por el estilo dinámico e incisivo característico de la cadena.
+· País: España</desc>
     <category>Información, Reportaje</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MSEXTAF4120469" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MSEXTAF4483639" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -14650,6 +14704,7 @@
 · Producción: A.J Dix.
 · Productora: Denver and Delilah Productions, Beth Kono, Barbara A Hall, Nathan Kahane, Point Grey Pictures Inc., Good Universe.</desc>
     <category>Cine, Comedia romántica</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MNEOXF1676532" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -14667,6 +14722,7 @@
 · Guion: John Phillips.
 · Productora: Barry Josephson, Anton Lessine, Lionsgate, BillBlock Media.</desc>
     <category>Cine, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MNEOXF1648398" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
@@ -15279,6 +15335,7 @@
     <desc>(Ocio y Aficiones,Cocina) El famoso cocinero Karlos Arguiñano abre las puertas de su cocina. Por el programa pasan conocidos colaboradores como Eva Arguiñano, Martín Berasategui, Ainhoa Sánchez y Joseba Arguiñano, entre otros.
 · País: España</desc>
     <category>Ocio y Aficiones, Cocina</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MNOVAF4467866" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -15867,7 +15924,6 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF869640" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -15884,7 +15940,7 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF869649" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICT869649" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -15901,7 +15957,7 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF869650" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICT869650" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -19659,38 +19715,24 @@
 		</rating>
 	</programme>
 	<programme start="20261218100000 +0100" stop="20261218113000 +0100" channel="Teledeporte">
-    <title>DIRECTO · Retransmisión deportiva</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Otros deportes) Retransmisión deportiva.
-· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.
-· Dirección: Jeremy Condamine.
-· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.
-· Productora: The Karol Warda World.</desc>
-    <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4336643" />
+    <title>DIRECTO Semifinales T2026 · Cto. de España de tenis en silla</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Tenis) La 36ª edición del Cto. de España de Tenis en Silla se disputa del 16 al 19 de diciembre.</desc>
+    <category>Deportes, Tenis</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/GCPL2313" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218113000 +0100" stop="20261218130000 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Otros deportes) Retransmisión deportiva.
-· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.
-· Dirección: Jeremy Condamine.
-· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.
-· Productora: The Karol Warda World.</desc>
-    <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4336643" />
+    <title>Semifinales T2026 · Cto. de España de tenis en silla</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Tenis) La 36ª edición del Cto. de España de Tenis en Silla se disputa del 16 al 19 de diciembre.</desc>
+    <category>Deportes, Tenis</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/GCPL2313" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218130000 +0100" stop="20261218133000 +0100" channel="Teledeporte">
     <title>Sorteos: Sorteo Octavos de Final T26/27 · Copa del Rey Mapfre</title>
@@ -19850,21 +19892,14 @@
 		</rating>
 	</programme>
 	<programme start="20261218174000 +0100" stop="20261218192000 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Otros deportes) Retransmisión deportiva.
-· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.
-· Dirección: Jeremy Condamine.
-· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.
-· Productora: The Karol Warda World.</desc>
-    <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4336643" />
+    <title>Europeo de balonmano F T2026 · Semifinales: Hungría - Alemania</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Balonmano) El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.</desc>
+    <category>Deportes, Balonmano</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4469334" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218192000 +0100" stop="20261218193000 +0100" channel="Teledeporte">
     <title>Informativo Deportes 24H</title>
@@ -19881,38 +19916,23 @@
 		</star-rating>
 	</programme>
 	<programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Otros deportes) Retransmisión deportiva.
-· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.
-· Dirección: Jeremy Condamine.
-· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.
-· Productora: The Karol Warda World.</desc>
-    <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4336643" />
+    <title>Copa de España de Clubes de natación T2026 · Día 1 - Sesión vespertina</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Natación) La competición nacional de natación por equipos más importante del país.</desc>
+    <category>Deportes, Natación</category>
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218202500 +0100" stop="20261218220500 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Otros deportes) Retransmisión deportiva.
-· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.
-· Dirección: Jeremy Condamine.
-· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.
-· Productora: The Karol Warda World.</desc>
-    <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4336643" />
+    <title>Europeo de balonmano F T2026 · Semifinales: Noruega - Francia</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Balonmano) El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.</desc>
+    <category>Deportes, Balonmano</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4469334" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218220500 +0100" stop="20261218234500 +0100" channel="Teledeporte">
     <title>Estudio Estadio Retro</title>
@@ -19944,21 +19964,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219010000 +0100" stop="20261219021500 +0100" channel="Teledeporte">
-    <title>Retransmisión deportiva</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Otros deportes) Retransmisión deportiva.
-· Presenta: Andreas Trippolt, Florian Bauer, Thomas Österle, Éric Rabesandratana, Fabian Grassegger, Marlene Breineder, Michael Berger.
-· Dirección: Jeremy Condamine.
-· Reparto: Julian Astor Asdurian, Capitain Jucyan, Maria Steinmayr.
-· Productora: The Karol Warda World.</desc>
-    <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4336643" />
+    <title>Europeo de balonmano F T2026 · Semifinales: Hungría - Alemania</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Balonmano) El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.</desc>
+    <category>Deportes, Balonmano</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTDEPF4469334" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217063000 +0100" stop="20261217100000 +0100" channel="Replay">
     <title>Teletienda</title>
@@ -19976,7 +19989,7 @@
 	</programme>
 	<programme start="20261217100000 +0100" stop="20261217120000 +0100" channel="Replay">
     <title>Fútbol español 1ª División T08/09 · Valencia-Villarreal</title>
-    <sub-title>2009 | TP | ★6.0/10</sub-title>
+    <sub-title>2009 | TP</sub-title>
     <desc>(Deportes,Fútbol) Partido de la 18ª jornada de Liga entre el Valencia y el Villarreal.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -19984,9 +19997,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261217120000 +0100" stop="20261217133000 +0100" channel="Replay">
     <title>Pro Padel League - Miami T2026 · Final F</title>
@@ -20470,8 +20480,11 @@
 	<programme start="20261217075000 +0100" stop="20261217103500 +0100" channel="24 Horas">
     <title>La hora de La 1: La hora de la actualidad: La hora de La 1: La hora de la actualidad T10 · La hora de La 1: La hora de la actualidad</title>
     <sub-title>2026 | ⑯</sub-title>
-    <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.</desc>
+    <desc>(Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
+· País: España
+· Dirección: Miguel Román.</desc>
     <category>Información, Informativo</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/M24HF4483378" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -22890,7 +22903,7 @@
 	</programme>
 	<programme start="20261218051600 +0100" stop="20261218053800 +0100" channel="Clan">
     <title>Bakugan T1 E23 · Su fuerza es ahora nuestra fuerza</title>
-    <sub-title>2023 | ⑦ | ★6.0/10</sub-title>
+    <sub-title>2023 | ⑦ | ★5.8/10</sub-title>
     <desc>(Series,Acción) Tras pedir ayuda al padre de Mia para tratar de contrarrestar el virus que hace que los Bakugans se unan al enmascarado V, los Inadaptados ponen en marcha el plan en el que Dragonoid finge unirse también a V y así poder liberar a Ventrix.
 · País: Canadá y Japón
 · Dirección: Kazuya Ichikawa.
@@ -22901,7 +22914,7 @@
 			<value>7</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261218053800 +0100" stop="20261218054900 +0100" channel="Clan">
@@ -25621,7 +25634,6 @@
 · Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti, Özgü Namal.
 · Productora: Televisa S.A. de C.V.</desc>
     <category>Series, Telenovela</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF4480495" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -25635,7 +25647,6 @@
 · Reparto: Thalia, Fernando Carrillo, Angélica María, Stelios Kalathas, Ifigenia Staikou, Marianna Triandafyllidi, Eugenio Bartilotti, Özgü Namal.
 · Productora: Televisa S.A. de C.V.</desc>
     <category>Series, Telenovela</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF4480495" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -25648,7 +25659,6 @@
 · Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.
 · Productora: 20th Century Fox Television.</desc>
     <category>Series, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1182583" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -25664,7 +25674,6 @@
 · Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.
 · Productora: 20th Century Fox Television.</desc>
     <category>Series, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1186867" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -25680,7 +25689,7 @@
 · Reparto: Emily Deschanel, David Boreanaz, T.J Thyne, Michaela Conlin, Tamara Taylor, John Francis Daley.
 · Productora: 20th Century Fox Television.</desc>
     <category>Series, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1186868" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIT1186868" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27332,9 +27341,12 @@
 	<programme start="20261217105500 +0100" stop="20261217123200 +0100" channel="DKISS">
     <title>Los gemelos reforman dos veces: edición celebrity T3 · El extravagante patio de Kate Hudson</title>
     <sub-title>2022 | TP</sub-title>
-    <desc>(Entretenimiento,Telerrealidad) Kate Hudson regala a su futura suegra un cambio de imagen sorpresa en el patio trasero.</desc>
+    <desc>(Entretenimiento,Telerrealidad) Kate Hudson regala a su futura suegra un cambio de imagen sorpresa en el patio trasero.
+· País: Estados Unidos
+· Dirección: Mark Dashiell, Len Webber.
+· Reparto: Drew Scott, Jonathan Silver Scott.</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF2129912" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF4483991" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -27342,9 +27354,11 @@
 	<programme start="20261217123200 +0100" stop="20261217140900 +0100" channel="DKISS">
     <title>Los gemelos reforman dos veces: edición celebrity T3 E12</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
-    <desc>(Ocio y Aficiones,Decoración) Los hermanos Scott expresan su gratitud a las personas que han impactado en sus vidas con sorprendentes reformas que emocionan al público.</desc>
+    <desc>(Ocio y Aficiones,Decoración) Los hermanos Scott expresan su gratitud a las personas que han impactado en sus vidas con sorprendentes reformas que emocionan al público.
+· País: Estados Unidos
+· Productora: Scott Brothers Entertainment.</desc>
     <category>Ocio y Aficiones, Decoración</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF2129912" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF3147518" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -27374,6 +27388,7 @@
     <sub-title>2026 | ⑫</sub-title>
     <desc>(Documentales,Documental) Una pareja de asesinos deja un rastro de sangre, desde Speedway, Indiana, hasta Texas. La policía corre para atraparlos antes de que ataquen de nuevo.</desc>
     <category>Documentales, Documental</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF4483993" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27400,7 +27415,7 @@
     <desc>(Entretenimiento,Telerrealidad) Gary ya no se levanta de la cama. Su madre y un grupo de cuidadores se encargan de él, pero tiene tanto sobrepeso que su vida se le escapa.
 · País: Estados Unidos</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF3111050" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF4483995" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27437,9 +27452,11 @@
 	<programme start="20261217235900 +0100" stop="20261218023100 +0100" channel="DKISS">
     <title>Las hermanas de 300 kilos T7 E11</title>
     <sub-title>2026 | ⑫</sub-title>
-    <desc>(Entretenimiento,Telerrealidad) Amu recibe una actualización sobre su cirugia de extirpación de piel, y Tammy acompaña a Andrea a recibir un posible diagnostico terrorifico.</desc>
+    <desc>(Entretenimiento,Telerrealidad) Amu recibe una actualización sobre su cirugia de extirpación de piel, y Tammy acompaña a Andrea a recibir un posible diagnostico terrorifico.
+· País: Estados Unidos
+· Reparto: Tammy Slaton, Amy Slaton.</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF4282279" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF4483997" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27447,9 +27464,10 @@
 	<programme start="20261218023100 +0100" stop="20261218032700 +0100" channel="DKISS">
     <title>Mi vida con 300 kilos: Italia T3 E3</title>
     <sub-title>2015 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Entretenimiento,Telerrealidad) Fabio, que está casado, tiene fuertes dudas sobre su sexualidad, pero siempre las ha ocultado, compensando con el abuso de la comida.</desc>
+    <desc>(Entretenimiento,Telerrealidad) Fabio, que está casado, tiene fuertes dudas sobre su sexualidad, pero siempre las ha ocultado, compensando con el abuso de la comida.
+· País: Italia</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF1837131" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF1839568" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27887,7 +27905,6 @@
 · Producción: Jerry Bruckheimer.
 · Productora: Touchstone Television, Alliance Atlantis Communications, CBS Productions, Jerry Bruckheimer Films, Philip Conserva, Treena Hancock.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF979664" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27906,7 +27923,6 @@
 · Producción: Jerry Bruckheimer.
 · Productora: Touchstone Television, Alliance Atlantis Communications, CBS Productions, Jerry Bruckheimer Films, Nicholas Fuentes, Philip Conserva.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF979665" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27924,7 +27940,6 @@
 · Guion: Gary Glasberg.
 · Productora: CBS Television Studios, Wings Productions, When Pigs Fly Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1275288" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27942,7 +27957,6 @@
 · Guion: Gary Glasberg.
 · Productora: CBS Television Studios, Wings Productions, When Pigs Fly Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1281586" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -27960,7 +27974,7 @@
 · Guion: Gary Glasberg.
 · Productora: CBS Television Studios, Wings Productions, When Pigs Fly Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1289655" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1289655" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -28756,7 +28770,7 @@
 · Producción: Michael Cimino, Arnon Milchan, Larry Spiegel, Judy Goldstein, Joseph S Vecchio.
 · Productora: Regency Entertaintment, Arnon Milchan, Michael G. Nathanson, Joseph M Caracciolo, Warner Bros, Regency Enterprises, Monarchy Enterprises B.V.</desc>
     <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADF47938" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADT47938" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -32233,6 +32247,7 @@
 · País: Estados Unidos
 · Productora: Glenn Kirschbaum, Jim Lindsay, John Swansiger.</desc>
     <category>Documentales, Documental</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTENF4440799" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -32279,7 +32294,7 @@
     <desc>(Entretenimiento,Telerrealidad) Juez Jerry.
 · País: Estados Unidos</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTENF4451680" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTENF4483999" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -32290,7 +32305,7 @@
     <desc>(Entretenimiento,Telerrealidad) Juez Jerry.
 · País: Estados Unidos</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTENF4451680" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTENF4484001" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -32392,6 +32407,7 @@
 · País: Estados Unidos
 · Presenta: Ana María Polo.</desc>
     <category>Entretenimiento, Tertulia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTENF4223515" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -34585,7 +34601,7 @@
 	</programme>
 	<programme start="20261217155100 +0100" stop="20261217180200 +0100" channel="TVG">
     <title>En Compañía De Loli · En compañía de Loli</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Magacín) Magazine en el cual se da protagonismo a las personas con falta de vínculos sociales.
 · País: España
 · Presenta: Loli Gómez, Marcial Mouzo.</desc>
@@ -34595,7 +34611,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217180200 +0100" stop="20261217193700 +0100" channel="TVG">
@@ -34697,8 +34713,10 @@
 	<programme start="20261217225000 +0100" stop="20261217235700 +0100" channel="TVG">
     <title>Octavio e outros animaliños T1 · Somos diferentes</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Entretenimiento,Magacín) Octavio e outros animaliños.</desc>
+    <desc>(Entretenimiento,Magacín) Octavio e outros animaliños.
+· País: España</desc>
     <category>Entretenimiento, Magacín</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVGF4483949" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35625,7 +35643,7 @@
     <desc>(Música,Música clásica) Programa de música clásica que ofrece en cada emisión un concerto da Orquestra Sinfónica de Galicia, coa interpretación de grandes compositores baixo a batuta de destacados directores.
 · País: España</desc>
     <category>Música, Música clásica</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVG2T4447930" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MTVG2D4447930" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -36403,7 +36421,7 @@
 · País: España
 · Presenta: Oscar Marin, Fernando Sosa.</desc>
     <category>Información, Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1719502" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1719502" />
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
@@ -36734,7 +36752,7 @@
 · País: España
 · Presenta: Oscar Marin, Fernando Sosa.</desc>
     <category>Información, Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1719502" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1719502" />
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
@@ -37044,7 +37062,7 @@
 · País: España
 · Presenta: Oscar Marin, Fernando Sosa.</desc>
     <category>Información, Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1719502" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1719502" />
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
@@ -37384,7 +37402,7 @@
 · País: España
 · Presenta: Oscar Marin, Fernando Sosa.</desc>
     <category>Información, Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1719502" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1719502" />
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
@@ -40475,21 +40493,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217060500 +0100" stop="20261217063000 +0100" channel="Esport 3">
-    <title>Espòiler T2026 · El Mazda CX-80, el Citroën C5 Aircross, el Mini John Cooper Works Cabrio i el nou con..</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
-    <desc>(Entretenimiento,Magacín) Un programa dedicat al món dels cotxes, el caravaning i, les darreres novetats del sector.
-· País: España</desc>
-    <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T4341951" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217063000 +0100" stop="20261217065000 +0100" channel="Esport 3">
+	<programme start="20261217062600 +0100" stop="20261217064700 +0100" channel="Esport 3">
     <title>3CatInfo Esports</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
@@ -40503,7 +40507,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217065000 +0100" stop="20261217082000 +0100" channel="Esport 3">
+	<programme start="20261217064700 +0100" stop="20261217081800 +0100" channel="Esport 3">
     <title>Onze</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Programa d'esports, que repassa l'actualitat del futbol i la lliga.
@@ -40518,7 +40522,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217082000 +0100" stop="20261217100000 +0100" channel="Esport 3">
+	<programme start="20261217081800 +0100" stop="20261217100100 +0100" channel="Esport 3">
     <title>Liga de Campeones F T26/27 · Jornada 6: Bayern - Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Les transmissions en directe dels partits i els resums més destacats de la gran competició femenina del futbol europeu.
@@ -40529,7 +40533,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261217100000 +0100" stop="20261217104400 +0100" channel="Esport 3">
+	<programme start="20261217100100 +0100" stop="20261217104500 +0100" channel="Esport 3">
     <title>Ben Fogle: Return to the Wild · Bulgaria</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Documental) En Ben viatja a Noruega, al cercle polar àrtic per posar-se al dia amb en Randi cinc anys més tard.
@@ -40544,7 +40548,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217104400 +0100" stop="20261217113000 +0100" channel="Esport 3">
+	<programme start="20261217104500 +0100" stop="20261217112900 +0100" channel="Esport 3">
     <title>Ben Fogle: Return to the Wild · Bulgaria</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Documental) En Ben viatja a Noruega, al cercle polar àrtic per posar-se al dia amb en Randi cinc anys més tard.
@@ -40559,7 +40563,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217113000 +0100" stop="20261217130000 +0100" channel="Esport 3">
+	<programme start="20261217112900 +0100" stop="20261217130000 +0100" channel="Esport 3">
     <title>Onze</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Programa d'esports, que repassa l'actualitat del futbol i la lliga.
@@ -40574,7 +40578,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217130000 +0100" stop="20261217140000 +0100" channel="Esport 3">
+	<programme start="20261217130000 +0100" stop="20261217150400 +0100" channel="Esport 3">
     <title>Esport Club</title>
     <sub-title>2009 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Magazín que fa un repàs de l'actualitat esportiva del dia.
@@ -40589,22 +40593,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217140000 +0100" stop="20261217150000 +0100" channel="Esport 3">
-    <title>Esport Club</title>
-    <sub-title>2009 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Magazín que fa un repàs de l'actualitat esportiva del dia.
-· País: España
-· Presenta: Jordi Sanuy, Victor Patsi.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T817655" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217150000 +0100" stop="20261217152600 +0100" channel="Esport 3">
+	<programme start="20261217150400 +0100" stop="20261217153100 +0100" channel="Esport 3">
     <title>GR Barcelona T1 · Menjant-nos la ciutat</title>
     <sub-title>2014 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Magacín) La cuina de Barcelona, i de Catalunya, és coneguda arreu del món.
@@ -40621,7 +40610,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217152600 +0100" stop="20261217155100 +0100" channel="Esport 3">
+	<programme start="20261217153100 +0100" stop="20261217155600 +0100" channel="Esport 3">
     <title>Volcanes y hombres: Japon - Sakurajima · Volcans i homes: El Sakurajima. Viure sota la cendra</title>
     <sub-title>2018 | TP | ★5.8/10</sub-title>
     <desc>(Documentales,Naturaleza) Arnaud Guérin ens porta aI Japó, a l'illa de Kyushu, on hi ha el volcà Sakurajima.
@@ -40637,7 +40626,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217155100 +0100" stop="20261217161700 +0100" channel="Esport 3">
+	<programme start="20261217155600 +0100" stop="20261217162100 +0100" channel="Esport 3">
     <title>Volcanes y hombres: Japon - Unzen · Volcans i homes: L'Unzen. Homes contra un gegant</title>
     <sub-title>2018 | TP | ★5.8/10</sub-title>
     <desc>(Documentales,Naturaleza) Arnaud Guérin ens porta aI Japó, a l'illa de Kyushu, on hi ha el volcà Unzen.
@@ -40652,7 +40641,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217161700 +0100" stop="20261217164200 +0100" channel="Esport 3">
+	<programme start="20261217162100 +0100" stop="20261217164500 +0100" channel="Esport 3">
     <title>Volcanes y hombres: Guatemala - Maya · Volcans i homes: El Santiaguito. Volcans en terra Maia</title>
     <sub-title>2018 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) En aquest episodi, Arnaud Guérin, geòleg i fotògraf professional, ens porta a Guatemala, on hi ha un volcà molt jove, de només 90 anys, el Santiaguito. Entre d'altres coses, l'acompanyarem en la seva visita al volcà Santa María.
@@ -40669,7 +40658,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217164200 +0100" stop="20261217170800 +0100" channel="Esport 3">
+	<programme start="20261217164500 +0100" stop="20261217171000 +0100" channel="Esport 3">
     <title>Volcanes y hombres: Guatemala - Fuego · Volcans i homes: Guatemala - Fuego</title>
     <sub-title>2018 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) Els homes han creat vincles únics amb els gegants de foc. El geòleg Arnaud Guérin recorre els volcans actius del planeta per a conèixer als que viuen més prop d'ells.
@@ -40685,7 +40674,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217170800 +0100" stop="20261217171300 +0100" channel="Esport 3">
+	<programme start="20261217171000 +0100" stop="20261217171600 +0100" channel="Esport 3">
     <title>Xarxa Natura</title>
     <sub-title>2016 | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) Repàs als parcs naturals protegits de Catalunya inclosos a Xarxa Natura 2000.
@@ -40696,7 +40685,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217171300 +0100" stop="20261217171800 +0100" channel="Esport 3">
+	<programme start="20261217171600 +0100" stop="20261217172300 +0100" channel="Esport 3">
     <title>Xarxa Natura</title>
     <sub-title>2016 | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) Repàs als parcs naturals protegits de Catalunya inclosos a Xarxa Natura 2000.
@@ -40707,18 +40696,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217171800 +0100" stop="20261217172500 +0100" channel="Esport 3">
-    <title>Xarxa Natura</title>
-    <sub-title>2016 | ★6.0/10</sub-title>
-    <desc>(Documentales,Naturaleza) Repàs als parcs naturals protegits de Catalunya inclosos a Xarxa Natura 2000.
-· País: España</desc>
-    <category>Documentales, Naturaleza</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T1310909" />
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217172500 +0100" stop="20261217180000 +0100" channel="Esport 3">
+	<programme start="20261217172300 +0100" stop="20261217175700 +0100" channel="Esport 3">
     <title>ZZ · Zona Zàping</title>
     <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.
@@ -40734,7 +40712,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217180000 +0100" stop="20261217190000 +0100" channel="Esport 3">
+	<programme start="20261217175700 +0100" stop="20261217190000 +0100" channel="Esport 3">
     <title>Esport Club</title>
     <sub-title>2009 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Magazín que fa un repàs de l'actualitat esportiva del dia.
@@ -40779,7 +40757,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217210000 +0100" stop="20261217212600 +0100" channel="Esport 3">
+	<programme start="20261217210000 +0100" stop="20261217212700 +0100" channel="Esport 3">
     <title>E3 Noticies</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Documentales,Deportes) L'espai ofereix les notícies més destacades de l'actualitat esportiva.
@@ -40790,7 +40768,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217212600 +0100" stop="20261217215200 +0100" channel="Esport 3">
+	<programme start="20261217212700 +0100" stop="20261217215300 +0100" channel="Esport 3">
     <title>Espòiler T2026 · El Mazda CX-80, el Citroën C5 Aircross, el Mini John Cooper Works Cabrio i el nou con..</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Entretenimiento,Magacín) Un programa dedicat al món dels cotxes, el caravaning i, les darreres novetats del sector.
@@ -40804,7 +40782,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217215200 +0100" stop="20261217220500 +0100" channel="Esport 3">
+	<programme start="20261217215300 +0100" stop="20261217220600 +0100" channel="Esport 3">
     <title>El Temps de Neu canvia de pista</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) "Temps de neu" és un programa dedicat a divulgar tot allò referent a la neu, activitats esportives i tota mena de competicions, tant oficials com amateurs. Intentem mostrar llocs i activitats arreu de Catalunya o del món sencer.
@@ -40818,7 +40796,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217220500 +0100" stop="20261217230000 +0100" channel="Esport 3">
+	<programme start="20261217220600 +0100" stop="20261217230000 +0100" channel="Esport 3">
     <title>Billar a 3 bandes: PBA Team League</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Programa deportes) Billar a 3 bandes.</desc>
@@ -40840,7 +40818,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218003000 +0100" stop="20261218005000 +0100" channel="Esport 3">
+	<programme start="20261218003000 +0100" stop="20261218005100 +0100" channel="Esport 3">
     <title>3CatInfo Esports</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
@@ -40854,7 +40832,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218005000 +0100" stop="20261218022000 +0100" channel="Esport 3">
+	<programme start="20261218005100 +0100" stop="20261218022200 +0100" channel="Esport 3">
     <title>Onze</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Programa d'esports, que repassa l'actualitat del futbol i la lliga.
@@ -40869,7 +40847,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218022000 +0100" stop="20261218024000 +0100" channel="Esport 3">
+	<programme start="20261218022200 +0100" stop="20261218024300 +0100" channel="Esport 3">
     <title>3CatInfo Esports</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
@@ -40883,7 +40861,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218024000 +0100" stop="20261218041000 +0100" channel="Esport 3">
+	<programme start="20261218024300 +0100" stop="20261218041400 +0100" channel="Esport 3">
     <title>Tot Costa</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Jordi Costa i Sònia Gelmà analitzen diàriament de manera rigorosa, però també amb un to desenfadat, tota l'actualitat esportiva.
@@ -40898,7 +40876,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218041000 +0100" stop="20261218043000 +0100" channel="Esport 3">
+	<programme start="20261218041400 +0100" stop="20261218043400 +0100" channel="Esport 3">
     <title>3CatInfo Esports</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Información,Informativo) Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
@@ -40912,14 +40890,14 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218043000 +0100" stop="20261218052300 +0100" channel="Esport 3">
+	<programme start="20261218043400 +0100" stop="20261218052600 +0100" channel="Esport 3">
     <title>Billar a 3 bandes: PBA Team League</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Programa deportes) Billar a 3 bandes.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T4480112" />
 	</programme>
-	<programme start="20261218052300 +0100" stop="20261218055000 +0100" channel="Esport 3">
+	<programme start="20261218052600 +0100" stop="20261218060000 +0100" channel="Esport 3">
     <title>E3 Noticies</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Documentales,Deportes) L'espai ofereix les notícies més destacades de l'actualitat esportiva.
@@ -40930,7 +40908,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218055000 +0100" stop="20261218065500 +0100" channel="Esport 3">
+	<programme start="20261218060000 +0100" stop="20261218060500 +0100" channel="Esport 3">
     <title>ZZ · Zona Zàping</title>
     <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Espai setmanal que ofereix un recull de les imatges més espectaculars, curioses o actuals de continguts esportius que ofereixen les diferents cadenes de televisió, tant estatals com internacionals.
@@ -40941,6 +40919,31 @@
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MTV3CATF4110966" />
 		<rating system="ES">
 			<value>7</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261218060500 +0100" stop="20261218063500 +0100" channel="Esport 3">
+    <title>Top gols T26/27 · Jornada 16</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) Top gols La Lliga.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T4478546" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261218063500 +0100" stop="20261218065500 +0100" channel="Esport 3">
+    <title>3CatInfo Esports</title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <desc>(Información,Informativo) Cada mitjanit, 3CatInfo Esports repassa l'actualitat esportiva del dia. Amb la mirada posada a les principals competicions, i les imatges més espectaculars del món de l'esport.
+· País: España</desc>
+    <category>Información, Informativo</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T4127942" />
+		<rating system="ES">
+			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.2/10</value>
@@ -48147,9 +48150,9 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217111700 +0100" stop="20261217120600 +0100" channel="M+ Originales">
+	<programme start="20261217111700 +0100" stop="20261217120000 +0100" channel="M+ Originales">
     <title>Resumen Copa del Rey T26/27 · Dieciseisavos de final: 16/12/2026</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -48157,11 +48160,8 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>8.0/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261217120600 +0100" stop="20261217121500 +0100" channel="M+ Originales">
+	<programme start="20261217120000 +0100" stop="20261217120900 +0100" channel="M+ Originales">
     <title>Así se hizo 'La bola negra'. Pruebas de cámara</title>
     <sub-title>2026 | ⑯ | ★7.2/10</sub-title>
     <desc>(Entretenimiento) Javier Calvo y Gris Jornada nos guían a lo largo de las pruebas de cámara que realizaron antes y durante el rodaje de 'La bola negra’.
@@ -48176,7 +48176,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217121500 +0100" stop="20261217131100 +0100" channel="M+ Originales">
+	<programme start="20261217120900 +0100" stop="20261217130500 +0100" channel="M+ Originales">
     <title>Cinco Tenedores T2 E4</title>
     <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento) La prestigiosa chef Carme Ruscalleda ejerce de juez en esta nueva competición en la que Juanma Castaño junto a Julio José Iglesias y Miki Nadal con Tamara Falcó deberán elaborar un plato de alta cocina con langosta como ingrediente principal.
@@ -48192,7 +48192,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217131100 +0100" stop="20261217140700 +0100" channel="M+ Originales">
+	<programme start="20261217130500 +0100" stop="20261217140100 +0100" channel="M+ Originales">
     <title>Superhumanos T1 · Aimaras, la vida en altura</title>
     <sub-title>2020 | TP | ★7.2/10</sub-title>
     <desc>(Entretenimiento) Raúl Gómez recorre el planeta en busca de "superhumanos". Su primer destino: el altiplano boliviano. Allí conoce a los aimaras, una comunidad precolombina que durante siglos se ha adaptado para poder vivir a más de 4 mil metros de altura.
@@ -48207,7 +48207,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217140700 +0100" stop="20261217150300 +0100" channel="M+ Originales">
+	<programme start="20261217140100 +0100" stop="20261217145700 +0100" channel="M+ Originales">
     <title>Muros: Por mis hijos</title>
     <sub-title>2024 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Actualidad) La cárcel se convierte en una herencia de la que es difícil huir, y muchos presos ven con miedo cómo sus propios hijos se pierden en el camino. Y para los que no habían estado nunca, se convierte en una mochila cargada de vergüenza para la familia.
@@ -48221,7 +48221,21 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217150300 +0100" stop="20261217153300 +0100" channel="M+ Originales">
+	<programme start="20261217145700 +0100" stop="20261217150500 +0100" channel="M+ Originales">
+    <title>El ser querido (Extras) T1 · Los actores</title>
+    <sub-title>2026 | ⑫ | ★5.6/10</sub-title>
+    <desc>(Cine,Making of) Rodrigo Sorogoyen, Javier Bardem, Victoria Luengo y el resto del equipo nos hablan del trabajo con los actores en "El ser querido" desde la construcción de las interpretaciones y la relación entre dirección y reparto hasta los imprevistos del rodaje.
+· País: España</desc>
+    <category>Cine, Making of</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4522598" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261217150500 +0100" stop="20261217153300 +0100" channel="M+ Originales">
     <title>Ilustres ignorantes T18 · Runners</title>
     <sub-title>2025 | ⑯ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) La humorista Martita de Graná y el actor Ernesto Alterio se sientan en la mesa de Ilustres para hablar de “Runners” ¿Qué opinan de ellos? ¿son o han sido runners? ¿les dieron una medalla en el colegio solo por participar?
@@ -48238,7 +48252,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217153300 +0100" stop="20261217161300 +0100" channel="M+ Originales">
+	<programme start="20261217153300 +0100" stop="20261217161400 +0100" channel="M+ Originales">
     <title>El consultorio de Berto T2 · La tochafobia y los pelinaranjas</title>
     <sub-title>2025 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) En este episodio de resolvemos un buen montón de dudas: sabremos durante cuánto tiempo hay que seguir guardando los dibujos de los hijos antes de tirarlos a la basura y conoceremos qué población tiene un nombre más erótico que Villaconejos.
@@ -48253,7 +48267,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217161300 +0100" stop="20261217165200 +0100" channel="M+ Originales">
+	<programme start="20261217161400 +0100" stop="20261217165200 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E5 · Cuando te pierdes en el bosque</title>
     <sub-title>2021 | ⑱ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) María, Cris y Esther se van de retiro espiritual los días previos a la boda de Esther. Gari y Xosé liman asperezas. Cris está obsesionada con Álex y se plantea si está siendo demasiado insistente con sus mensajes.
@@ -48270,7 +48284,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217165200 +0100" stop="20261217174900 +0100" channel="M+ Originales">
+	<programme start="20261217165200 +0100" stop="20261217175000 +0100" channel="M+ Originales">
     <title>Por cien millones T1 E2 · Barcelona</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) El secuestro de Quini sacude al país. Alfonso, Jorge y Salva, desbordados por la presión mediática, sus problemas familiares y el miedo a ser detenidos, intentan cobrar el rescate cuanto antes, pero ¿cómo pueden hacerlo sin que les pille la policía?
@@ -48287,7 +48301,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261217174900 +0100" stop="20261217180100 +0100" channel="M+ Originales">
+	<programme start="20261217175000 +0100" stop="20261217180100 +0100" channel="M+ Originales">
     <title>El ser querido (Extras) T1 · La secuencia de la caballa</title>
     <sub-title>2026 | ⑫ | ★5.6/10</sub-title>
     <desc>(Cine,Making of) Considerada por la crítica como uno de los momentos más soberbios y desgarradores del filme, conocemos cómo se hizo esta secuencia clímax de tensión. Rodrigo Sorogoyen y el equipo nos explican cómo se construyó desde distintos puntos de vista.
@@ -48550,7 +48564,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218050800 +0100" stop="20261218060100 +0100" channel="M+ Originales">
+	<programme start="20261218050800 +0100" stop="20261218060200 +0100" channel="M+ Originales">
     <title>Cinco Tenedores T2 E4</title>
     <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento) La prestigiosa chef Carme Ruscalleda ejerce de juez en esta nueva competición en la que Juanma Castaño junto a Julio José Iglesias y Miki Nadal con Tamara Falcó deberán elaborar un plato de alta cocina con langosta como ingrediente principal.
@@ -48566,7 +48580,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218060100 +0100" stop="20261218065400 +0100" channel="M+ Originales">
+	<programme start="20261218060200 +0100" stop="20261218065400 +0100" channel="M+ Originales">
     <title>Superhumanos T1 · Bajau, vivir bajo el agua</title>
     <sub-title>2020 | TP | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Raúl se desplaza al sureste asiático para conocer a los bajau, una comunidad de buceadores extraordinarios. Convivirá con una familia de pescadores tradicionales, que le demostrarán sus habilidades innatas como apneistas.
@@ -48664,7 +48678,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218105700 +0100" stop="20261218120300 +0100" channel="M+ Originales">
+	<programme start="20261218105700 +0100" stop="20261218120100 +0100" channel="M+ Originales">
     <title>Un lugar llamado mundo T1 E3 · [Ep.3] Benjamin Biolay, Soleá Morente y Los Evangelistas y Carl Bârat</title>
     <sub-title>2013 | TP | ★6.0/10</sub-title>
     <desc>(Música,Programa de música) Programa creado por Toni Garrido, dirigido por David Trueba y presentado por Javier Limón que gira en torno a la música y los músicos. En este programa participan: Benjamin Biolay, Soleá Morente y Los Evangelistas y Carl Bârat.
@@ -48679,33 +48693,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218120300 +0100" stop="20261218130700 +0100" channel="M+ Originales">
-    <title>DIRECTO Dieciseisavos de final: 17/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
-· País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/M2731048V4421648" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261218130700 +0100" stop="20261218133700 +0100" channel="M+ Originales">
-    <title>Bakalá T26/27 E15</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
-· País: España
-· Presenta: Raúl Pérez.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4414959" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261218133700 +0100" stop="20261218143300 +0100" channel="M+ Originales">
+	<programme start="20261218120100 +0100" stop="20261218125700 +0100" channel="M+ Originales">
     <title>Cinco Tenedores T2 E2</title>
     <sub-title>2022 | TP | ★6.2/10</sub-title>
     <desc>(Entretenimiento) Cinco Tenedores recibe Martín Berasategui como chef invitado. Para intentar conquistar su paladar con un plato elaborado con pichón, se enfrentan cocinando Juanma Castaño, que cuenta con la ayuda de Boris Izaguirre y Miki Nadal con la de Xavier Sardá.
@@ -48721,7 +48709,33 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218143300 +0100" stop="20261218152900 +0100" channel="M+ Originales">
+	<programme start="20261218125700 +0100" stop="20261218140100 +0100" channel="M+ Originales">
+    <title>DIRECTO Dieciseisavos de final: 17/12/2026 T26/27 · Resumen Copa del Rey</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/M2731048V4421648" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261218140100 +0100" stop="20261218143100 +0100" channel="M+ Originales">
+    <title>Bakalá T26/27 E15</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
+· País: España
+· Presenta: Raúl Pérez.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4414959" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261218143100 +0100" stop="20261218152900 +0100" channel="M+ Originales">
     <title>Superhumanos T1 · Bajau, vivir bajo el agua</title>
     <sub-title>2020 | TP | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Raúl se desplaza al sureste asiático para conocer a los bajau, una comunidad de buceadores extraordinarios. Convivirá con una familia de pescadores tradicionales, que le demostrarán sus habilidades innatas como apneistas.
@@ -48750,7 +48764,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218162400 +0100" stop="20261218170200 +0100" channel="M+ Originales">
+	<programme start="20261218162400 +0100" stop="20261218170300 +0100" channel="M+ Originales">
     <title>Ilustres ignorantes T18 · El apocalipsis</title>
     <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
     <desc>(Entretenimiento,Humor) Los cómicos Lalachus y David Broncano visitan el plató de Ilustres para hablar sobre el “Apocalipsis” ¿Cómo creen que será el apocalipsis: guerra nuclear, virus, apocalipsis zombi…? ¿Qué es lo último que les gustaría hacer antes del apocalipsis?
@@ -48767,7 +48781,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218170200 +0100" stop="20261218175100 +0100" channel="M+ Originales">
+	<programme start="20261218170300 +0100" stop="20261218175100 +0100" channel="M+ Originales">
     <title>El consultorio de Berto T2 · Eva Soriano y los ojizarcos con alipori</title>
     <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
     <desc>(Entretenimiento,Humor) Hoy en 'El Consultorio de Berto' la invitada es la alta, desgarbada y "medio guapa" Eva Soriano. Eva se marca, junto a Berto Romero, una cumbia dedicada a Batman, el Caballero Oscuro, y confiesa que practica el "petting" inmobiliario.
@@ -48799,7 +48813,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218182500 +0100" stop="20261218192100 +0100" channel="M+ Originales">
+	<programme start="20261218182500 +0100" stop="20261218192000 +0100" channel="M+ Originales">
     <title>Por cien millones T1 E3 · Ginebra</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Cuando parece todo perdido, se abre la posibilidad de cobrar el rescate mediante una transferencia bancaria en Suiza. Alfonso viaja hasta allí. Los cien millones de pesetas están cerca. Pero la policía encuentra el zulo y libera a Quini.
@@ -48816,7 +48830,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218192100 +0100" stop="20261218195000 +0100" channel="M+ Originales">
+	<programme start="20261218192000 +0100" stop="20261218195000 +0100" channel="M+ Originales">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
@@ -64041,22 +64055,6 @@
 			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261217091400 +0000" stop="20261217110353 +0000" channel="Sony One Hits Comedia">
-    <title>Dick y Jane Ladrones de Risa</title>
-    <desc>Nada más ascender, el ambicioso Dick se ve obligado a comparecer ante las cámaras de televisión para explicar por qué el presidente de su</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293966839_5_20251031T214703367Z_91_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261217110353 +0000" stop="20261217131331 +0000" channel="Sony One Hits Comedia">
-    <title>Paternidad</title>
-    <desc>Kevin Hart protagoniza esta conmovedora historia real sobre un padre viudo que se enfrenta a dudas, miedos, angustias y pañales sucios mie</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869280567_4_20250508T202421167Z_76_imageprocessorclient-tvplus-linear-6fb5b47f79-nj5gx.jpeg"/>
-    <rating>
-      <value>7</value>
-    </rating>
-  </programme>
   <programme start="20261217131331 +0000" stop="20261217150410 +0000" channel="Sony One Hits Comedia">
     <title>Superpoli De Centro Comercial</title>
     <desc>Paul Blart es un padre soltero del extrarradio. Intenta ganarse la vida como guardia de seguridad en un gran centro comercial de Nueva Jer</desc>
@@ -64067,21 +64065,17 @@
     <desc>Sonny Koufax (ADAM SANDLER) tiene 32 años y pasó toda su vida evadiendo responsabilidades. Cuando su novia lo deja por un hombre mayor, de</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2385535113_1_20261118T200409868Z_60_imageprocessorclient-tvplus-linear-b5879c6c6-qmxh6.png"/>
   </programme>
-  <programme start="20261217085911 +0000" stop="20261217105506 +0000" channel="Sony One Hits Acción">
-    <title>Resident Evil</title>
-    <sub-title>Ultratumba</sub-title>
-    <desc>Alice (Milla Jovovich) está de vuelta en la cuarta entrega de la saga Resident Evil.  Ahora, sin poderes superhumanos, se unirá a sus comp</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1481174926_0_20251227T045933559Z_94_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.png"/>
-    <rating>
-      <value>12</value>
-    </rating>
+  <programme start="20261217165647 +0000" stop="20261217183912 +0000" channel="Sony One Hits Comedia">
+    <title>The Animal (2001)</title>
+    <desc>Puede que no parezca mucho, pero lo que cuenta está dentro. El genio de la comedia Rob Schneider (Deuce Bigalow: Male Gigolo, Big Daddy),</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869315579_0_20250508T202412813Z_102_imageprocessorclient-tvplus-linear-6fb5b47f79-btpzm.png"/>
   </programme>
-  <programme start="20261217105506 +0000" stop="20261217131513 +0000" channel="Sony One Hits Acción">
-    <title>Stealth</title>
-    <desc>Un escuadrón de pilotos de élite se embarca en una peligrosa misión. Intentan neutralizar un prototipo de avión de combate que está fuera</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2163044415_0_20260903T213245296Z_51_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
+  <programme start="20261217183912 +0000" stop="20261217205738 +0000" channel="Sony One Hits Comedia">
+    <title>Hitch: Especialista en ligues</title>
+    <desc>En esta sofisticada comedia romántica Alex "Hitch" Hitchens (Will Smith) es un legendario (y deliberadamente anónimo) "doctor de citas", q</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1585625659_0_20260130T004649145Z_109_imageprocessorclient-tvplus-linear-85d7d49859-5pt4p.jpeg"/>
     <rating>
-      <value>12</value>
+      <value>7</value>
     </rating>
   </programme>
   <programme start="20261217131513 +0000" stop="20261217150657 +0000" channel="Sony One Hits Acción">
@@ -64097,6 +64091,23 @@
     <sub-title>Venganza</sub-title>
     <desc>El mortífero virus T de la Corporación Umbrella se extiende por el planeta y transforma a gente común y corriente en legiones de muertos v</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1481138039_4_20251227T045943872Z_51_imageprocessorclient-tvplus-linear-85d7d49859-9m9zg.png"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261217170205 +0000" stop="20261217185800 +0000" channel="Sony One Hits Acción">
+    <title>Resident Evil</title>
+    <sub-title>Ultratumba</sub-title>
+    <desc>Alice (Milla Jovovich) está de vuelta en la cuarta entrega de la saga Resident Evil.  Ahora, sin poderes superhumanos, se unirá a sus comp</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1481174926_0_20251227T045933559Z_94_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.png"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261217185800 +0000" stop="20261217211807 +0000" channel="Sony One Hits Acción">
+    <title>Stealth</title>
+    <desc>Un escuadrón de pilotos de élite se embarca en una peligrosa misión. Intentan neutralizar un prototipo de avión de combate que está fuera</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2163044415_0_20260903T213245296Z_51_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
     <rating>
       <value>12</value>
     </rating>
@@ -64196,7 +64207,7 @@
 · País: Estados Unidos y Reino Unido
 · Productora: National Geographic Channel.</desc>
     <category>Documentales, Sociedad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3792951" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3792950" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -80307,28 +80318,6 @@
 			<value>16</value>
 		</rating>
 	</programme>
-  <programme start="20261217082855 +0000" stop="20261217101035 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>Hiena salvaje</title>
-    <episode-num system="original-air-date">19790101000000 +0000</episode-num>
-    <desc>Shing Lung (Jackie Chan) pasó toda su niñez aprendiendo el estilo secreto de Kung Fu de su abuelo. Su abuelo siempre lo advirtió de mantener el secreto del arte, pero Lung nunca rechazaba una pelea, lo que originó desastrosos resultados.</desc>
-    <icon src="https://images.pluto.tv/episodes/655cc5f22085480014d22ab2/poster_1769188322194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19790101</date>
-    <series-id system="pluto">655cc5f02085480014d22a94</series-id>
-    <category>Action Comedies</category>
-    <category>Movie</category>
-    <category>Action</category>
-  </programme>
-  <programme start="20261217101035 +0000" stop="20261217113557 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>El super chef</title>
-    <episode-num system="original-air-date">19970131000000 +0000</episode-num>
-    <desc>Un cocinero chino accidentalmente se ve envuelto en un reportaje que se está filmando sobre un intercambio de droga que resulta fallido. La mafia comienza a perseguirle para conseguir la cinta.</desc>
-    <icon src="https://images.pluto.tv/episodes/655cbeea1d1d8e00135eca3f/poster_1782269644686.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19970131</date>
-    <series-id system="pluto">655cbee81d1d8e00135eca20</series-id>
-    <category>Action Comedies</category>
-    <category>Movie</category>
-    <category>Action</category>
-  </programme>
   <programme start="20261217113557 +0000" stop="20261217133122 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Jui kuen - El Mono Borracho en el Ojo del Tigre</title>
     <episode-num system="original-air-date">19780101000000 +0000</episode-num>
@@ -80366,9 +80355,9 @@
     <icon src="https://images.pluto.tv/episodes/67b5b84a5d2668ecc5083e62/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20171225</date>
     <series-id system="pluto">67b5b8485d2668ecc5083e40</series-id>
-    <category>Drama</category>
     <category>Movie</category>
     <category>Foreign Drama</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217191851 +0000" stop="20261217204903 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Prisioneros del sol</title>
@@ -80408,30 +80397,32 @@
     <date>00010101</date>
     <series-id system="pluto">6a0af6d05992de5f7261f7a4</series-id>
     <category>B-Movie Horror</category>
-    <category>Movie</category>
     <category>Horror</category>
-  </programme>
-  <programme start="20261217075225 +0000" stop="20261217100546 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Death Note</title>
-    <episode-num system="original-air-date">20060617000000 +0000</episode-num>
-    <desc>El brillante estudiante Light Yagami encuentra un "Death Note" con el que, asistido por el Shinigami Ryuk, decide matar criminales. Su plan se tuerce cuando L, un genio detective, inicia una cacería para descubrir su identidad.</desc>
-    <icon src="https://images.pluto.tv/episodes/6970a947b06fa36c2b679e13/poster_1777924441480.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20060617</date>
-    <series-id system="pluto">6970a945b06fa36c2b679df3</series-id>
-    <category>Anime</category>
-    <category>Anime Series</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261217100546 +0000" stop="20261217122713 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Death Note: El nuevo mundo</title>
-    <episode-num system="original-air-date">20160921000000 +0000</episode-num>
-    <desc>Diez años tras Light y L, seis Death Notes desatan el ciber-terrorismo. Sus herederos se enfrentan por el control, mientras el agente Mishima lucha para evitar que la nueva batalla destruya el mundo.</desc>
-    <icon src="https://images.pluto.tv/episodes/6970a949b06fa36c2b68000a/poster_1768991050527.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20160921</date>
-    <series-id system="pluto">6970a948b06fa36c2b67ffea</series-id>
-    <category>Anime</category>
-    <category>Anime Series</category>
+  <programme start="20261218021646 +0000" stop="20261218035934 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Ong Bak 2</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un joven boxeador tailandés aprende las habilidades y el significado profundo de las artes marciales.</desc>
+    <icon src="https://images.pluto.tv/episodes/6758236e091e240013522296/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6758236c091e240013522276</series-id>
     <category>Movie</category>
+    <category>Action</category>
+  </programme>
+  <programme start="20261218035934 +0000" stop="20261218053614 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>CAT. 8</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">6a281f3f7918fece01139947</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Con la esperanza de presentar un sistema de defensa global fiable, una científica desencadena un desastre magnético.</desc>
+    <icon src="https://images.pluto.tv/series/6a281f3b7918fece01133712/tile_1781014332633.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">6a281f3b7918fece01133712</series-id>
+    <sub-title>Primera parte</sub-title>
+    <category>Adventure</category>
+    <category>Action</category>
+    <category>Series</category>
   </programme>
   <programme start="20261217122713 +0000" stop="20261217141101 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>El caso de Hana y Alice</title>
@@ -80440,9 +80431,9 @@
     <icon src="https://images.pluto.tv/episodes/6984be81acf7dd3dc4f43d93/poster_1770307202600.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20150220</date>
     <series-id system="pluto">6984be80acf7dd3dc4f43d73</series-id>
-    <category>Anime</category>
     <category>Anime Series</category>
     <category>Movie</category>
+    <category>Anime</category>
   </programme>
   <programme start="20261217141101 +0000" stop="20261217153952 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>El túnel de los deseos</title>
@@ -80451,9 +80442,9 @@
     <icon src="https://images.pluto.tv/episodes/69f06ea1fe5af36223b5e1a2/poster_1777364642082.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220909</date>
     <series-id system="pluto">69f06ea0fe5af36223b5e182</series-id>
-    <category>Anime</category>
     <category>Anime Feature Films</category>
     <category>Movie</category>
+    <category>Anime</category>
   </programme>
   <programme start="20261217153952 +0000" stop="20261217185912 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Hijos de Dune</title>
@@ -80472,8 +80463,8 @@
     <icon src="https://images.pluto.tv/episodes/636a6ef63cd246001343e17c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">636a6ef53cd246001343e174</series-id>
-    <category>Movie</category>
     <category>Science fiction</category>
+    <category>Movie</category>
     <category>Action</category>
   </programme>
   <programme start="20261217202612 +0000" stop="20261217220839 +0000" channel="5f6a38eaa5b68b0007a00e7a">
@@ -80516,15 +80507,15 @@
     <category>Movie</category>
     <category>Science fiction</category>
   </programme>
-  <programme start="20261217095008 +0000" stop="20261217112708 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Past Sins</title>
-    <episode-num system="original-air-date">20060101000000 +0000</episode-num>
-    <desc>Donna, una prestigiosa abogada, debe defender el caso de una mujer cuyo ADN ha sido encontrado en un asesinato cometido hace 20 años.</desc>
-    <icon src="https://images.pluto.tv/episodes/5f4b5f0c61f1b1001afedba9/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20060101</date>
-    <series-id system="pluto">5f4b5f0b61f1b1001afedba1</series-id>
+  <programme start="20261218045518 +0000" stop="20261218063101 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>White Space</title>
+    <episode-num system="original-air-date">20151211000000 +0000</episode-num>
+    <desc>La tripulación de una nave pesquera espacial se enfrenta a una criatura cósmica gigantesca y mortal mientras opera en un sector inexplorado del espacio.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abfe3109abe27364cf23354/poster_1790960403326.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20151211</date>
+    <series-id system="pluto">6abfe3109abe27364cf23335</series-id>
     <category>Movie</category>
-    <category>Thriller</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261217112708 +0000" stop="20261217130208 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Acoso perfecto</title>
@@ -80616,16 +80607,26 @@
     <category>Movie</category>
     <category>Thriller</category>
   </programme>
-  <programme start="20261217081941 +0000" stop="20261217103541 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>El Lute II: Mañana seré libre</title>
-    <episode-num system="original-air-date">19880101000000 +0000</episode-num>
-    <desc>El Lute escapa de la prisión de El Puerto de Santa María. Lo primero que hace tras su huida es acudir a sus hermanos para pedirles ayuda.</desc>
-    <icon src="https://images.pluto.tv/episodes/62a9e1ec65c30400136adbbd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19880101</date>
-    <series-id system="pluto">62a9e1ea65c30400136adbb6</series-id>
-    <category>Drama</category>
+  <programme start="20261218024122 +0000" stop="20261218041240 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Puntos extra por asesinato</title>
+    <episode-num system="original-air-date">20240101000000 +0000</episode-num>
+    <desc>Maisy se traslada a la universidad de su difunta hermana para investigar las circunstancias de su muerte.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a4cc461920a04f6d754ffaa/poster_1783415922438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20240101</date>
+    <series-id system="pluto">6a4cc460920a04f6d754ff8a</series-id>
     <category>Movie</category>
-    <category>Biographical Drama</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261218041240 +0000" stop="20261218054609 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Mi obsesión por Rachel</title>
+    <episode-num system="original-air-date">20131028000000 +0000</episode-num>
+    <desc>Rachel inicia una relación con Craig, un hombre encantador que irrumpe en su vida con un romanticismo inesperado. Todo parece perfecto… hasta que su verdadera personalidad comienza a salir a la luz.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a22b2490eeacb372366dfa0/poster_1785234602292.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20131028</date>
+    <series-id system="pluto">6a22b0699ee0ad741b1ba390</series-id>
+    <category>B-Movie Horror</category>
+    <category>Horror</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261217103541 +0000" stop="20261217131941 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La decisión de Sophie</title>
@@ -80634,9 +80635,9 @@
     <icon src="https://images.pluto.tv/episodes/62384c84ff21e500131cb334/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19820101</date>
     <series-id system="pluto">62384c82ff21e500131cb32d</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Biographical Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217131941 +0000" stop="20261217152441 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>El Lute: Camina o revienta</title>
@@ -80645,9 +80646,9 @@
     <icon src="https://images.pluto.tv/episodes/62a9e1e965c30400136adae4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19870101</date>
     <series-id system="pluto">62a9e1e665c30400136adadd</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Biographical Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217152441 +0000" stop="20261217170441 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Concursante</title>
@@ -80656,9 +80657,9 @@
     <icon src="https://images.pluto.tv/episodes/5f6207fcfb35bf001af7bef9/poster_1769034610504.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20060101</date>
     <series-id system="pluto">5f6207fafb35bf001af7bef1</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Independent Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217170441 +0000" stop="20261217185641 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Darkness</title>
@@ -80668,8 +80669,8 @@
     <date>20020101</date>
     <series-id system="pluto">5f4e182dfa72a5001a5fa5d0</series-id>
     <category>Horror Classics</category>
-    <category>Movie</category>
     <category>Horror</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261217185641 +0000" stop="20261217210341 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La caza</title>
@@ -80678,8 +80679,8 @@
     <icon src="https://images.pluto.tv/episodes/60dabf4ab8187f00136b1ef9/poster_1779180319318.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130419</date>
     <series-id system="pluto">60dabf49b8187f00136b1ef3</series-id>
-    <category>Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217210341 +0000" stop="20261217231341 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Amor y otras drogas</title>
@@ -80688,8 +80689,8 @@
     <icon src="https://images.pluto.tv/episodes/6076b681235736001ac445c1/poster_1778510162504.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20101124</date>
     <series-id system="pluto">6076b680235736001ac445bb</series-id>
-    <category>Romance</category>
     <category>Romantic comedy</category>
+    <category>Romance</category>
     <category>Movie</category>
   </programme>
   <programme start="20261217231341 +0000" stop="20261218004353 +0000" channel="5f1ac1f1b66c76000790ef27">
@@ -80709,34 +80710,29 @@
     <icon src="https://images.pluto.tv/episodes/670e1f9d7dcabd0013bc14eb/poster_1769575681462.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20040101</date>
     <series-id system="pluto">670e1f9c7dcabd0013bc14cb</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Independent Drama</category>
-  </programme>
-  <programme start="20261217083542 +0000" stop="20261217101254 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Arena En Los Bolsillos</title>
-    <episode-num system="original-air-date">20060318000000 +0000</episode-num>
-    <desc>Cuatro jóvenes de la periferia de Madrid emprenden un viaje hacia el mar para escapar de la realidad que los rodea. En el camino descubrirán el amor, la solidaridad y dejarán su huella en cada lugar: un graffiti como símbolo de su identidad.</desc>
-    <icon src="https://images.pluto.tv/episodes/6aacfac1ed186c2c8530ebe2/poster_1789721282270.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20060318</date>
-    <series-id system="pluto">6aacfac0ed186c2c8530ebbe</series-id>
-    <category>Drama</category>
     <category>Movie</category>
-    <category>Independent Drama</category>
+    <category>Drama</category>
   </programme>
-  <programme start="20261217101254 +0000" stop="20261217114946 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>La leyenda de Terramar</title>
-    <episode-num system="onscreen">S01E01</episode-num>
-    <episode-num system="pluto">6a281dc90aef1275c6f020bb</episode-num>
-    <episode-num system="original-air-date">20050120000000 +0000</episode-num>
-    <desc>Tras morir salvando a su pueblo de los atacantes, un mago da vida a un joven llamado Ged, que lo toma como aprendiz.</desc>
-    <icon src="https://images.pluto.tv/series/6a281dc80aef1275c6f0209b/tile_1781013961723.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
-    <date>20050120</date>
-    <series-id system="pluto">6a281dc80aef1275c6f0209b</series-id>
-    <sub-title>Parte 1</sub-title>
-    <category>Adventure</category>
-    <category>Series</category>
-    <category>Action</category>
+  <programme start="20261218021729 +0000" stop="20261218035227 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Love After Love</title>
+    <episode-num system="original-air-date">20180330000000 +0000</episode-num>
+    <desc>Tras la muerte de su padre, dos hijos se enfrentan a las pruebas de sus propias vidas mientras ven a su madre explorar sus propios comienzos.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a219fa0a87694f9963ac5e9/poster_1780588449288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180330</date>
+    <series-id system="pluto">6a219f9fa87694f9963ac5c9</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261218035227 +0000" stop="20261218054839 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Recuerdo</title>
+    <episode-num system="original-air-date">20170125000000 +0000</episode-num>
+    <desc>Gordon inventa la máquina "Rememory" que le permite ver los recuerdos tal y como fueron en realidad.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a219e35812ca10016665639/poster_1780588441917.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170125</date>
+    <series-id system="pluto">6a219e34812ca10016665618</series-id>
+    <category>Movie</category>
+    <category>Science fiction</category>
   </programme>
   <programme start="20261217114946 +0000" stop="20261217131946 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Love, Pain and Vice Versa</title>
@@ -80755,9 +80751,9 @@
     <icon src="https://images.pluto.tv/episodes/6a219cd67918fece01f17a8c/poster_1780587735257.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20000519</date>
     <series-id system="pluto">6a219cd57918fece01f17a6b</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Independent Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217151107 +0000" stop="20261217170507 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Rebelde entre el centeno</title>
@@ -80766,9 +80762,9 @@
     <icon src="https://images.pluto.tv/episodes/62876b1ce26cc40014b2ccec/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20160101</date>
     <series-id system="pluto">62876b18e26cc40014b2cce5</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Biographical Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217170507 +0000" stop="20261217190119 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Recuerdo</title>
@@ -80787,9 +80783,9 @@
     <icon src="https://images.pluto.tv/episodes/6a4cc71c3aa4669fc73c332c/poster_1783416605663.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20210101</date>
     <series-id system="pluto">6a4cc71b3aa4669fc73c330c</series-id>
-    <category>Drama</category>
-    <category>Movie</category>
     <category>Independent Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217203314 +0000" stop="20261217215114 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El Asesinato de Carrero Blanco</title>
@@ -80801,9 +80797,9 @@
     <date>00010101</date>
     <series-id system="pluto">5f4f5cf4fa72a5001a5fda6f</series-id>
     <sub-title>Capitulo 1</sub-title>
+    <category>Biographical Drama</category>
     <category>Drama</category>
     <category>Series</category>
-    <category>Biographical Drama</category>
   </programme>
   <programme start="20261217215114 +0000" stop="20261217232014 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El Asesinato de Carrero Blanco</title>
@@ -80815,9 +80811,9 @@
     <date>00010101</date>
     <series-id system="pluto">5f4f5cf4fa72a5001a5fda6f</series-id>
     <sub-title>Capitulo 2</sub-title>
+    <category>Biographical Drama</category>
     <category>Drama</category>
     <category>Series</category>
-    <category>Biographical Drama</category>
   </programme>
   <programme start="20261217232014 +0000" stop="20261218011514 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Conspiración en Berlín</title>
@@ -80839,25 +80835,15 @@
     <category>Movie</category>
     <category>Action</category>
   </programme>
-  <programme start="20261217085941 +0000" stop="20261217104247 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Con la magia en los zapatos</title>
-    <episode-num system="original-air-date">20150315000000 +0000</episode-num>
-    <desc>Un zapatero, aburrido de su vida cotidiana, tropieza con una reliquia mágica que le permite convertirse en otras personas y ver el mundo de otra manera.</desc>
-    <icon src="https://images.pluto.tv/episodes/6729e43d2678a5001418eec6/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20150315</date>
-    <series-id system="pluto">6729e43c2678a5001418eea6</series-id>
+  <programme start="20261218031214 +0000" stop="20261218050714 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Una Jornada Particular</title>
+    <episode-num system="original-air-date">19770101000000 +0000</episode-num>
+    <desc>Emocionante historia del romance sin futuro que en unas pocas horas, el día que se celebra un desfile por la llegada de Hitler a Italia, viven una sacrificada madre de familia y un locutor de radio que ha sido despedido por homosexual.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f4f5ceafa72a5001a5fd9bd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19770101</date>
+    <series-id system="pluto">5f4f5ceafa72a5001a5fd9b5</series-id>
     <category>Movie</category>
-    <category>Comedy</category>
-  </programme>
-  <programme start="20261217104247 +0000" stop="20261217123046 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Diferencias irreconciliables</title>
-    <episode-num system="original-air-date">19840928000000 +0000</episode-num>
-    <desc>Alternando entre el pasado y el presente, una niña precoz demanda a sus padres egoístas la emancipación, sorprendiéndolos a ambos.</desc>
-    <icon src="https://images.pluto.tv/episodes/69a061598c539e794a9239d7/poster_1772118362154.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19840928</date>
-    <series-id system="pluto">69a061588c539e794a9239b6</series-id>
-    <category>Movie</category>
-    <category>Comedy</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217123046 +0000" stop="20261217141647 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Una boda de muerte</title>
@@ -80876,8 +80862,8 @@
     <icon src="https://images.pluto.tv/episodes/68ff8ff96e0067f40d0bab67/poster_1761598025370.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">68ff8ff86e0067f40d0bab47</series-id>
-    <category>Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217154805 +0000" stop="20261217174150 +0000" channel="5f1ac8099c49f600076579b2">
     <title>El club de los incomprendidos</title>
@@ -80907,8 +80893,8 @@
     <icon src="https://images.pluto.tv/episodes/6076b675235736001ac4448d/poster_1779129721882.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20050308</date>
     <series-id system="pluto">6076b674235736001ac44487</series-id>
-    <category>Romance</category>
     <category>Romantic comedy</category>
+    <category>Romance</category>
     <category>Movie</category>
   </programme>
   <programme start="20261217211350 +0000" stop="20261217225316 +0000" channel="5f1ac8099c49f600076579b2">
@@ -80942,25 +80928,26 @@
     <category>Movie</category>
     <category>Action</category>
   </programme>
-  <programme start="20261217085034 +0000" stop="20261217102717 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>Espiando a los detectives</title>
-    <episode-num system="original-air-date">20080101000000 +0000</episode-num>
-    <desc>Un cinéfilo aficionado al cine negro hasta el extremo prueba de su propia medicina y ve cómo su vida da un vuelco de la mano de una extraña mujer fatal con una gran aventura en mente. A veces el amor supera a la ficción.</desc>
-    <icon src="https://images.pluto.tv/episodes/6ad634a9b60195e27eb03465/poster_1792423082593.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20080101</date>
-    <series-id system="pluto">6ad634a8b60195e27eb03447</series-id>
-    <category>Romance</category>
-    <category>Movie</category>
-  </programme>
-  <programme start="20261217102717 +0000" stop="20261217120857 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>Red Dog, una historia de lealtad</title>
-    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
-    <desc>Basada en una historia real, la película cuenta cómo un perro recorre Australia creando vínculos con los habitantes de un pueblo minero, convirtiéndose en un símbolo de amistad y lealtad.</desc>
-    <icon src="https://images.pluto.tv/episodes/69fb6c8ca3d970fa62b16b6f/poster_1778085005731.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20110101</date>
-    <series-id system="pluto">69fb6c8ca3d970fa62b16b4f</series-id>
+  <programme start="20261218022339 +0000" stop="20261218035421 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Sí quiero, pero no quiero</title>
+    <episode-num system="original-air-date">20040913000000 +0000</episode-num>
+    <desc>Lauren, una joven divorciada que trabaja organizando bodas, se enamora del novio de una de sus clientas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a21a1057c1064824542ed91/poster_1780588806130.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20040913</date>
+    <series-id system="pluto">6a21a1047c1064824542ed71</series-id>
     <category>Movie</category>
     <category>Comedy</category>
+  </programme>
+  <programme start="20261218035421 +0000" stop="20261218061121 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Los tigres del tren</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un ferroviario en la China de 1941 lucha contra los japoneses para lograr comida para los pobres. Pronto se embarcarán en una misión suicida para volar un puente.</desc>
+    <icon src="https://images.pluto.tv/episodes/5fe9b75e4aa70a001a4fd2c7/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">5fe9b75d4aa70a001a4fd2c1</series-id>
+    <category>Movie</category>
+    <category>Action</category>
+    <category>Action Comedies</category>
   </programme>
   <programme start="20261217120857 +0000" stop="20261217140241 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Amor de ida y vuelta</title>
@@ -80980,8 +80967,8 @@
     <date>00010101</date>
     <series-id system="pluto">601bb90130954c001a505414</series-id>
     <category>Romance</category>
-    <category>Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217160741 +0000" stop="20261217173341 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Amor en pleno vuelo</title>
@@ -80991,8 +80978,8 @@
     <date>20200101</date>
     <series-id system="pluto">63d7c0b8e2a3e1001a7c5a10</series-id>
     <category>Romance</category>
-    <category>Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
   </programme>
   <programme start="20261217173341 +0000" stop="20261217192141 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Dance-Off</title>
@@ -81041,8 +81028,31 @@
     <icon src="https://images.pluto.tv/episodes/60d18638d2de2a001300367a/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170804</date>
     <series-id system="pluto">60d18638d2de2a0013003674</series-id>
-    <category>Drama</category>
     <category>Movie</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261218031839 +0000" stop="20261218032639 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Fillers Pluto TV ES</title>
+    <episode-num system="onscreen">S01E105</episode-num>
+    <episode-num system="pluto">685bb385c28550566149060e</episode-num>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Fillers Pluto TV ES</desc>
+    <icon src="https://images.pluto.tv/series/64c79bbda1c6130008f89738/tile_1784605518780.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>00010101</date>
+    <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
+    <sub-title>Disponible en Pluto TV</sub-title>
+    <category>News &amp; Information</category>
+    <category>Series</category>
+  </programme>
+  <programme start="20261218032639 +0000" stop="20261218052939 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Mi casa en París</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Mathias, un desventurado neoyorquino sin esposa, sin hijos y sin un céntimo, hereda de su padre, con quien no se hablaba, una enorme en casa en París, de la que quiere deshacerse lo antes posible.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0438028f1d30013ed3e46/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437e28f1d30013ed3e40</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
   </programme>
 	<programme start="20261217015400 +0100" stop="20261217053100 +0100" channel="Cines Verdi TV">
     <title>Los siete samuráis</title>
@@ -106226,6 +106236,152 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOKK3VUVUEBH3M6FWDGZ.jpg/a:p/im:i:c_limit,w_1920/FOKK3VUVUEBH3M6FWDGZ_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261217091400 +0000" stop="20261217110353 +0000" channel="Sony One Hits Comedia">
+    <title>Dick y Jane Ladrones de Risa</title>
+    <desc>Nada más ascender, el ambicioso Dick se ve obligado a comparecer ante las cámaras de televisión para explicar por qué el presidente de su</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293966839_5_20251031T214703367Z_91_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261217110353 +0000" stop="20261217131331 +0000" channel="Sony One Hits Comedia">
+    <title>Paternidad</title>
+    <desc>Kevin Hart protagoniza esta conmovedora historia real sobre un padre viudo que se enfrenta a dudas, miedos, angustias y pañales sucios mie</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869280567_4_20250508T202421167Z_76_imageprocessorclient-tvplus-linear-6fb5b47f79-nj5gx.jpeg"/>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261217082855 +0000" stop="20261217101035 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Hiena salvaje</title>
+    <episode-num system="original-air-date">19790101000000 +0000</episode-num>
+    <desc>Shing Lung (Jackie Chan) pasó toda su niñez aprendiendo el estilo secreto de Kung Fu de su abuelo. Su abuelo siempre lo advirtió de mantener el secreto del arte, pero Lung nunca rechazaba una pelea, lo que originó desastrosos resultados.</desc>
+    <icon src="https://images.pluto.tv/episodes/655cc5f22085480014d22ab2/poster_1769188322194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19790101</date>
+    <series-id system="pluto">655cc5f02085480014d22a94</series-id>
+    <category>Action Comedies</category>
+    <category>Movie</category>
+    <category>Action</category>
+  </programme>
+  <programme start="20261217101035 +0000" stop="20261217113557 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>El super chef</title>
+    <episode-num system="original-air-date">19970131000000 +0000</episode-num>
+    <desc>Un cocinero chino accidentalmente se ve envuelto en un reportaje que se está filmando sobre un intercambio de droga que resulta fallido. La mafia comienza a perseguirle para conseguir la cinta.</desc>
+    <icon src="https://images.pluto.tv/episodes/655cbeea1d1d8e00135eca3f/poster_1782269644686.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19970131</date>
+    <series-id system="pluto">655cbee81d1d8e00135eca20</series-id>
+    <category>Action Comedies</category>
+    <category>Movie</category>
+    <category>Action</category>
+  </programme>
+  <programme start="20261217075225 +0000" stop="20261217100546 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Death Note</title>
+    <episode-num system="original-air-date">20060617000000 +0000</episode-num>
+    <desc>El brillante estudiante Light Yagami encuentra un "Death Note" con el que, asistido por el Shinigami Ryuk, decide matar criminales. Su plan se tuerce cuando L, un genio detective, inicia una cacería para descubrir su identidad.</desc>
+    <icon src="https://images.pluto.tv/episodes/6970a947b06fa36c2b679e13/poster_1777924441480.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20060617</date>
+    <series-id system="pluto">6970a945b06fa36c2b679df3</series-id>
+    <category>Anime</category>
+    <category>Anime Series</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261217100546 +0000" stop="20261217122713 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Death Note: El nuevo mundo</title>
+    <episode-num system="original-air-date">20160921000000 +0000</episode-num>
+    <desc>Diez años tras Light y L, seis Death Notes desatan el ciber-terrorismo. Sus herederos se enfrentan por el control, mientras el agente Mishima lucha para evitar que la nueva batalla destruya el mundo.</desc>
+    <icon src="https://images.pluto.tv/episodes/6970a949b06fa36c2b68000a/poster_1768991050527.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160921</date>
+    <series-id system="pluto">6970a948b06fa36c2b67ffea</series-id>
+    <category>Anime</category>
+    <category>Anime Series</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261217095008 +0000" stop="20261217112708 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Past Sins</title>
+    <episode-num system="original-air-date">20060101000000 +0000</episode-num>
+    <desc>Donna, una prestigiosa abogada, debe defender el caso de una mujer cuyo ADN ha sido encontrado en un asesinato cometido hace 20 años.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f4b5f0c61f1b1001afedba9/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20060101</date>
+    <series-id system="pluto">5f4b5f0b61f1b1001afedba1</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261217081941 +0000" stop="20261217103541 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>El Lute II: Mañana seré libre</title>
+    <episode-num system="original-air-date">19880101000000 +0000</episode-num>
+    <desc>El Lute escapa de la prisión de El Puerto de Santa María. Lo primero que hace tras su huida es acudir a sus hermanos para pedirles ayuda.</desc>
+    <icon src="https://images.pluto.tv/episodes/62a9e1ec65c30400136adbbd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19880101</date>
+    <series-id system="pluto">62a9e1ea65c30400136adbb6</series-id>
+    <category>Drama</category>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
+  </programme>
+  <programme start="20261217083542 +0000" stop="20261217101254 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Arena En Los Bolsillos</title>
+    <episode-num system="original-air-date">20060318000000 +0000</episode-num>
+    <desc>Cuatro jóvenes de la periferia de Madrid emprenden un viaje hacia el mar para escapar de la realidad que los rodea. En el camino descubrirán el amor, la solidaridad y dejarán su huella en cada lugar: un graffiti como símbolo de su identidad.</desc>
+    <icon src="https://images.pluto.tv/episodes/6aacfac1ed186c2c8530ebe2/poster_1789721282270.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20060318</date>
+    <series-id system="pluto">6aacfac0ed186c2c8530ebbe</series-id>
+    <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
+  </programme>
+  <programme start="20261217101254 +0000" stop="20261217114946 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>La leyenda de Terramar</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">6a281dc90aef1275c6f020bb</episode-num>
+    <episode-num system="original-air-date">20050120000000 +0000</episode-num>
+    <desc>Tras morir salvando a su pueblo de los atacantes, un mago da vida a un joven llamado Ged, que lo toma como aprendiz.</desc>
+    <icon src="https://images.pluto.tv/series/6a281dc80aef1275c6f0209b/tile_1781013961723.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20050120</date>
+    <series-id system="pluto">6a281dc80aef1275c6f0209b</series-id>
+    <sub-title>Parte 1</sub-title>
+    <category>Adventure</category>
+    <category>Series</category>
+    <category>Action</category>
+  </programme>
+  <programme start="20261217085941 +0000" stop="20261217104247 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Con la magia en los zapatos</title>
+    <episode-num system="original-air-date">20150315000000 +0000</episode-num>
+    <desc>Un zapatero, aburrido de su vida cotidiana, tropieza con una reliquia mágica que le permite convertirse en otras personas y ver el mundo de otra manera.</desc>
+    <icon src="https://images.pluto.tv/episodes/6729e43d2678a5001418eec6/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20150315</date>
+    <series-id system="pluto">6729e43c2678a5001418eea6</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261217104247 +0000" stop="20261217123046 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Diferencias irreconciliables</title>
+    <episode-num system="original-air-date">19840928000000 +0000</episode-num>
+    <desc>Alternando entre el pasado y el presente, una niña precoz demanda a sus padres egoístas la emancipación, sorprendiéndolos a ambos.</desc>
+    <icon src="https://images.pluto.tv/episodes/69a061598c539e794a9239d7/poster_1772118362154.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19840928</date>
+    <series-id system="pluto">69a061588c539e794a9239b6</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261217085034 +0000" stop="20261217102717 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Espiando a los detectives</title>
+    <episode-num system="original-air-date">20080101000000 +0000</episode-num>
+    <desc>Un cinéfilo aficionado al cine negro hasta el extremo prueba de su propia medicina y ve cómo su vida da un vuelco de la mano de una extraña mujer fatal con una gran aventura en mente. A veces el amor supera a la ficción.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ad634a9b60195e27eb03465/poster_1792423082593.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20080101</date>
+    <series-id system="pluto">6ad634a8b60195e27eb03447</series-id>
+    <category>Romance</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261217102717 +0000" stop="20261217120857 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Red Dog, una historia de lealtad</title>
+    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
+    <desc>Basada en una historia real, la película cuenta cómo un perro recorre Australia creando vínculos con los habitantes de un pueblo minero, convirtiéndose en un símbolo de amistad y lealtad.</desc>
+    <icon src="https://images.pluto.tv/episodes/69fb6c8ca3d970fa62b16b6f/poster_1778085005731.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20110101</date>
+    <series-id system="pluto">69fb6c8ca3d970fa62b16b4f</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
   <programme start="20261217070502 +0000" stop="20261217091400 +0000" channel="Sony One Hits Comedia">
     <title>Con Derecho A Roce</title>
     <desc>Una cazatalentos y su nuevo cliente, ambos salidos de sendas relaciones desastrosas, hacen un pacto: serán "amigos con derecho a roce". Y</desc>
@@ -156005,16 +156161,6 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <category>Movie</category>
     <category>Adventure</category>
   </programme>
-  <programme start="20261217005701 +0000" stop="20261217023244 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>White Space</title>
-    <episode-num system="original-air-date">20151211000000 +0000</episode-num>
-    <desc>La tripulación de una nave pesquera espacial se enfrenta a una criatura cósmica gigantesca y mortal mientras opera en un sector inexplorado del espacio.</desc>
-    <icon src="https://images.pluto.tv/episodes/6abfe3109abe27364cf23354/poster_1790960403326.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20151211</date>
-    <series-id system="pluto">6abfe3109abe27364cf23335</series-id>
-    <category>Science fiction</category>
-    <category>Movie</category>
-  </programme>
   <programme start="20261217002914 +0000" stop="20261217023808 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El Lobo</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
@@ -169242,21 +169388,6 @@ El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217130500 +0100" stop="20261217140200 +0100" channel="M+ Originales">
-    <title>Superhumanos T1 · Aimaras, la vida en altura</title>
-    <sub-title>2020 | TP | ★7.2/10</sub-title>
-    <desc>(Entretenimiento) Raúl Gómez recorre el planeta en busca de "superhumanos". Su primer destino: el altiplano boliviano. Allí conoce a los aimaras, una comunidad precolombina que durante siglos se ha adaptado para poder vivir a más de 4 mil metros de altura.
-· País: España
-· Presenta: Raúl Gómez.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3820755" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261217140200 +0100" stop="20261217150000 +0100" channel="M+ Originales">
