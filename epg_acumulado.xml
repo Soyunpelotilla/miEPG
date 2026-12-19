@@ -1309,6 +1309,13 @@
     <display-name>FOX DEPORTES 4K</display-name>
     <icon src="https://iptv-epg.org/logos/USA/FoxDeportes.us.png" />
   </channel>
+  <channel id="Universo">
+    <display-name>Universo SD</display-name>
+    <display-name>Universo HD</display-name>
+    <display-name>Universo FHD</display-name>
+    <display-name>Universo 4K</display-name>
+    <icon src="http://dtil.tmsimg.com/assets/s91588_ll_h15_ab.png?w=360&amp;h=270" />
+  </channel>
   <channel id="FOX SPORTS 1 US">
     <display-name>FOX SPORTS 1 US SD</display-name>
     <display-name>FOX SPORTS 1 US HD</display-name>
@@ -1463,7 +1470,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261219154500 +0100" stop="20261219160900 +0100" channel="M+ LaLiga">
+	<programme start="20261219154500 +0100" stop="20261219160500 +0100" channel="M+ LaLiga">
     <title>La Casa del Fútbol Previa T26/27 · Valencia CF - RCD Espanyol de Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
@@ -1474,7 +1481,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261219160900 +0100" stop="20261219181400 +0100" channel="M+ LaLiga">
+	<programme start="20261219160500 +0100" stop="20261219182100 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -1485,8 +1492,8 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261219181400 +0100" stop="20261219185100 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
+	<programme start="20261219182100 +0100" stop="20261219184600 +0100" channel="M+ LaLiga">
+    <title>La Casa del Fútbol Post T26/27 · Valencia CF - RCD Espanyol de Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
@@ -1496,7 +1503,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261219185100 +0100" stop="20261219194900 +0100" channel="M+ LaLiga">
+	<programme start="20261219184600 +0100" stop="20261219194200 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T10 · Mikel Merino</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -1512,7 +1519,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219194900 +0100" stop="20261219200000 +0100" channel="M+ LaLiga">
+	<programme start="20261219194200 +0100" stop="20261219195100 +0100" channel="M+ LaLiga">
     <title>42 Legados T1 · Nuestro Norte: Racing</title>
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) 42 Legados.</desc>
@@ -1525,8 +1532,21 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219200000 +0100" stop="20261219205000 +0100" channel="M+ LaLiga">
-    <title>DIRECTO FC Barcelona - Real Sociedad T26/27 · La Casa del Fútbol Previa</title>
+	<programme start="20261219195100 +0100" stop="20261219200000 +0100" channel="M+ LaLiga">
+    <title>42 Legados T1 · La Llamada: Betis</title>
+    <sub-title>TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) 42 Legados.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/M2541675V4227098" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219200000 +0100" stop="20261219204900 +0100" channel="M+ LaLiga">
+    <title>La Casa del Fútbol Previa T26/27 · FC Barcelona - Real Sociedad</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -1536,9 +1556,9 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261219205000 +0100" stop="20261219230000 +0100" channel="M+ LaLiga">
+	<programme start="20261219204900 +0100" stop="20261219225900 +0100" channel="M+ LaLiga">
     <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP | ★8.6/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1547,10 +1567,10 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>8.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219230000 +0100" stop="20261220001500 +0100" channel="M+ LaLiga">
+	<programme start="20261219225900 +0100" stop="20261220001400 +0100" channel="M+ LaLiga">
     <title>DIRECTO 19/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -1561,7 +1581,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261220001500 +0100" stop="20261220013000 +0100" channel="M+ LaLiga">
+	<programme start="20261220001400 +0100" stop="20261220012900 +0100" channel="M+ LaLiga">
     <title>El fútbol según Raúl T2 · Ese Cádiz, oé</title>
     <sub-title>2021 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Capta la esencia de la Tacita de Plata y de su gente tratando el fútbol (y lo que no es el fútbol) a través de bloques generacionales. Es un recorrido por sus hitos futbolísticos y sus gentes para descubrir por qué el Cádiz y Cádiz son tan especiales.
@@ -1576,7 +1596,7 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261220013000 +0100" stop="20261220022000 +0100" channel="M+ LaLiga">
+	<programme start="20261220012900 +0100" stop="20261220022000 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T4 · Benzema</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -1603,7 +1623,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261220042000 +0100" stop="20261220052500 +0100" channel="M+ LaLiga">
+	<programme start="20261220042000 +0100" stop="20261220052400 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Pepe Reina: La última parada</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Pepe Reina es una leyenda inabarcable del fútbol español. Con más de mil partidos jugados y a los 42 años, Pepe ha decidido dejarlo. Y se marcha con el respeto y la admiración de aficionados y profesionales.
@@ -1617,9 +1637,9 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261220052500 +0100" stop="20261220072500 +0100" channel="M+ LaLiga">
+	<programme start="20261220052400 +0100" stop="20261220072500 +0100" channel="M+ LaLiga">
     <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP | ★8.6/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1628,7 +1648,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>8.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220072500 +0100" stop="20261220080000 +0100" channel="M+ LaLiga">
@@ -1701,7 +1721,7 @@
 	</programme>
 	<programme start="20261220123200 +0100" stop="20261220143000 +0100" channel="M+ LaLiga">
     <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP | ★8.6/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1710,7 +1730,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>8.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220143000 +0100" stop="20261220154500 +0100" channel="M+ LaLiga">
@@ -1814,8 +1834,8 @@
 		</rating>
 	</programme>
 	<programme start="20261221002000 +0100" stop="20261221022000 +0100" channel="M+ LaLiga">
-    <title>Jornada 17: CA Osasuna - Villarreal CF T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1824,7 +1844,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>8.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219080000 +0100" stop="20261219150000 +0100" channel="M+ LaLiga 2">
@@ -1854,7 +1874,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219180000 +0100" stop="20261219182400 +0100" channel="M+ LaLiga 2">
-    <title>DIRECTO CA Osasuna - Villarreal CF T26/27 · La Casa del Fútbol Previa</title>
+    <title>La Casa del Fútbol Previa T26/27 · CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -1865,8 +1885,8 @@
 		</rating>
 	</programme>
 	<programme start="20261219182400 +0100" stop="20261219203000 +0100" channel="M+ LaLiga 2">
-    <title>DIRECTO Jornada 17: CA Osasuna - Villarreal CF T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1875,11 +1895,11 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>8.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="M+ LaLiga 2">
-    <title>CA Osasuna - Villarreal CF T26/27 · La Casa del Fútbol Post</title>
+    <title>La Casa del Fútbol Post T26/27 · CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
@@ -2029,21 +2049,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LaLiga 3">
-    <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
-· País: España</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491112" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261219230000 +0100" stop="20261220060000 +0100" channel="M+ LaLiga 3">
+	<programme start="20261219205400 +0100" stop="20261220035400 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
     <sub-title>TP | ★5.8/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 3 -.</desc>
@@ -2056,7 +2062,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261220060000 +0100" stop="20261220080000 +0100" channel="M+ LaLiga 3">
+	<programme start="20261220035400 +0100" stop="20261220080000 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
     <sub-title>TP | ★5.8/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 3 -.</desc>
@@ -2082,21 +2088,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga 3">
-    <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
-· País: España</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491116" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LaLiga 3">
+	<programme start="20261220160900 +0100" stop="20261220230900 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
     <sub-title>TP | ★5.8/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 3 -.</desc>
@@ -2109,18 +2101,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261220182400 +0100" stop="20261220203000 +0100" channel="M+ LaLiga 3">
-    <title>DIRECTO Jornada 17: Deportivo Alavés - Elche CF T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
-· País: España</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491120" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261220203000 +0100" stop="20261221033000 +0100" channel="M+ LaLiga 3">
+	<programme start="20261220230900 +0100" stop="20261221033900 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
     <sub-title>TP | ★5.8/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 3 -.</desc>
@@ -2934,8 +2915,8 @@
 		</rating>
 	</programme>
 	<programme start="20261219182000 +0100" stop="20261219203000 +0100" channel="Movistar Plus">
-    <title>DIRECTO Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -2944,7 +2925,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219203000 +0100" stop="20261219205900 +0100" channel="Movistar Plus">
@@ -2979,7 +2960,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219230000 +0100" stop="20261220002900 +0100" channel="Movistar Plus">
-    <title>DIRECTO 19/12/2026 T26/27 · DeportePlus</title>
+    <title>19/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -3429,7 +3410,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219184500 +0100" stop="20261219210000 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Cultural - Avilés T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Cultural - Avilés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -3477,7 +3458,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261220092000 +0100" stop="20261220120000 +0100" channel="Primera Federación">
-    <title>Jornada 17: Cultural - Avilés T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Cultural - Avilés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -3615,7 +3596,7 @@
 	</programme>
 	<programme start="20261219113600 +0100" stop="20261219133500 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -3624,7 +3605,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219133500 +0100" stop="20261219134800 +0100" channel="M+ Vamos">
@@ -3734,8 +3715,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219192100 +0100" stop="20261219212900 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 13: Unicaja - Joventut T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Endesa T26/27 · Jornada 13: Unicaja - Joventut</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -3743,9 +3724,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219212900 +0100" stop="20261219232000 +0100" channel="M+ Vamos">
     <title>Lomu</title>
@@ -3830,8 +3808,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220072500 +0100" stop="20261220091500 +0100" channel="M+ Vamos">
-    <title>Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -3840,7 +3818,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220091500 +0100" stop="20261220104500 +0100" channel="M+ Vamos">
@@ -3867,7 +3845,7 @@
 	<programme start="20261220115500 +0100" stop="20261220140000 +0100" channel="M+ Vamos">
     <title>DIRECTO Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia T26/27 · División de Honor de rugby</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
-    <desc>(Deportes,Rugby) La División de Honor es la máxima categoría del rugby masculino en España y reúne a los 10 mejores clubes, que se miden durante dieciocho jornadas de temporada regular y unos playoffs, El VRAC Quesos Entrepinares de Valladolid es el vigente campeón.</desc>
+    <desc>(Deportes,Rugby) UE Santboiana y Ampo Ordizia chocan en el Baldiri Aleu por la 8ª jornada de la DH con objetivos dispares.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4524320" />
 		<rating system="ES">
@@ -4091,8 +4069,8 @@
 		</rating>
 	</programme>
 	<programme start="20261219185500 +0100" stop="20261219211300 +0100" channel="M+ Vamos 2">
-    <title>DIRECTO Jornada 13: Impulso 360 Estepona - Mirai Euskotren T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>LF Endesa T26/27 · Jornada 13: Impulso 360 Estepona - Mirai Euskotren</title>
+    <sub-title>2026 | TP | ★2.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -4100,10 +4078,13 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219211300 +0100" stop="20261219230200 +0100" channel="M+ Vamos 2">
-    <title>Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -4112,7 +4093,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219230200 +0100" stop="20261220000200 +0100" channel="M+ Vamos 2">
@@ -4250,8 +4231,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220194500 +0100" stop="20261220224500 +0100" channel="M+ Vamos 2">
-    <title>Velada completa Lyon T2026 · Professional Fighters League</title>
-    <sub-title>2026 | ⑱ | ★10.0/10</sub-title>
+    <title>Professional Fighters League T2026 · Velada completa Lyon</title>
+    <sub-title>2026 | ⑱</sub-title>
     <desc>(Deportes,Artes marciales) Las World Series of Fighting son una promotora de artes marciales mixtas.
 · País: Estados Unidos</desc>
     <category>Deportes, Artes marciales</category>
@@ -4259,13 +4240,10 @@
 		<rating system="ES">
 			<value>18</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261220224500 +0100" stop="20261220234500 +0100" channel="M+ Vamos 2">
     <title>Informe Plus+. Moda y Deporte</title>
-    <sub-title>2022 | TP | ★6.6/10</sub-title>
+    <sub-title>2022 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Las medias de Di Stefano en el anuncio de Berkshire, el peinado de Cruyff o el pantalón pirata de Nadal son algunas de las historias que configuran este reportaje que hilvana, a partir del una lectura apócrifa del deporte español.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -4274,7 +4252,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220234500 +0100" stop="20261221013500 +0100" channel="M+ Vamos 2">
@@ -4424,18 +4402,15 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219182000 +0100" stop="20261219202900 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO Jornada 14: Leipzig- Borussia Dortmund T26/27 · Bundesliga</title>
-    <sub-title>2026 | ★10.0/10</sub-title>
+    <title>Bundesliga T26/27 · Jornada 14: Leipzig- Borussia Dortmund</title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Fútbol) La Bundesliga pone un año más en juego la Ensaladera de Plata más famosa del fútbol continental. Sus 18 equipos despliegan un juego táctico e intenso en estadios siempre llenos y coloridos. El hegemónico Bayern defiende título.</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4495928" />
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219202900 +0100" stop="20261219233000 +0100" channel="M+ Vamos 3">
-    <title>Velada completa Lyon T2026 · Professional Fighters League</title>
-    <sub-title>2026 | ⑱ | ★10.0/10</sub-title>
+    <title>Professional Fighters League T2026 · Velada completa Lyon</title>
+    <sub-title>2026 | ⑱</sub-title>
     <desc>(Deportes,Artes marciales) Las World Series of Fighting son una promotora de artes marciales mixtas.
 · País: Estados Unidos</desc>
     <category>Deportes, Artes marciales</category>
@@ -4443,9 +4418,6 @@
 		<rating system="ES">
 			<value>18</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219233000 +0100" stop="20261220002000 +0100" channel="M+ Vamos 3">
     <title>Informe Plus+. Daria Bilodid. Deporte en guerra</title>
@@ -4528,7 +4500,7 @@
 	</programme>
 	<programme start="20261220113500 +0100" stop="20261220133000 +0100" channel="M+ Vamos 3">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -4537,7 +4509,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220133000 +0100" stop="20261220144000 +0100" channel="M+ Vamos 3">
@@ -4565,8 +4537,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220154000 +0100" stop="20261220173000 +0100" channel="M+ Vamos 3">
-    <title>Jornada 13: Impulso 360 Estepona - Mirai Euskotren T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>LF Endesa T26/27 · Jornada 13: Impulso 360 Estepona - Mirai Euskotren</title>
+    <sub-title>2026 | TP | ★2.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -4574,6 +4546,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220173000 +0100" stop="20261220180100 +0100" channel="M+ Vamos 3">
     <title>Verdeliss. Más allá del miedo E1</title>
@@ -4736,7 +4711,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219183000 +0100" stop="20261219203000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 19: Burgos - Girona FC T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Burgos - Girona FC</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Duelo directo en la parte alta de la clasificación. El Burgos CF, sexto con 30 puntos ha convertido El Plantío en su gran argumento. El Girona FC, cuarto con 31 puntos, presentan la tercera mejor diferencia de goles de la categoría.
 · País: España</desc>
@@ -4747,7 +4722,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Almería - Valladolid T26/27 · Previa LaLiga HyperMotion</title>
+    <title>Previa LaLiga HyperMotion T26/27 · Almería - Valladolid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa del partido UD Almería vs Real Valladolid CF de la Jornada 19 de LALIGA HYPERMOTION 2026/2027.
 · País: España</desc>
@@ -4772,7 +4747,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219230000 +0100" stop="20261219233000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Almería - Valladolid T26/27 · Post LaLiga HyperMotion</title>
+    <title>DIRECTO Almería - Valladolid T26/27 · Post LaLiga HyperMotion</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Post del partido UD Almería vs Real Valladolid CF de la Jornada 19 de LALIGA HYPERMOTION 2026/2027.
 · País: España</desc>
@@ -4783,7 +4758,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219233000 +0100" stop="20261220010000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 19: Real Sociedad B - Córdoba CF T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Real Sociedad B - Córdoba CF</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Fútbol) La Real Sociedad B recibe en Zubieta con la necesidad de transformar su juego en puntos. Enfrente estará el Córdoba CF, el equipo más goleador de la categoría con 36 tantos, aunque también figura entre los que más encajan.
 · País: España</desc>
@@ -4810,7 +4785,7 @@
 		</rating>
 	</programme>
 	<programme start="20261220093000 +0100" stop="20261220113000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 19: Burgos - Girona FC T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Burgos - Girona FC</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Duelo directo en la parte alta de la clasificación. El Burgos CF, sexto con 30 puntos ha convertido El Plantío en su gran argumento. El Girona FC, cuarto con 31 puntos, presentan la tercera mejor diferencia de goles de la categoría.
 · País: España</desc>
@@ -4939,7 +4914,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261219183000 +0100" stop="20261219203000 +0100" channel="LaLiga TV Hypermotion 2">
-    <title>DIRECTO Jornada 19: Real Sociedad B - Córdoba CF T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Real Sociedad B - Córdoba CF</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Fútbol) La Real Sociedad B recibe en Zubieta con la necesidad de transformar su juego en puntos. Enfrente estará el Córdoba CF, el equipo más goleador de la categoría con 36 tantos, aunque también figura entre los que más encajan.
 · País: España</desc>
@@ -5172,8 +5147,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219182000 +0100" stop="20261219203000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -5182,7 +5157,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="M+ Liga de Campeones">
@@ -5197,7 +5172,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219210000 +0100" stop="20261219231000 +0100" channel="M+ Liga de Campeones">
-    <title>Semifinales: Al Qadisiya - Al Ahli T2026 · Supercopa de Arabia Saudí</title>
+    <title>Supercopa de Arabia Saudí T2026 · Semifinales: Al Qadisiya - Al Ahli</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -5276,7 +5251,7 @@
 		</rating>
 	</programme>
 	<programme start="20261220043000 +0100" stop="20261220063000 +0100" channel="M+ Liga de Campeones">
-    <title>Semifinales: Al Qadisiya - Al Ahli T2026 · Supercopa de Arabia Saudí</title>
+    <title>Supercopa de Arabia Saudí T2026 · Semifinales: Al Qadisiya - Al Ahli</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -5361,7 +5336,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220150000 +0100" stop="20261220165500 +0100" channel="M+ Liga de Campeones">
-    <title>Semifinales: Al Qadisiya - Al Ahli T2026 · Supercopa de Arabia Saudí</title>
+    <title>Supercopa de Arabia Saudí T2026 · Semifinales: Al Qadisiya - Al Ahli</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -5410,8 +5385,8 @@
 		</rating>
 	</programme>
 	<programme start="20261220203000 +0100" stop="20261220223000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -5420,7 +5395,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220223000 +0100" stop="20261221003000 +0100" channel="M+ Liga de Campeones">
@@ -5435,7 +5410,7 @@
 		</rating>
 	</programme>
 	<programme start="20261221003000 +0100" stop="20261221023000 +0100" channel="M+ Liga de Campeones">
-    <title>Semifinales: Al Qadisiya - Al Ahli T2026 · Supercopa de Arabia Saudí</title>
+    <title>Supercopa de Arabia Saudí T2026 · Semifinales: Al Qadisiya - Al Ahli</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -5472,7 +5447,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219165000 +0100" stop="20261219190500 +0100" channel="M+ Liga de Campeones 2">
-    <title>DIRECTO Semifinales: Al Qadisiya - Al Ahli T2026 · Supercopa de Arabia Saudí</title>
+    <title>Supercopa de Arabia Saudí T2026 · Semifinales: Al Qadisiya - Al Ahli</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -5629,7 +5604,7 @@
 	</programme>
 	<programme start="20261219143000 +0100" stop="20261219162800 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -5638,7 +5613,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219162800 +0100" stop="20261219170200 +0100" channel="M+ Deportes">
@@ -5668,7 +5643,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219180000 +0100" stop="20261219195900 +0100" channel="M+ Deportes">
-    <title>DIRECTO Primera Ronda: Iowa - Tennessee T26/27 · NCAA Football Bowl Games</title>
+    <title>NCAA Football Bowl Games T26/27 · Primera Ronda: Iowa - Tennessee</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) Los mejores partidos de fútbol americano universitario incluidas las Bowls más destacadas y las semifinales por el Campeonato Nacional.</desc>
     <category>Deportes, Fútbol americano</category>
@@ -5747,8 +5722,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219230500 +0100" stop="20261220010000 +0100" channel="M+ Deportes">
-    <title>Jornada 13: Impulso 360 Estepona - Mirai Euskotren T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>LF Endesa T26/27 · Jornada 13: Impulso 360 Estepona - Mirai Euskotren</title>
+    <sub-title>2026 | TP | ★2.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -5756,9 +5731,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220010000 +0100" stop="20261220030500 +0100" channel="M+ Deportes">
-    <title>Primera Ronda: Iowa - Tennessee T26/27 · NCAA Football Bowl Games</title>
+    <title>NCAA Football Bowl Games T26/27 · Primera Ronda: Iowa - Tennessee</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) Los mejores partidos de fútbol americano universitario incluidas las Bowls más destacadas y las semifinales por el Campeonato Nacional.</desc>
     <category>Deportes, Fútbol americano</category>
@@ -5769,13 +5747,16 @@
 	</programme>
 	<programme start="20261220030500 +0100" stop="20261220045000 +0100" channel="M+ Deportes">
     <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4522943" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220045000 +0100" stop="20261220052000 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E49</title>
@@ -5861,7 +5842,7 @@
 		</rating>
 	</programme>
 	<programme start="20261220084500 +0100" stop="20261220105000 +0100" channel="M+ Deportes">
-    <title>Primera Ronda: Iowa - Tennessee T26/27 · NCAA Football Bowl Games</title>
+    <title>NCAA Football Bowl Games T26/27 · Primera Ronda: Iowa - Tennessee</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) Los mejores partidos de fútbol americano universitario incluidas las Bowls más destacadas y las semifinales por el Campeonato Nacional.</desc>
     <category>Deportes, Fútbol americano</category>
@@ -5923,7 +5904,7 @@
 	</programme>
 	<programme start="20261220175400 +0100" stop="20261220195300 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -5932,7 +5913,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220195300 +0100" stop="20261220202300 +0100" channel="M+ Deportes">
@@ -5987,18 +5968,21 @@
 	</programme>
 	<programme start="20261220234300 +0100" stop="20261221012500 +0100" channel="M+ Deportes">
     <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4522943" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261221012500 +0100" stop="20261221030500 +0100" channel="M+ Deportes">
     <title>Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia T26/27 · División de Honor de rugby</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
-    <desc>(Deportes,Rugby) La División de Honor es la máxima categoría del rugby masculino en España y reúne a los 10 mejores clubes, que se miden durante dieciocho jornadas de temporada regular y unos playoffs, El VRAC Quesos Entrepinares de Valladolid es el vigente campeón.</desc>
+    <desc>(Deportes,Rugby) UE Santboiana y Ampo Ordizia chocan en el Baldiri Aleu por la 8ª jornada de la DH con objetivos dispares.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4524320" />
 		<rating system="ES">
@@ -6049,13 +6033,16 @@
 	</programme>
 	<programme start="20261219160000 +0100" stop="20261219174500 +0100" channel="M+ Deportes 2">
     <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4522943" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219174500 +0100" stop="20261220004500 +0100" channel="M+ Deportes 2">
     <title>M+ Deportes 2</title>
@@ -6135,8 +6122,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219170000 +0100" stop="20261219220000 +0100" channel="M+ Deportes 3">
-    <title>DIRECTO Velada completa Lyon T2026 · Professional Fighters League</title>
-    <sub-title>2026 | ⑱ | ★10.0/10</sub-title>
+    <title>Professional Fighters League T2026 · Velada completa Lyon</title>
+    <sub-title>2026 | ⑱</sub-title>
     <desc>(Deportes,Artes marciales) Las World Series of Fighting son una promotora de artes marciales mixtas.
 · País: Estados Unidos</desc>
     <category>Deportes, Artes marciales</category>
@@ -6144,9 +6131,6 @@
 		<rating system="ES">
 			<value>18</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219220000 +0100" stop="20261220060000 +0100" channel="M+ Deportes 3">
     <title>M+ Deportes 3</title>
@@ -6365,7 +6349,7 @@
 	</programme>
 	<programme start="20261219174400 +0100" stop="20261219183900 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · Película Oficial AIG Women's Open</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Por cuarta vez en 50 años de historia, el AIG Womens Open se decidió en el playoff. Royal Lytham fue el escenario de uno de los torneos más emocionantes de los últimos años.
 · País: Estados Unidos</desc>
     <category>Deportes, Golf</category>
@@ -6373,9 +6357,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219183900 +0100" stop="20261219190400 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 E27</title>
@@ -6507,7 +6488,7 @@
 	</programme>
 	<programme start="20261220060600 +0100" stop="20261220070100 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · Película Oficial AIG Women's Open</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Por cuarta vez en 50 años de historia, el AIG Womens Open se decidió en el playoff. Royal Lytham fue el escenario de uno de los torneos más emocionantes de los últimos años.
 · País: Estados Unidos</desc>
     <category>Deportes, Golf</category>
@@ -6515,9 +6496,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261220070100 +0100" stop="20261220073100 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 E27</title>
@@ -6835,16 +6813,13 @@
 	</programme>
 	<programme start="20261219170000 +0100" stop="20261219185500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Australia T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4461846" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219185500 +0100" stop="20261219191000 +0100" channel="DAZN F1">
     <title>Código F1 T2026 · Australia</title>
@@ -6861,16 +6836,13 @@
 	</programme>
 	<programme start="20261219191000 +0100" stop="20261219213000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Singapur: Carrera</title>
-    <sub-title>2023 | TP | ★6.4/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4129546" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219213000 +0100" stop="20261219222500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de China T2026 · Sprint</title>
@@ -7174,8 +7146,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219182000 +0100" stop="20261219202500 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -7184,12 +7156,12 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219202500 +0100" stop="20261219222100 +0100" channel="DAZN 1">
     <title>Premier League T25/26 · Jornada 23: Arsenal - Manchester United</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Dos empates consecutivos han frenado el ímpetu del Arsenal que además llega con el desgaste del partido de UCL. El Man United superó con holgura al Man City, el “efecto Carrick” se verá puesto a prueba.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -7197,9 +7169,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219222100 +0100" stop="20261220015100 +0100" channel="DAZN 1">
     <title>MotoGP Test T26/27 · Valencia - Sesión 1</title>
@@ -7232,8 +7201,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261220125000 +0100" stop="20261220145000 +0100" channel="DAZN 1">
-    <title>Jornada 16: Liverpool - Tottenham T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -7242,7 +7211,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220145000 +0100" stop="20261220165600 +0100" channel="DAZN 1">
@@ -7412,7 +7381,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261219200000 +0100" stop="20261219220000 +0100" channel="DAZN 2">
-    <title>DIRECTO Anthony Cacace - Nick Ball T2026 · Boxeo: velada Anthony Cacace vs. Nick Ball</title>
+    <title>Boxeo: velada Anthony Cacace vs. Nick Ball T2026 · Anthony Cacace - Nick Ball</title>
     <sub-title>2026 | ⑱</sub-title>
     <desc>(Deportes,Boxeo) Nick Ball pone a prueba su explosividad frente a Anthony Cacace.
 · País: Reino Unido</desc>
@@ -8195,14 +8164,17 @@
 	</programme>
 	<programme start="20261219140000 +0100" stop="20261219173000 +0100" channel="Eurosport 1">
     <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4475712" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4475712" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219173000 +0100" stop="20261219181000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
@@ -8216,7 +8188,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219181000 +0100" stop="20261219200000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -8228,14 +8200,17 @@
 	</programme>
 	<programme start="20261219200000 +0100" stop="20261219233000 +0100" channel="Eurosport 1">
     <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4475712" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4475712" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219233000 +0100" stop="20261220001500 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 1</title>
@@ -8272,7 +8247,7 @@
 	</programme>
 	<programme start="20261220013000 +0100" stop="20261220030000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -8280,17 +8255,23 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220030000 +0100" stop="20261220050000 +0100" channel="Eurosport 1">
     <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4475712" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4475712" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220050000 +0100" stop="20261220060000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
@@ -8316,7 +8297,7 @@
 	</programme>
 	<programme start="20261220070000 +0100" stop="20261220083000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -8324,6 +8305,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220083000 +0100" stop="20261220091500 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
@@ -8622,7 +8606,7 @@
 	</programme>
 	<programme start="20261219155000 +0100" stop="20261219174500 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -8630,9 +8614,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261219174500 +0100" stop="20261219190500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Eslalon paralelo T26/27 · Copa del mundo de snowboard - Davos</title>
+    <title>Copa del mundo de snowboard - Davos T26/27 · Eslalon paralelo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snowboard) La Copa del mundo de snowboard hace parada en Davos, Suiza, para una prueba de eslalon paralelo. Se trata de un evento nocturno que se celebra en la estación alpina el 19 de diciembre.
 · País: Suiza</desc>
@@ -8654,7 +8641,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219195000 +0100" stop="20261219220000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Halfpipe T26/27 · Copa del mundo de snowboard - Copper</title>
+    <title>Copa del mundo de snowboard - Copper T26/27 · Halfpipe</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snowboard) Del 17 al 19 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de snowboard. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
 · País: Estados Unidos</desc>
@@ -8686,7 +8673,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4475671" />
 	</programme>
 	<programme start="20261220000000 +0100" stop="20261220013000 +0100" channel="Eurosport 2">
-    <title>Eslalon paralelo T26/27 · Copa del mundo de snowboard - Davos</title>
+    <title>Copa del mundo de snowboard - Davos T26/27 · Eslalon paralelo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snowboard) La Copa del mundo de snowboard hace parada en Davos, Suiza, para una prueba de eslalon paralelo. Se trata de un evento nocturno que se celebra en la estación alpina el 19 de diciembre.
 · País: Suiza</desc>
@@ -8698,14 +8685,17 @@
 	</programme>
 	<programme start="20261220013000 +0100" stop="20261220030000 +0100" channel="Eurosport 2">
     <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4475712" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4475712" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220030000 +0100" stop="20261220040000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
@@ -8731,14 +8721,17 @@
 	</programme>
 	<programme start="20261220050000 +0100" stop="20261220080000 +0100" channel="Eurosport 2">
     <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4475712" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4475712" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220080000 +0100" stop="20261220090000 +0100" channel="Eurosport 2">
     <title>The Ocean Race Magazine T2026 · Previa 2027</title>
@@ -8752,7 +8745,7 @@
 	</programme>
 	<programme start="20261220090000 +0100" stop="20261220093500 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -8760,6 +8753,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220093500 +0100" stop="20261220102500 +0100" channel="Eurosport 2">
     <title>DIRECTO Individual - 2ª manga T26/27 · Copa del mundo de luge M - Yanqing</title>
@@ -8843,7 +8839,7 @@
 	</programme>
 	<programme start="20261220150000 +0100" stop="20261220154500 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -8851,6 +8847,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220154500 +0100" stop="20261220180000 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
@@ -8889,7 +8888,7 @@
 		</rating>
 	</programme>
 	<programme start="20261220190000 +0100" stop="20261220194500 +0100" channel="Eurosport 2">
-    <title>Halfpipe T26/27 · Copa del mundo de snowboard - Copper</title>
+    <title>Copa del mundo de snowboard - Copper T26/27 · Halfpipe</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snowboard) Del 17 al 19 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de snowboard. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
 · País: Estados Unidos</desc>
@@ -8900,7 +8899,7 @@
 		</rating>
 	</programme>
 	<programme start="20261220194500 +0100" stop="20261220220000 +0100" channel="Eurosport 2">
-    <title>Halfpipe T26/27 · Copa del mundo de esquí acrobático - Copper</title>
+    <title>DIRECTO Halfpipe T26/27 · Copa del mundo de esquí acrobático - Copper</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Del 18 al 20 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de esquí acrobático. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
 · País: Estados Unidos</desc>
@@ -9064,8 +9063,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261219192100 +0100" stop="20261219215400 +0100" channel="DAZN Baloncesto 2">
-    <title>DIRECTO Jornada 13: Unicaja - Joventut T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Endesa T26/27 · Jornada 13: Unicaja - Joventut</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -9073,9 +9072,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219215400 +0100" stop="20261220015400 +0100" channel="DAZN Baloncesto 2">
     <title>DAZN Baloncesto 2</title>
@@ -9158,7 +9154,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261219175100 +0100" stop="20261219202400 +0100" channel="DAZN Baloncesto 3">
-    <title>DIRECTO Jornada 13: UCAM Murcia - Recoletas Salud T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 13: UCAM Murcia - Recoletas Salud</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -9258,7 +9254,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219182500 +0100" stop="20261219203000 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO Jornada 13: Spar Girona - Innova TSN Leganés T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 13: Spar Girona - Innova TSN Leganés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -9435,7 +9431,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219185500 +0100" stop="20261219210000 +0100" channel="M+ Baloncesto 2">
-    <title>DIRECTO Jornada 13: Azul Marino Mallorca - Inversus Gernika Bizkaia T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 13: Azul Marino Mallorca - Inversus Gernika Bizkaia</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -9510,7 +9506,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219185500 +0100" stop="20261219210000 +0100" channel="M+ Baloncesto 3">
-    <title>DIRECTO Jornada 13: Celta Femxa Zorka - Meins Avenida T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 13: Celta Femxa Zorka - Meins Avenida</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -9598,7 +9594,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219182500 +0100" stop="20261219203000 +0100" channel="M+ Baloncesto 4">
-    <title>DIRECTO Jornada 13: Hozono Global Jairis - Kutxabank Araski T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 13: Hozono Global Jairis - Kutxabank Araski</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -16479,7 +16475,7 @@
 	</programme>
 	<programme start="20261219120000 +0100" stop="20261219145500 +0100" channel="La Séptima">
     <title>Fin de Semana con Luján Argüelles</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★5.8/10</sub-title>
     <desc>(Información,Informativo) Tras la agitación de la semana, tiempo para el ocio, el entretenimiento y otros asuntos de interés de los ciudadanos.
 · País: España</desc>
     <category>Información, Informativo</category>
@@ -16488,7 +16484,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219145500 +0100" stop="20261219150500 +0100" channel="La Séptima">
@@ -16656,7 +16652,7 @@
 	</programme>
 	<programme start="20261220120000 +0100" stop="20261220145500 +0100" channel="La Séptima">
     <title>Fin de Semana con Luján Argüelles</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★5.8/10</sub-title>
     <desc>(Información,Informativo) Tras la agitación de la semana, tiempo para el ocio, el entretenimiento y otros asuntos de interés de los ciudadanos.
 · País: España</desc>
     <category>Información, Informativo</category>
@@ -16665,7 +16661,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220145500 +0100" stop="20261220150500 +0100" channel="La Séptima">
@@ -22151,7 +22147,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219164000 +0100" stop="20261219182000 +0100" channel="Teledeporte">
-    <title>DIRECTO Jornada 14: Puente Genil - Ciudad Real T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Puente Genil - Ciudad Real</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -22162,7 +22158,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219182000 +0100" stop="20261219185500 +0100" channel="Teledeporte">
-    <title>DIRECTO España - Alemania T26/27 · Hockey Pro League F</title>
+    <title>Hockey Pro League F T26/27 · España - Alemania</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hockey) La Hockey Pro League reúne a las nueve mejores selecciones del mundo.
 · País: España</desc>
@@ -22173,8 +22169,8 @@
 		</rating>
 	</programme>
 	<programme start="20261219185500 +0100" stop="20261219205500 +0100" channel="Teledeporte">
-    <title>DIRECTO Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -22182,9 +22178,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219205500 +0100" stop="20261219224500 +0100" channel="Teledeporte">
     <title>DIRECTO Jornada 13: Casademont Zaragoza - Baxi Ferrol T26/27 · LF Endesa</title>
@@ -22245,8 +22238,8 @@
 		</rating>
 	</programme>
 	<programme start="20261220030000 +0100" stop="20261220044000 +0100" channel="Teledeporte">
-    <title>Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -22254,9 +22247,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261220044000 +0100" stop="20261220061000 +0100" channel="Teledeporte">
     <title>Jornada 13: Casademont Zaragoza - Baxi Ferrol T26/27 · LF Endesa</title>
@@ -22295,8 +22285,8 @@
 		</rating>
 	</programme>
 	<programme start="20261220080000 +0100" stop="20261220094000 +0100" channel="Teledeporte">
-    <title>Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -22304,12 +22294,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261220094000 +0100" stop="20261220105000 +0100" channel="Teledeporte">
-    <title>Jornada 14: Puente Genil - Ciudad Real T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Puente Genil - Ciudad Real</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -22397,7 +22384,7 @@
 		</rating>
 	</programme>
 	<programme start="20261220151000 +0100" stop="20261220165000 +0100" channel="Teledeporte">
-    <title>DIRECTO Finales: Final de consolación T2026 · Europeo de balonmano F</title>
+    <title>DIRECTO Finales: Noruega - Hungría T2026 · Europeo de balonmano F</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) El Europeo de balonmano reúne a 24 selecciones repartidas en seis sedes de cinco países.</desc>
     <category>Deportes, Balonmano</category>
@@ -22585,7 +22572,7 @@
 		</rating>
 	</programme>
 	<programme start="20261219203000 +0100" stop="20261219230000 +0100" channel="Replay">
-    <title>DIRECTO 19/12/2026 (II) T26/27 · La Pachanga en Juego</title>
+    <title>La Pachanga en Juego T26/27 · 19/12/2026 (II)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) 19/12/2026 (II).
 · País: España</desc>
@@ -31659,9 +31646,19 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220150200 +0100" stop="20261220155500 +0100" channel="DKISS">
-    <title>Reforma el vecindario: Nueva Orleans</title>
-    <desc>(Entretenimiento) Descubre el mejor entretenimiento en Movistar Plus. Disfruta de talk shows en vivo, late nights y programas divertidos. ¡Únete hoy y empieza a reír!</desc>
-    <category>Entretenimiento</category>
+    <title>Reforma el vecindario: Nueva Orleans T1 E5</title>
+    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <desc>(Entretenimiento,Variedades) La presión sube cuando Keith y Evan se enfrentan al último dúplex. El plan es unir dos de las influencias de la ciudad en zonas opuestas de la casa.
+· País: Estados Unidos
+· Productora: Home and Garden Television (HGTV).</desc>
+    <category>Entretenimiento, Variedades</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDKISSF4127306" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261220155500 +0100" stop="20261220164800 +0100" channel="DKISS">
     <title>Reformas en el Hudson T1 · Todo en la familia</title>
@@ -42347,7 +42344,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -42455,7 +42452,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -42566,7 +42563,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -42821,7 +42818,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -42942,7 +42939,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -43173,7 +43170,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -43287,7 +43284,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -43390,7 +43387,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -43571,7 +43568,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -43685,7 +43682,7 @@
 · País: España
 · Presenta: Antonio Pérez.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMT1366746" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MEXTREMF1366746" />
 		<star-rating system="ES">
 			<value>5.4/10</value>
 		</star-rating>
@@ -46970,7 +46967,7 @@
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP3T4480051" />
 	</programme>
 	<programme start="20261219181000 +0100" stop="20261219194500 +0100" channel="Esport 3">
-    <title>DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -47089,7 +47086,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220024500 +0100" stop="20261220040500 +0100" channel="Esport 3">
-    <title>DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -47237,7 +47234,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261220093000 +0100" stop="20261220105000 +0100" channel="Esport 3">
-    <title>DIRECTO Jornada 14: Barcelona - Ademar León T26/27 · ASOBAL</title>
+    <title>ASOBAL T26/27 · Jornada 14: Barcelona - Ademar León</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
 · País: España</desc>
@@ -48200,13 +48197,13 @@
 	</programme>
 	<programme start="20261219200000 +0100" stop="20261219202500 +0100" channel="CMM TV">
     <title>Castilla-La Mancha fin de semana 2</title>
-    <sub-title>2026 | ★5.8/10</sub-title>
+    <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Edición de fin de semana de los informativos de Castilla-La Mancha Televisión. Esther Coca acerca la actualidad más relevante de la jornada, prestando un especial interés a las noticias de la comunidad.
 · País: España</desc>
     <category>Información, Informativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MCASMANF4375946" />
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261219202500 +0100" stop="20261219203000 +0100" channel="CMM TV">
@@ -48494,13 +48491,13 @@
 	</programme>
 	<programme start="20261220200000 +0100" stop="20261220202500 +0100" channel="CMM TV">
     <title>Castilla-La Mancha fin de semana 2</title>
-    <sub-title>2026 | ★5.8/10</sub-title>
+    <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Edición de fin de semana de los informativos de Castilla-La Mancha Televisión. Esther Coca acerca la actualidad más relevante de la jornada, prestando un especial interés a las noticias de la comunidad.
 · País: España</desc>
     <category>Información, Informativo</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MCASMANF4375946" />
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261220202500 +0100" stop="20261220203000 +0100" channel="CMM TV">
@@ -49962,8 +49959,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261219190000 +0100" stop="20261219210000 +0100" channel="TV Canaria">
-    <title>DIRECTO Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -49971,9 +49968,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261219210000 +0100" stop="20261219213000 +0100" channel="TV Canaria">
     <title>Tocando el cielo</title>
@@ -50072,8 +50066,8 @@
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MCANARF4486152" />
 	</programme>
 	<programme start="20261220043500 +0100" stop="20261220062000 +0100" channel="TV Canaria">
-    <title>DIRECTO Octavos de final: Argual - Real Madrid T26/27 · Copa de la Reina</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa de la Reina T26/27 · Octavos de final: Argual - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa de la Reina es la competición del KO del fútbol femenino.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -50081,9 +50075,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261220062000 +0100" stop="20261220070000 +0100" channel="TV Canaria">
     <title>Choss: Seriados</title>
@@ -76564,11 +76555,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261219172337 +0000" stop="20261219191416 +0000" channel="Sony One Hits Comedia">
-    <title>Superpoli De Centro Comercial</title>
-    <desc>Paul Blart es un padre soltero del extrarradio. Intenta ganarse la vida como guardia de seguridad en un gran centro comercial de Nueva Jer</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293982968_3_20251031T214703283Z_67_imageprocessorclient-tvplus-linear-5db7c6bc99-gkp68.jpeg"/>
-  </programme>
   <programme start="20261219191416 +0000" stop="20261219213242 +0000" channel="Sony One Hits Comedia">
     <title>Hitch: Especialista en ligues</title>
     <desc>En esta sofisticada comedia romántica Alex "Hitch" Hitchens (Will Smith) es un legendario (y deliberadamente anónimo) "doctor de citas", q</desc>
@@ -98607,8 +98593,13 @@
     <desc>SportsCenter (Sports Center) es un noticiero deportivo de televisión de la cadena ESPN. SportsCenter muestra repeticiones de las mejores jugadas del día así como también lo más sobresaliente en el deporte alrededor del mundo. En Latinoamérica SportsCenter se transmite por todos los canales de ESPN los cuales incluye ESPN Deportes (Estados Unidos) ESPN, ESPN2 y ESPN+.</desc>
     <icon src="https://imagenes.gatotv.com/categorias/noticieros/miniatura/sportscenter.png" />
 	</programme>
-	<programme start="20261220020000 +0100" stop="20261220050000 +0100" channel="ESPN Deportes">
-    <title>Fútbol Americano Universitario</title>
+	<programme start="20261220020000 +0100" stop="20261220040000 +0100" channel="ESPN Deportes">
+    <title>Barcelona vs. Real Sociedad</title>
+    <desc>Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/barcelona_vs_real_sociedad.png" />
+	</programme>
+	<programme start="20261220040000 +0100" stop="20261220050000 +0100" channel="ESPN Deportes">
+    <title>Barcelona: Soñar, jugar, ganar</title>
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261220050000 +0100" stop="20261220060000 +0100" channel="ESPN Deportes">
@@ -98676,7 +98667,7 @@
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261220233000 +0100" stop="20261221020000 +0100" channel="ESPN Deportes">
-    <title>Futbol</title>
+    <title>Despedida Carlos Tevez · Fútbol</title>
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261221020000 +0100" stop="20261221040000 +0100" channel="ESPN Deportes">
@@ -98739,7 +98730,7 @@
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261219130000 +0100" stop="20261219140000 +0100" channel="TUDN (Estados Unidos)">
-    <title>Línea de cuatro</title>
+    <title>Rayadas vs. América · Liga MX Femenil en 60</title>
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261219140000 +0100" stop="20261219150000 +0100" channel="TUDN (Estados Unidos)">
@@ -98755,7 +98746,7 @@
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261219170000 +0100" stop="20261219180000 +0100" channel="TUDN (Estados Unidos)">
-    <title>Línea de cuatro</title>
+    <title>Rayadas vs. América · Liga MX Femenil en 60</title>
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261219180000 +0100" stop="20261219190000 +0100" channel="TUDN (Estados Unidos)">
@@ -98772,9 +98763,8 @@
     <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261219210000 +0100" stop="20261219220000 +0100" channel="TUDN (Estados Unidos)">
-    <title>América vs. Pumas UNAM · Liga MX Femenil en 60</title>
-    <desc>Desde el estadio Azteca ubicado en la ciudad de México, se enfrentan los equipos Club de Fútbol América Versus el Club Universidad Nacional.</desc>
-    <icon src="https://imagenes.gatotv.com/categorias/deportes/miniatura/america_vs_pumas_unam.png" />
+    <title>Rayadas vs. América · Liga MX Femenil en 60</title>
+    <desc>Sin detalles...</desc>
 	</programme>
 	<programme start="20261219220000 +0100" stop="20261219230000 +0100" channel="TUDN (Estados Unidos)">
     <title>CONCACAF Nations League en 60</title>
@@ -108082,19 +108072,31 @@ Celta de Vigo vs. Atlético de Madrid.</desc>
     <category>Martial Arts</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010227140079/images/IMG-989AEE12-E281-4F0E-A590-AC87F7190C09.jpeg" />
 	</programme>
-	<programme start="20261219190000 +0000" stop="20261219220000 +0000" channel="DSPORTS 2">
+	<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="DSPORTS 2">
     <title>Lyon</title>
     <desc>(Martial Arts) Sin detalles...</desc>
     <category>Martial Arts</category>
     <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010227140079/images/IMG-989AEE12-E281-4F0E-A590-AC87F7190C09.jpeg" />
 	</programme>
-	<programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="DSPORTS 2">
-    <title>Sir Susa Scai Perugia vs. Sirjan Foolad</title>
-    <desc>(Volleyball) Sin detalles...</desc>
-    <category>Volleyball</category>
-    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010560330025/images/IMG-7E58F6E9-795F-4C5C-8B9C-2782D8973389.jpeg" />
+	<programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="DSPORTS 2">
+    <title>Osasuna vs. Villarreal</title>
+    <desc>(Soccer) Sin detalles...</desc>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812835/images/IMG-9BB9AEA4-EEFB-4CAE-B736-5E853AF5C978.jpeg" />
 	</programme>
-	<programme start="20261220000000 +0000" stop="20261220023000 +0000" channel="DSPORTS 2">
+	<programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="DSPORTS 2">
+    <title>Todo en 30</title>
+    <desc>(Soccer) Sin detalles...</desc>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/SH010292180000/images/IMG-D2EC97D5-CDDF-40EA-8536-1EC0AED5F2A9.jpeg" />
+	</programme>
+	<programme start="20261219223000 +0000" stop="20261220003000 +0000" channel="DSPORTS 2">
+    <title>Sevilla vs. Real Racing</title>
+    <desc>(Soccer) Sin detalles...</desc>
+    <category>Soccer</category>
+    <icon src="https://d355knccl7z6vu.cloudfront.net/programs/DTH/EP010026812834/images/IMG-36E730A1-B9C8-4624-82D0-87F6EBDABF64.jpeg" />
+	</programme>
+	<programme start="20261220003000 +0000" stop="20261220023000 +0000" channel="DSPORTS 2">
     <title>Atlético Mineiro vs. Boca Juniors</title>
     <desc>(Soccer) Sin detalles...</desc>
     <category>Soccer</category>
@@ -118434,6 +118436,1242 @@ Celta de Vigo vs. Atlético de Madrid.</desc>
     <episode-num system="onscreen">E6</episode-num>
     <previously-shown />
 </programme>
+  <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Deportado por una pizza; El proyecto</sub-title>
+    <desc lang="es">Al entregar una pizza en una unidad militar, James enfrenta un proceso de deportación por papeles falsos. La tarea escolar sobre el bullying causa burlas entre los niños y los padres reaccionan.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E127</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Policías y ladrones</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E50</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de fútbol</sub-title>
+    <desc lang="es">En este capítulo, los concursantes se ponen la camiseta de su equipo de fútbol favorito. La temperatura sube por la pasión al deporte y por la competencia entre los participantes para encontrar a su pareja ideal.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E51</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261218090000 +0000" stop="20261218100000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de mandilones</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2011</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E52</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261218100000 +0000" stop="20261218110000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de can can</sub-title>
+    <desc lang="es">En este capítulo especial, el baile del cancán promete generar chispas entre los participantes.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E53</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de marineros</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E54</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Universo">
+    <title lang="es">Escape perfecto</title>
+    <sub-title lang="es">Conquistando a Rafa</sub-title>
+    <desc lang="es">Las hermanas Leticia y Araceli llegan dispuestas a enamorar a Rafa y llevarse todos los premios de la jaula. Daniel y Daniela demuestran sus conocimientos para ganar una cocina integral.</desc>
+    <credits>
+      <actor>Rafael Mercadante</actor>
+      <actor>Adianez Hernández</actor>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Series</category>
+    <category lang="es">Competition Reality</category>
+    <category lang="es">Game show</category>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p13650664_b_h8_ad.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E156</episode-num>
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="Universo">
+    <title lang="es">Escape perfecto</title>
+    <sub-title lang="es">El dúo perfecto</sub-title>
+    <desc lang="es">Pablo llega con su jefe Mario para duplicar todos los premios que logren sacar de la jaula, en especial la recámara infantil para sus hijos, para ello deben superar el reto del hámster vaquero.</desc>
+    <credits>
+      <actor>Rafael Mercadante</actor>
+      <actor>Adianez Hernández</actor>
+    </credits>
+    <date>2015</date>
+    <category lang="es">Series</category>
+    <category lang="es">Competition Reality</category>
+    <category lang="es">Game show</category>
+    <category lang="es">Entertainment</category>
+    <icon src="http://dtil.tmsimg.com/assets/p13650664_b_h8_ad.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E157</episode-num>
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">La donación de la discordia; Desechada en el pantano</sub-title>
+    <desc lang="es">Carlos pide el divorcio y la mitad de lo recaudado para la atención médica de su esposo Álvaro. Stephanie sale a divertirse con chicas, pero deja a Franceli en los Everglades porque es vieja.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E128</episode-num>
+    <previously-shown />  <rating system="Consejo Nacional de Televisión">
+      <value>R</value>
+    </rating>
+    <rating system="Instituto de Cinematografía y de las Artes Visuales">
+      <value>16</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Autodestrucción; Demencia con armas</sub-title>
+    <desc lang="es">Camila escala montañas y necesita una operación compleja para continuar su deporte, pero sus padres quieren que pare. Natalia pide el divorcio porque su esposo es agresivo con ella y con su hija.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E147</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Sin derecho a nada; Casting para matrimonio</sub-title>
+    <desc lang="es">El papá de Leo y Kenia murió y quieren desalojar a su madrastra, pero ella no se va porque fue quien lo cuidó. Erenio hizo un casting para hallar esposa y la ganadora no quiere sexo con carnívoros.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E136</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218172500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol estelar</title>
+    <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    <credits>
+      <actor>Luis Omar Tapia</actor>
+      <actor>Diego Balado</actor>
+      <actor>Carmen Boquín</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33801156_b_h8_ad.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261218172500 +0000" stop="20261218192500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Serie A</title>
+    <desc lang="es">Acción de la jornada 16 de la Serie A 2026-27. Frosinone busca su segunda victoria al hilo y Lazio alejarse en el liderato.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p3606599_b_h8_db.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261218192500 +0000" stop="20261218213000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Bundesliga</title>
+    <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Los Bávaros buscan el segundo lugar y Werder Bremen romper su racha de dos derrotas.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KQ7J7.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+    <rating system="Freiwillige Selbstkontrolle der Filmwirtschaft">
+      <value>6</value>
+    </rating>
+  </programme>
+  <programme start="20261218213000 +0000" stop="20261218220000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">La promesa de Alexander</sub-title>
+    <desc lang="es">Alexander perdió la custodia de su hijo, al entrar en prisión. El menor se suicidó. Alexander viene a demandar a la madre por no prestar atención a la depresión severa del menor.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2017</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E158</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="Universo">
+    <title lang="es">La Doña</title>
+    <desc lang="es">Altagracia ordena el asesinato de Guillermo y envía a la prensa la falsa confesión. Saúl acusa a La Doña de no tener alma. A Mónica le roban la guitarra. Yesenia le propone una alianza a Lázaro.</desc>
+    <credits>
+      <actor>Aracely Arámbula</actor>
+      <actor>Danna Paola</actor>
+      <actor>Rebecca Jones</actor>
+      <director>Carlos Villegas</director>
+      <director>Carlos Santos</director>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Series</category>
+    <category lang="es">Soap</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <icon src="http://dtil.tmsimg.com/assets/p13438024_b_h8_ah.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E4</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>16</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="Universo">
+    <title lang="es">Acércate a Rocío</title>
+    <sub-title lang="es">Estoy soltera y hago lo que quiero</sub-title>
+    <desc lang="es">Después de separarse, Hortensia se siente libre, pero su hija Valentina desaprueba su conducta. Le reprocha buscar un hombre nuevo cada semana y haber perdido sus valores y su dignidad.</desc>
+    <credits>
+      <actor>Rocío Sánchez Azuara</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Talk</category>
+    <category lang="es">Self improvement</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19628516_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E639</episode-num>
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="Universo">
+    <title lang="es">Acércate a Rocío</title>
+    <sub-title lang="es">Por borracho lo echan a la calle</sub-title>
+    <desc lang="es">Daniela expulsa a su suegro de la casa y Diego, hijo del anciano, no tiene tiempo para atender a su padre alcohólico. Nelly, hermana de ella, se conmueve al ver el estado en que lo encuentra.</desc>
+    <credits>
+      <actor>Rocío Sánchez Azuara</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Talk</category>
+    <category lang="es">Self improvement</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19628516_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E640</episode-num>
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Niña no hereda; El padrote</sub-title>
+    <desc lang="es">El interés en una herencia ha motivado a Sandra a hacer lo imposible para que Wilmer no sea el beneficiado y de esta forma mantener a su hija como heredera. Melissa quiere recuperar a su hijo, que fue adoptado por Raúl, quien, junto a su esposa, ha cuidado al niño como parte de un negocio con el padre del chico, que es un capo que está en la cárcel y pronto saldrá a buscar al niño.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E58</episode-num>
+    <previously-shown />  <rating system="Instituto de Cinematografía y de las Artes Visuales">
+      <value>16</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Papá con sorpresa</sub-title>
+    <desc lang="es">Un padre transexual cambia su identidad y ahora se llama Gia. Para suavizar la noticia, se presenta ante su hijo como una tía amiga, pero el chico se enamora y crea un conflicto familiar.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E129</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="Universo">
+    <title lang="es">Acércate a Rocío</title>
+    <sub-title lang="es">Por borracho lo echan a la calle</sub-title>
+    <desc lang="es">Daniela expulsa a su suegro de la casa y Diego, hijo del anciano, no tiene tiempo para atender a su padre alcohólico. Nelly, hermana de ella, se conmueve al ver el estado en que lo encuentra.</desc>
+    <credits>
+      <actor>Rocío Sánchez Azuara</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Talk</category>
+    <category lang="es">Self improvement</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19628516_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E640</episode-num>
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="Universo">
+    <title lang="es">La Doña</title>
+    <sub-title lang="es">Cuerpo como arma</sub-title>
+    <desc lang="es">Altagracia cita a Saúl para llegar a un acuerdo y ordena a sus empleados desocupar la finca. Saúl acude al encuentro esperanzado. Lydia le hace un cambio de imagen a Mónica para que Saúl lo note.</desc>
+    <credits>
+      <actor>Aracely Arámbula</actor>
+      <actor>Danna Paola</actor>
+      <actor>Rebecca Jones</actor>
+      <director>Carlos Villegas</director>
+      <director>Carlos Santos</director>
+    </credits>
+    <date>2016</date>
+    <category lang="es">Series</category>
+    <category lang="es">Soap</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <icon src="http://dtil.tmsimg.com/assets/p13438024_b_h8_ah.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E5</episode-num>
+    <premiere lang="es" />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Régie du cinéma">
+      <value>13+</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>16</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Muerte cerebral; Fantasía de play station</sub-title>
+    <desc lang="es">Lenin ordena desconectar a su mujer con muerte cerebral y se va a EE.UU., pero ella vive para reclamar lo suyo. Carlos construye una familia virtual y le da más valor que a su familia real.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E59</episode-num>
+    <previously-shown />  <rating system="Instituto de Cinematografía y de las Artes Visuales">
+      <value>16</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Orine de perro; Ella y nosotros felices</sub-title>
+    <desc lang="es">Andrea va al spa de Sasha sin imaginar que usa orina de perro, la culpa de las reacciones en su piel. Leidy da a luz en prisión y entrega a la bebé, pero al salir no quiere recuperarla.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2020</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E60</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de escuelita</sub-title>
+    <desc lang="es">Los concursantes serán estudiantes coquetos y alumnas muy lindas, que estarán bajo la enseñanza del amor de su profesora, quien los ayuda a encontrar a su pareja ideal.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E55</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B</value>
+    </rating>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de meseros</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E56</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial Banda</sub-title>
+    <desc lang="es">La música es la puerta de entrada al alma y los concursantes de este episodio intentarán encontrar sus musas en 12 Corazones.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E57</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de antro</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E58</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de conejitas vs. playboys</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E59</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261219120000 +0000" stop="20261219122500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol estelar</title>
+    <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    <credits>
+      <actor>Luis Omar Tapia</actor>
+      <actor>Diego Balado</actor>
+      <actor>Carmen Boquín</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33801156_b_h8_ad.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261219122500 +0000" stop="20261219143000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Premier League</title>
+    <desc lang="es">Jornada 16 de la temporada 2026-27 de la Premier League. Brentford se enfrenta a Newcastle United. Desde el estadio Gtech Community.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003ZW2EV.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261219143000 +0000" stop="20261219145500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol estelar</title>
+    <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    <credits>
+      <actor>Luis Omar Tapia</actor>
+      <actor>Diego Balado</actor>
+      <actor>Carmen Boquín</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33801156_b_h8_ad.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261219145500 +0000" stop="20261219165500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Premier League</title>
+    <desc lang="es">Jornada 16 de la temporada 2026-27 de la Premier League. Leeds United se enfrenta a Fulham. Desde el estadio Elland Road.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003ZW4YT.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261219165500 +0000" stop="20261219190000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Serie A</title>
+    <desc lang="es">Acción de la jornada 16 de la Serie A 2026-27. Milan busca el segundo lugar y Como puestos directos de UEFA Champions League.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003FZGCK.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="Universo">
+    <title lang="es">Mi noche de bodas</title>
+    <desc lang="es">En su noche de bodas, una joven humilde recién casada con un boticario recibe una pulsera de brillantes con una nota que pone en duda su honestidad, aunque ella jura y perjura su inocencia.</desc>
+    <credits>
+      <actor>Luis Aguilar</actor>
+      <actor>Concha Velasco</actor>
+      <actor>Isabel Garcés</actor>
+      <director>Tulio Demicheli</director>
+    </credits>
+    <date>1961</date>
+    <category lang="es">Movie</category>
+    <category lang="es">Comedy</category>
+    <icon src="http://dtil.tmsimg.com/assets/p88569_v_h10_aa.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Contrabando de pasto; Intolerancia a los trans</sub-title>
+    <desc lang="es">Detienen a Conni por tráfico de marihuana, su esposo puso la droga en su equipaje y ella no lo sabía. Andrea es un transexual que demanda a Eliza, dueña de un hotel, por discriminación.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E61</episode-num>
+    <previously-shown />  <rating system="Instituto de Cinematografía y de las Artes Visuales">
+      <value>16</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">El hijo del coronel; Protector depredador</sub-title>
+    <desc lang="es">Cleris le exige a Stephanie que le devuelva a su hijo, lo dejó con ella para alejarlo de su padre, un militar cubano. Amanda demanda a su madre por dejarla con su padrastro, él abusó de ella.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2024</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E62</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Mafia en el género; Loca por casarme</sub-title>
+    <desc lang="es">Raymond es cantante, pero no quiere cumplir su contrato con la productora porque en lugar de promover su música lo usan para vender drogas. Lucí­a dice que no en plena boda y estafa al novio.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2019</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E63</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="Universo">
+    <title lang="es">Acércate a Rocío</title>
+    <sub-title lang="es">Me contagió y se hace la víctima</sub-title>
+    <desc lang="es">Irma está decidida a divorciarse de Víctor tras contraer una enfermedad venérea por su culpa. Denuncia abuso dentro del matrimonio y teme por la reacción de sus hijos ante este conflicto.</desc>
+    <credits>
+      <actor>Rocío Sánchez Azuara</actor>
+    </credits>
+    <date>2025</date>
+    <category lang="es">Series</category>
+    <category lang="es">Talk</category>
+    <category lang="es">Self improvement</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p19628516_b_h8_ac.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E549</episode-num>
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261220010000 +0000" stop="20261220030000 +0000" channel="Universo">
+    <title lang="es">Acércate a Rocío al límite</title>
+    <sub-title lang="es">Me arrepiento de comprarle placer a mi mujer</sub-title>
+    <desc lang="es">Al recibir un diagnóstico de disfunción eréctil, Luis le propone a su esposa Elizabeth tener amantes y llevarlos a la casa. Ahora, él lamenta que ella no quiera renunciar a esos encuentros.</desc>
+    <credits>
+      <actor>Rocío Sánchez Azuara</actor>
+      <actor>Juan Frese</actor>
+      <director>Andrés Tovar</director>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Talk</category>
+    <category lang="es">Self improvement</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26612922_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E91</episode-num>
+    <premiere lang="es" />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="Universo">
+    <title lang="es">Viña del Mar 2026</title>
+    <desc lang="es">El dúo británico Pet Shop Boys sorprende, mientras Matteo Bocelli interpreta un tema muy especial para Chile. Para cerrar en grande, Gloria Estefan regresa a Viña en compañía de su hija Emily.</desc>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Music</category>
+    <category lang="es">Latin</category>
+    <category lang="es">Concert</category>
+    <category lang="es">Event</category>
+    <category lang="es">Public affairs</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33052914_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E1</episode-num>
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">El olvidado; Confusión fatal</sub-title>
+    <desc lang="es">El esposo de Katherine muere en una celda policial sin agua, comida y sin que nadie lo supiera. El hermano de Scarlet busca ayuda en el restaurante de Jean tras ser herido, pero se la niegan.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2023</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E64</episode-num>
+    <previously-shown />  <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Falso depredador; Amores que matan</sub-title>
+    <desc lang="es">Marlon tiene fantasías con Jaseli, una presunta actriz porno con quien intercambia mensajes sexualmente explícitos. La hija de Marcela se lanzó del automóvil en el que viajaba con su pareja.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2018</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E115</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="Universo">
+    <title lang="es">12 corazones</title>
+    <sub-title lang="es">Especial de ejecutivos vs. secretarias</sub-title>
+    <desc lang="es">Un programa de concurso picante, ligero y excitante el cual busca formar una o varias parejas entre los participantes que se gusten y se sientan atraídos.</desc>
+    <credits>
+      <actor>Penelope Menchaca</actor>
+      <actor>Edward&apos;O</actor>
+      <actor>Maximiliano Palacio</actor>
+    </credits>
+    <date>2012</date>
+    <category lang="es">Series</category>
+    <category lang="es">Game show</category>
+    <icon src="http://dtil.tmsimg.com/assets/p198595_b_h10_ai.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S6 E60</episode-num>
+    <previously-shown />  <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Desaparecida; Tremendo petardo</sub-title>
+    <desc lang="es">Una señora y su acompañante desaparecieron, le reclaman a las hijas que revelen el paradero. Por una cerca que nadie repone, un petardo impacta a una embarazada y le causa un aborto.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E65</episode-num>
+    <previously-shown />  <rating system="Instituto de Cinematografía y de las Artes Visuales">
+      <value>16</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261220090000 +0000" stop="20261220110000 +0000" channel="Universo">
+    <title lang="es">Joselito Vagabundo</title>
+    <desc lang="es">Un joven huérfano es explotado por un ladrón, pero se hace amigo de la joven a quien debía robar y el ladrón va a la cárcel.</desc>
+    <credits>
+      <actor>Joselito</actor>
+      <actor>Sara García</actor>
+      <actor>Miguel Ángel Alvarez</actor>
+      <director>Miguel Morayta</director>
+    </credits>
+    <date>1966</date>
+    <category lang="es">Movie</category>
+    <category lang="es">Comedy</category>
+    <icon src="http://dtil.tmsimg.com/assets/p61521_b_h10_ab.jpg?w=960&amp;h=540" />
+    <previously-shown />  <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>A</value>
+    </rating>
+  </programme>
+  <programme start="20261220110000 +0000" stop="20261220112500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol estelar</title>
+    <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    <credits>
+      <actor>Luis Omar Tapia</actor>
+      <actor>Diego Balado</actor>
+      <actor>Carmen Boquín</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33801156_b_h8_ad.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220112500 +0000" stop="20261220133000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Serie A</title>
+    <desc lang="es">Acción de la jornada 16 de la Serie A 2026-27. Fiorentina busca alejarse del descenso y Bologna ganar tras perder.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003FZVGD.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220133000 +0000" stop="20261220135500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol estelar</title>
+    <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    <credits>
+      <actor>Luis Omar Tapia</actor>
+      <actor>Diego Balado</actor>
+      <actor>Carmen Boquín</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33801156_b_h8_ad.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220135500 +0000" stop="20261220160000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Premier League</title>
+    <desc lang="es">Jornada 16 de la temporada 2026-27 de la Premier League. Brighton &amp; Hove Albion se enfrenta a Ipswich Town. Desde el estadio American Express.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003ZW89H.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220160000 +0000" stop="20261220162500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol estelar</title>
+    <desc lang="es">Todo el fútbol europeo en un solo lugar. Goles, mejores jugadas, noticias, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+    <credits>
+      <actor>Luis Omar Tapia</actor>
+      <actor>Diego Balado</actor>
+      <actor>Carmen Boquín</actor>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p33801156_b_h8_ad.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220162500 +0000" stop="20261220182500 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Bundesliga</title>
+    <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Union Berlin busca salir del descenso y Hoffenheim su segunda victoria al hilo.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KY2T8.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220182500 +0000" stop="20261220203000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Bundesliga</title>
+    <desc lang="es">Acción de la jornada 14 de la Bundesliga 2026-27. Schalke busca alejarse del descenso y los Potros salir del fondo de la tabla.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003KQ93R.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="Universo">
+    <title lang="es">Caso cerrado</title>
+    <sub-title lang="es">Si cruzas la frontera te mato</sub-title>
+    <desc lang="es">Fabio tiene una finca en la frontera con México que es el camino habitual de los coyotes en su travesía con los indocumentados. Si Fabio descubre a alguien pasando por su propiedad, le dispara y lo deja tirado en la tierra.</desc>
+    <credits>
+      <actor>Ana María Polo</actor>
+      <director>Tony Salup</director>
+    </credits>
+    <date>2021</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Law</category>
+    <category lang="es">Public affairs</category>
+    <category lang="es">Community</category>
+    <icon src="http://dtil.tmsimg.com/assets/p217714_b_h8_ak.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">E1266</episode-num>
+    <premiere lang="es" />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Instituto de Cinematografía y de las Artes Visuales">
+      <value>16</value>
+    </rating>
+    <rating system="Consejo Nacional de Televisión">
+      <value>R</value>
+    </rating>
+    <rating system="Dirección General de Radio, Televisión y Cinematografía">
+      <value>B15</value>
+    </rating>
+  </programme>
+  <programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="Universo">
+    <title lang="es">Acércate a Rocío al límite</title>
+    <sub-title lang="es">Me arrepiento de comprarle placer a mi mujer</sub-title>
+    <desc lang="es">Al recibir un diagnóstico de disfunción eréctil, Luis le propone a su esposa Elizabeth tener amantes y llevarlos a la casa. Ahora, él lamenta que ella no quiera renunciar a esos encuentros.</desc>
+    <credits>
+      <actor>Rocío Sánchez Azuara</actor>
+      <actor>Juan Frese</actor>
+      <director>Andrés Tovar</director>
+    </credits>
+    <date>2026</date>
+    <category lang="es">Series</category>
+    <category lang="es">Reality</category>
+    <category lang="es">Talk</category>
+    <category lang="es">Self improvement</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26612922_b_h8_ab.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S1 E91</episode-num>
+    <premiere lang="es" />
+    <rating system="USA Parental Rating">
+      <value>TV14</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>14+</value>
+    </rating>
+  </programme>
+  <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Universo">
+    <title lang="es">La mejor Navidad</title>
+    <desc lang="es">Gloria acepta que sus hijos pasen la Navidad con su exmarido en Jalisco. El destino también la lleva allí, donde redescubre la calidez familiar, las tradiciones y la vida en el campo.</desc>
+    <credits>
+      <actor>Gabriela Spanic</actor>
+      <actor>Juan Soler</actor>
+      <actor>Briggitte Bozzo</actor>
+      <director>Nicolás Di Blasi</director>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Movie</category>
+    <category lang="es">Holiday</category>
+    <category lang="es">Romantic comedy</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31829110_b_h10_ab.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+    <rating system="Departamento de Justiça, Classificação, Títulos e Qualificação">
+      <value>10</value>
+    </rating>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221010000 +0000" channel="Universo">
+    <title lang="es">Un papá para Navidad</title>
+    <desc lang="es">Rebeca tiene una vida casi normal, hasta que reaparece su padre, quien la había abandonado tiempo atrás, pero a pesar de las diferencias ella decide invitarlo a pasar las fiestas navideñas con su familia. Entonces, la magia de la Navidad actúa.</desc>
+    <credits>
+      <actor>Marlene Favela</actor>
+      <actor>Carlos Mata</actor>
+      <actor>Ricardo Álamo</actor>
+      <director>Nicolás Di Blasi</director>
+    </credits>
+    <date>2022</date>
+    <category lang="es">Movie</category>
+    <category lang="es">Holiday</category>
+    <category lang="es">Romantic comedy</category>
+    <icon src="http://dtil.tmsimg.com/assets/p26238566_v_h10_aa.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221012000 +0000" channel="Universo">
+    <title lang="es">Live: Sunday Night Football en Universo</title>
+    <desc lang="es">La acción de la temporada completa de la NFL está en Universo. Cada touchdown, cada victoria y toda la adrenalina del fútbol americano y en español. Sunday Night Football en Universo comienza.</desc>
+    <credits>
+      <actor>Miguel Gurwitz</actor>
+      <actor>Jorge Andres</actor>
+      <actor>René Giraldo</actor>
+    </credits>
+    <date>2020</date>
+    <category lang="es">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/p18777083_b_h8_ae.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+    <rating system="USA Parental Rating">
+      <value>TVPG</value>
+    </rating>
+    <rating system="Canadian Parental Rating">
+      <value>PG</value>
+    </rating>
+  </programme>
+  <programme start="20261221012000 +0000" stop="20261221043000 +0000" channel="Universo">
+    <title lang="es">Live: Fútbol Americano NFL</title>
+    <desc lang="es">Semana 15 de la temporada regular 2026 de la NFL. En la semana 8, Detroit Lions derrotó a Minnesota Vikings con un marcador de 19-15. Los Vikings registran una marca de 3-1 contra equipos de la NFC Norte.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Football</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG0039QPDZ.jpg?w=960&amp;h=540" />
+    <premiere lang="es" />
+  </programme>
   <programme start="20261218053000 +0000" stop="20261218070000 +0000" channel="FOX SPORTS 1 US">
     <title lang="en">The Team: Michigan Football</title>
     <sub-title lang="en">The Eye of the Storm</sub-title>
@@ -121820,6 +123058,145 @@ Celta de Vigo vs. Atlético de Madrid.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOFXJDHN894IG3VIDY6K.jpg/a:p/im:i:c_limit,w_1920/FOFXJDHN894IG3VIDY6K_reference_keyframe.jpg" />
 	</programme>
+	<programme start="20261219181400 +0100" stop="20261219185100 +0100" channel="M+ LaLiga">
+    <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) Postpartido Liga.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4502858" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261219185100 +0100" stop="20261219194900 +0100" channel="M+ LaLiga">
+    <title>Universo Valdano T10 · Mikel Merino</title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4523355" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219194900 +0100" stop="20261219200000 +0100" channel="M+ LaLiga">
+    <title>42 Legados T1 · Nuestro Norte: Racing</title>
+    <sub-title>TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) 42 Legados.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/M2541728V4227099" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219205000 +0100" stop="20261219230000 +0100" channel="M+ LaLiga">
+    <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491112" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219230000 +0100" stop="20261220001500 +0100" channel="M+ LaLiga">
+    <title>DIRECTO 19/12/2026 T26/27 · DeportePlus</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4488247" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261220001500 +0100" stop="20261220013000 +0100" channel="M+ LaLiga">
+    <title>El fútbol según Raúl T2 · Ese Cádiz, oé</title>
+    <sub-title>2021 | TP | ★6.8/10</sub-title>
+    <desc>(Deportes,Programa deportes) Capta la esencia de la Tacita de Plata y de su gente tratando el fútbol (y lo que no es el fútbol) a través de bloques generacionales. Es un recorrido por sus hitos futbolísticos y sus gentes para descubrir por qué el Cádiz y Cádiz son tan especiales.
+· País: España
+· Presenta: Raúl González.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3928104" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220013000 +0100" stop="20261220022000 +0100" channel="M+ LaLiga">
+    <title>Universo Valdano T4 · Benzema</title>
+    <sub-title>2020 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
+· País: España
+· Presenta: Jorge Valdano.
+· Productora: Mediapro.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3857075" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220052500 +0100" stop="20261220072500 +0100" channel="M+ LaLiga">
+    <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491112" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220182400 +0100" stop="20261220203000 +0100" channel="M+ LaLiga 3">
+    <title>DIRECTO Jornada 17: Deportivo Alavés - Elche CF T26/27 · LALIGA EA SPORTS</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491120" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261220203000 +0100" stop="20261221033000 +0100" channel="M+ LaLiga 3">
+    <title>M+ LALIGA 3</title>
+    <sub-title>TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Fútbol) M+ LALIGA 3 -.</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/M1864902H3152674" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+  <programme start="20261219172337 +0000" stop="20261219191416 +0000" channel="Sony One Hits Comedia">
+    <title>Superpoli De Centro Comercial</title>
+    <desc>Paul Blart es un padre soltero del extrarradio. Intenta ganarse la vida como guardia de seguridad en un gran centro comercial de Nueva Jer</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293982968_3_20251031T214703283Z_67_imageprocessorclient-tvplus-linear-5db7c6bc99-gkp68.jpeg"/>
+  </programme>
   <programme start="20261219151158 +0000" stop="20261219172337 +0000" channel="Sony One Hits Comedia">
     <title>Entrega Inmediata</title>
     <desc>Mientras trabaja de cartero, una preciosa chica rubia se acerca a Cantinflas y le pide que entregue una carta muy importante en la planta</desc>
@@ -121942,20 +123319,6 @@ Celta de Vigo vs. Atlético de Madrid.</desc>
     <category>Romance</category>
     <category>Movie</category>
   </programme>
-	<programme start="20261219160500 +0100" stop="20261219181400 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
-· País: España</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491160" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
-	</programme>
   <programme start="20261219121451 +0000" stop="20261219151158 +0000" channel="Sony One Hits Comedia">
     <title>Pepe</title>
     <desc>Cuando Don Juan, el magnífico cabello que crió, es adquirido por el director de cine Ted Holt (Dan Dailey), Pepe (Cantinflas), un sencillo</desc>
