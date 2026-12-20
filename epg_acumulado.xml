@@ -1141,12 +1141,33 @@
     <display-name>ND PREMIUM 4K</display-name>
     <icon src="https://ebyl.tmsimg.com/assets/GNLZZGG003ZBWMC.png" />
   </channel>
+  <channel id="SKY SPORTS 1 MX">
+    <display-name>SKY SPORTS 1 MX SD</display-name>
+    <display-name>SKY SPORTS 1 MX HD</display-name>
+    <display-name>SKY SPORTS 1 MX FHD</display-name>
+    <display-name>SKY SPORTS 1 MX 4K</display-name>
+    <icon src="https://iptv-epg.org/images/i__M6UumcLJgY6QqFCGsA2Idj4Qj2xxhFFQlZBjI1r5ibee3eseGnrn0z13MLrwgtmMIMvNvpXlxww0VbnLWFJiVUTUTxypK9hyVMLG_GLzOIVw"/>
+  </channel>
+  <channel id="SKY SPORTS 16 MX">
+    <display-name>SKY SPORTS 16 MX SD</display-name>
+    <display-name>SKY SPORTS 16 MX HD</display-name>
+    <display-name>SKY SPORTS 16 MX FHD</display-name>
+    <display-name>SKY SPORTS 16 MX 4K</display-name>
+    <icon src="https://iptv-epg.org/images/x_s1qxicw_tuE5dr-EulcCn-RivbCq_UBa6daLWgBiMfvd2gm--J82j86jS68cc7ZNzr6gj4m5MbkvQOEj5MIUQ5L9h7JwKK6Q8BFeW4pXquJj1x"/>
+  </channel>
   <channel id="SKY SPORTS 21 MX">
     <display-name>SKY SPORTS 21 MX SD</display-name>
     <display-name>SKY SPORTS 21 MX HD</display-name>
     <display-name>SKY SPORTS 21 MX FHD</display-name>
     <display-name>SKY SPORTS 21 MX 4K</display-name>
     <icon src="https://ebyl.tmsimg.com/sources/generic/generic_sources_h5.png" />
+  </channel>
+  <channel id="SKY SPORTS 24 MX">
+    <display-name>SKY SPORTS 24 MX SD</display-name>
+    <display-name>SKY SPORTS 24 MX HD</display-name>
+    <display-name>SKY SPORTS 24 MX FHD</display-name>
+    <display-name>SKY SPORTS 24 MX 4K</display-name>
+    <icon src="https://iptv-epg.org/images/wAyadYeUA-lIf3Mti7DxpIxG_rZYKf0jW-3f9m6n4PrbavqpmQAhrGsJvZ01kim2LcwyvVvh4oBZF-48nhATtO7ZzC1MwqQxtZwdCgHl8u2BvmK7"/>
   </channel>
   <channel id="ESPN">
     <display-name>ESPN SD</display-name>
@@ -98834,27 +98855,6 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261219213242 +0000" stop="20261219234359 +0000" channel="Sony One Hits Comedia">
-    <title>Superfumado</title>
-    <desc>Un par de drogadictos se convierten en objetivo de una banda cuando uno de ellos presencia un asesinato y huye con su compañero de quienes</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1973776263_2_20260629T215715298Z_86_imageprocessorclient-tvplus-linear-66fc4d58c8-8mt5v.png"/>
-    <rating>
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261219234359 +0000" stop="20261220012846 +0000" channel="Sony One Hits Comedia">
-    <title>Ace Ventura: Pet Detective</title>
-    <desc>Él es el mejor que existe, de hecho, ¡él es el único! Él es Ace Ventura: Detective de mascotas, dedicado a encontrar a la mascota y marisc</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2270634879_0_20261010T035857220Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-sgst8.jpeg"/>
-    <rating>
-      <value>18</value>
-    </rating>
-  </programme>
-  <programme start="20261220012846 +0000" stop="20261220021956 +0000" channel="Sony One Hits Comedia">
-    <title>El Cascanueces Chiflado</title>
-    <desc>Marie se queda dormida esperando a que regresen sus padres y entra en el mágico mundo del Príncipe Cascanueces, un regalo de su tío. En su</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1235199126_0_20251004T092800272Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-t7nzf.jpeg"/>
-  </programme>
   <programme start="20261220021956 +0000" stop="20261220041404 +0000" channel="Sony One Hits Comedia">
     <title>Aventuras En La Casa Branca</title>
     <desc>Dos adolescentes despistados se ven involucrados sin darse cuenta en el escándalo del Watergate que provocó la caída del gobierno de Nixon</desc>
@@ -98865,20 +98865,20 @@
     <desc>Un hombre parece condenado a vivir siempre el mismo día, ya que este se repite una y otra vez.</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1585721395_0_20260130T004649147Z_23_imageprocessorclient-tvplus-linear-85d7d49859-5pt4p.jpeg"/>
   </programme>
-  <programme start="20261219213936 +0000" stop="20261219234634 +0000" channel="Sony One Hits Acción">
-    <title>Resident Evil: Bienvenidos a Raccoon</title>
-    <desc>Un grupo de supervivientes lucha por descubrir la verdad mientras una ciudad es invadida por el horror.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1655181666_0_20260225T202236910Z_77_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
+  <programme start="20261220061446 +0000" stop="20261220075117 +0000" channel="Sony One Hits Comedia">
+    <title>Adam Sandler's  Ocho Noches Locas</title>
+    <desc>David (con la voz de Adam Sandler), antes un niño feliz y ahora el delincuente de la ciudad, recibe una última oportunidad de redimirse co</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1201021593_0_20250918T111246214Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-sn6xc.png"/>
     <rating>
-      <value>14</value>
+      <value>7</value>
     </rating>
   </programme>
-  <programme start="20261219234634 +0000" stop="20261220015122 +0000" channel="Sony One Hits Acción">
-    <title>Los Angeles De Charlie Al Limite</title>
-    <desc>Las tres agentes están de vuelta  Los ángeles están dispuestas a dar guerra para recuperar una información encriptada en dos anillos, qu</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690362617_0_20260311T203146803Z_66_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
+  <programme start="20261220075117 +0000" stop="20261220100947 +0000" channel="Sony One Hits Comedia">
+    <title>Vaya Navidades</title>
+    <desc>Este año parece que los Whitfield tendrán una Navidad inolvidable. Por primera vez en años, todos los hermanos vinieron a casa, trajeron m</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1203069675_0_20250919T092403674Z_111_imageprocessorclient-tvplus-linear-5db7c6bc99-rsgsk.png"/>
     <rating>
-      <value>12</value>
+      <value>7</value>
     </rating>
   </programme>
   <programme start="20261220015122 +0000" stop="20261220032133 +0000" channel="Sony One Hits Acción">
@@ -98895,6 +98895,19 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2019666549_0_20260716T001226296Z_77_imageprocessorclient-tvplus-linear-66fc4d58c8-x5j5w.png"/>
     <rating>
       <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261220053106 +0000" stop="20261220074307 +0000" channel="Sony One Hits Acción">
+    <title>Simbad Y El Ojo Del Tigre</title>
+    <desc>Simbad (Patrick Wayne), osado marino y príncipe de Bagdad, zarpa rumbo a Charnak para obtener la aprobación del príncipe Kassim para despo</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1925563195_0_20260612T023346793Z_75_imageprocessorclient-tvplus-linear-66fc4d58c8-rsm6f.jpeg"/>
+  </programme>
+  <programme start="20261220074307 +0000" stop="20261220094111 +0000" channel="Sony One Hits Acción">
+    <title>Kung Fu Sion</title>
+    <desc>La historia se sitúa durante el caos pre-revolucionario de los años 40 en China. Sing (Stephen Chow) es un delincuente con poca suerte dec</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293966772_5_20251031T214703366Z_124_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
+    <rating>
+      <value>7</value>
     </rating>
   </programme>
 	<programme start="20261219003900 +0100" stop="20261219013200 +0100" channel="National Geographic">
@@ -123038,27 +123051,6 @@
 			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261219201513 +0000" stop="20261219214657 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>Juego de dragones</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Para salvar su Reino de un ejército de muertos vivientes, un grupo de guerreros debe viajar a través de las tierras prohibidas luchando contra las temibles bestias que llaman hogar al Reino Oscuro.</desc>
-    <icon src="https://images.pluto.tv/episodes/6abeb7899abe27364c216c6a/poster_1790883722405.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">6abeb7899abe27364c216c4b</series-id>
-    <category>Movie</category>
-    <category>Adventure</category>
-    <category>Action</category>
-  </programme>
-  <programme start="20261219214657 +0000" stop="20261219234857 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>El sustituto</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Un exmarine se infiltra como profesor sustituto y descubre que una banda está aterrorizando al instituto. Como hay vidas amenazadas, se propone limpiarlo de delincuentes.</desc>
-    <icon src="https://images.pluto.tv/episodes/645a4971649e97001bfac16b/poster_1769194801407.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">645a4970649e97001bfac14c</series-id>
-    <category>Movie</category>
-    <category>Action</category>
-  </programme>
   <programme start="20261219234857 +0000" stop="20261220011813 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Justicia americana</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
@@ -123066,9 +123058,9 @@
     <icon src="https://images.pluto.tv/episodes/6abfc2b8f5794482341eddb4/poster_1790952122243.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6abfc2b8f5794482341edd95</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220011813 +0000" stop="20261220033513 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Los tigres del tren</title>
@@ -123077,9 +123069,9 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b75e4aa70a001a4fd2c7/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5fe9b75d4aa70a001a4fd2c1</series-id>
-    <category>Movie</category>
-    <category>Action Comedies</category>
     <category>Action</category>
+    <category>Action Comedies</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220033513 +0000" stop="20261220053813 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Junglee: Alma Salvaje</title>
@@ -123088,8 +123080,8 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b7754aa70a001a4fd434/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190101</date>
     <series-id system="pluto">5fe9b7744aa70a001a4fd42c</series-id>
-    <category>Movie</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220053813 +0000" stop="20261220071730 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Bienvenido A Hamburgo</title>
@@ -123098,9 +123090,9 @@
     <icon src="https://images.pluto.tv/episodes/6aa8fc6b7102b85b82520d92/poster_1789459563929.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130310</date>
     <series-id system="pluto">6aa8fc6a7102b85b82520d6e</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220071730 +0000" stop="20261220085650 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El Gran Dolor</title>
@@ -123109,9 +123101,9 @@
     <icon src="https://images.pluto.tv/episodes/6aa8ff38ef1ef94779e53192/poster_1789460324309.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20160101</date>
     <series-id system="pluto">6aa8ff38ef1ef94779e5316e</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220085650 +0000" stop="20261220103548 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Gangster Nº 1</title>
@@ -123120,9 +123112,9 @@
     <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20000609</date>
     <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220103548 +0000" stop="20261220125821 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El gran golpe</title>
@@ -123131,8 +123123,8 @@
     <icon src="https://images.pluto.tv/episodes/698b0658aa2e52840230d770/poster_1770718837379.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120725</date>
     <series-id system="pluto">698b0656aa2e52840230d750</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220125821 +0000" stop="20261220143309 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El heredero del billón de dólares</title>
@@ -123141,30 +123133,19 @@
     <icon src="https://images.pluto.tv/episodes/695b88d16a5d6e3860f6034a/poster_1767606482877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19770303</date>
     <series-id system="pluto">695b88d06a5d6e3860f6032a</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
-  </programme>
-  <programme start="20261219201402 +0000" stop="20261219214908 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Código fuente</title>
-    <episode-num system="original-air-date">20110420000000 +0000</episode-num>
-    <desc>Jake Gyllenhaal protagoniza este thriller de acción sobre un hombre que despierta en el cuerpo de otro hombre para descubrir que solo él tiene la capacidad de detener un ataque terrorista en un tren de cercanías.</desc>
-    <icon src="https://images.pluto.tv/episodes/672dcc142678a50014518e59/poster_1776175563370.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20110420</date>
-    <series-id system="pluto">672dcc122678a50014518e37</series-id>
-    <category>Science fiction</category>
     <category>Movie</category>
-    <category>Action</category>
   </programme>
-  <programme start="20261219214908 +0000" stop="20261219234710 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>El juego de Ender</title>
-    <episode-num system="original-air-date">20131024000000 +0000</episode-num>
-    <desc>Harrison Ford, Asa Butterfield, Hailee Steinfeld, Ben Kingsley, Viola Davis y Abigail Breslin protagonizan esta aventura de ciencia ficción repleta de acción basada en la novela superventas.</desc>
-    <icon src="https://images.pluto.tv/episodes/6751648aa7fde50013705bae/poster_1777997882339.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20131024</date>
-    <series-id system="pluto">67516488a7fde50013705b8d</series-id>
-    <category>Science fiction</category>
-    <category>Movie</category>
+  <programme start="20261220143309 +0000" stop="20261220161449 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Hiena salvaje</title>
+    <episode-num system="original-air-date">19790101000000 +0000</episode-num>
+    <desc>Shing Lung (Jackie Chan) pasó toda su niñez aprendiendo el estilo secreto de Kung Fu de su abuelo. Su abuelo siempre lo advirtió de mantener el secreto del arte, pero Lung nunca rechazaba una pelea, lo que originó desastrosos resultados.</desc>
+    <icon src="https://images.pluto.tv/episodes/655cc5f22085480014d22ab2/poster_1769188322194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19790101</date>
+    <series-id system="pluto">655cc5f02085480014d22a94</series-id>
     <category>Action</category>
+    <category>Action Comedies</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261219234710 +0000" stop="20261220012610 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Las Vengadoras de Grimm: Tiempos de guerra</title>
@@ -123173,9 +123154,9 @@
     <icon src="https://images.pluto.tv/episodes/603cf1394d8d87001aaa92b8/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">603cf1384d8d87001aaa92b2</series-id>
+    <category>Action</category>
     <category>Science fiction</category>
     <category>Movie</category>
-    <category>Action</category>
   </programme>
   <programme start="20261220012610 +0000" stop="20261220025347 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Campus Code</title>
@@ -123184,8 +123165,8 @@
     <icon src="https://images.pluto.tv/episodes/68ff8a63fa0f5ccff5b552b0/poster_1761597675050.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130213</date>
     <series-id system="pluto">68ff8a62fa0f5ccff5b55291</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220025347 +0000" stop="20261220042218 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Infinitum</title>
@@ -123194,8 +123175,8 @@
     <icon src="https://images.pluto.tv/episodes/68ff8bc4fa0f5ccff5ba09d5/poster_1761591054482.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20210706</date>
     <series-id system="pluto">68ff8bc3fa0f5ccff5ba09b4</series-id>
-    <category>Science fiction</category>
     <category>Adventure</category>
+    <category>Science fiction</category>
     <category>Movie</category>
   </programme>
   <programme start="20261220042218 +0000" stop="20261220055618 +0000" channel="5f6a38eaa5b68b0007a00e7a">
@@ -123205,9 +123186,9 @@
     <icon src="https://images.pluto.tv/episodes/604f890112d561001a4eef76/poster_1769193003535.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120101</date>
     <series-id system="pluto">604f88ff12d561001a4eef70</series-id>
-    <category>Movie</category>
-    <category>Deadly Disasters</category>
     <category>Action</category>
+    <category>Deadly Disasters</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220055618 +0000" stop="20261220074018 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>La era del mañana</title>
@@ -123216,9 +123197,9 @@
     <icon src="https://images.pluto.tv/episodes/608fa39b6a72b000130cca94/poster_1769193003470.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20140101</date>
     <series-id system="pluto">608fa39a6a72b000130cca8e</series-id>
+    <category>Action</category>
     <category>Science fiction</category>
     <category>Movie</category>
-    <category>Action</category>
   </programme>
   <programme start="20261220074018 +0000" stop="20261220092218 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Megalodón</title>
@@ -123227,9 +123208,9 @@
     <icon src="https://images.pluto.tv/episodes/608fa3966a72b000130cc9f2/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">608fa3956a72b000130cc9ec</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220092218 +0000" stop="20261220110118 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>San Andreas mega seísmo</title>
@@ -123238,9 +123219,9 @@
     <icon src="https://images.pluto.tv/episodes/6093a2a15cb63f001a15108f/poster_1768605484584.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190101</date>
     <series-id system="pluto">6093a29f5cb63f001a151089</series-id>
-    <category>Movie</category>
-    <category>Deadly Disasters</category>
     <category>Action</category>
+    <category>Deadly Disasters</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220110118 +0000" stop="20261220124105 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Perdido</title>
@@ -123249,9 +123230,9 @@
     <icon src="https://images.pluto.tv/episodes/6ad8f01b78e140e3e436d249/poster_1792602140568.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">6ad8ee3e78e140e3e4335444</series-id>
-    <category>Independent Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261220124105 +0000" stop="20261220142205 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Oceans Rising</title>
@@ -123260,29 +123241,20 @@
     <icon src="https://images.pluto.tv/episodes/608fa3916a72b000130cc950/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">608fa38f6a72b000130cc94a</series-id>
+    <category>Action</category>
     <category>Science fiction</category>
     <category>Movie</category>
-    <category>Action</category>
   </programme>
-  <programme start="20261219194127 +0000" stop="20261219212827 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Cut Bank</title>
-    <episode-num system="original-air-date">20150821000000 +0000</episode-num>
-    <desc>Dwayne, un joven que fue atleta estrella y que ahora trabaja como mecánico, sueña con irse de la población de Cut Bank - la ciudad más fría de los EE.UU. - y mudarse a la gran ciudad, llevándose consigo a su novia Cassandra, que sueña con ser modelo.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d0435b28f1d30013ed35a4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20150821</date>
-    <series-id system="pluto">60d0435a28f1d30013ed359e</series-id>
-    <category>Movie</category>
-    <category>Romance</category>
-  </programme>
-  <programme start="20261219212827 +0000" stop="20261219233350 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Carga maldita</title>
+  <programme start="20261220142205 +0000" stop="20261220160205 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Megashark Vs. Kolossus</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Cuatro hombres desafortunados aceptan transportar una peligrosa carga de nitroglicerina a través de la peligrosa jungla latinoamericana.</desc>
-    <icon src="https://images.pluto.tv/episodes/655b4a4224664a0013bc73af/poster_1768609441926.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>En busca de una nueva fuente de energía, los rusos despiertan accidentalmente el Kolossus – un robot gigante de la Guerra Fría. Al mismo tiempo, aparece un nuevo Mega Shark, amenazando la seguridad mundial.</desc>
+    <icon src="https://images.pluto.tv/episodes/603cf12c4d8d87001aaa9124/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">655b4a4024664a0013bc7390</series-id>
+    <series-id system="pluto">603cf12b4d8d87001aaa911e</series-id>
+    <category>Action</category>
+    <category>Science fiction</category>
     <category>Movie</category>
-    <category>Thriller</category>
   </programme>
   <programme start="20261219233350 +0000" stop="20261220011519 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Algodón en Harlem</title>
@@ -123291,8 +123263,8 @@
     <icon src="https://images.pluto.tv/episodes/695b984eb80a4827e02a0c5e/poster_1767627877034.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b984db80a4827e02a0c3e</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220011519 +0000" stop="20261220032415 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Angustia mortal</title>
@@ -123301,8 +123273,8 @@
     <icon src="https://images.pluto.tv/episodes/695b81c96a5d6e3860f4530e/poster_1767604681951.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b81c86a5d6e3860f452ee</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220032415 +0000" stop="20261220052758 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Beyond The Edge</title>
@@ -123311,8 +123283,8 @@
     <icon src="https://images.pluto.tv/episodes/6a2827a5a87694f996fd4c17/poster_1781016486208.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170207</date>
     <series-id system="pluto">6a2827a3a87694f996fd4bf7</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220052758 +0000" stop="20261220072410 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Recuerdo</title>
@@ -123331,8 +123303,8 @@
     <icon src="https://images.pluto.tv/episodes/66a75e676134930013ba1c38/poster_1769189401909.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190101</date>
     <series-id system="pluto">66a75e666134930013ba1c18</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220090315 +0000" stop="20261220120017 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El detective de Arthur Hailey</title>
@@ -123341,8 +123313,8 @@
     <icon src="https://images.pluto.tv/episodes/654a2dc905bcdf001a32a43d/poster_1782272529813.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">654a2dc805bcdf001a32a41e</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220120017 +0000" stop="20261220141517 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Capricornio Uno</title>
@@ -123351,8 +123323,8 @@
     <icon src="https://images.pluto.tv/episodes/61894441836015001bd072dd/poster_1768597561635.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19780101</date>
     <series-id system="pluto">6189443e836015001bd072d7</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220141517 +0000" stop="20261220154317 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>23-F: El día más difícil del Rey</title>
@@ -123368,26 +123340,19 @@
     <category>Series</category>
     <category>Biographical Drama</category>
   </programme>
-  <programme start="20261219194944 +0000" stop="20261219215944 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>Los amos de la noticia</title>
-    <episode-num system="original-air-date">20130101000000 +0000</episode-num>
-    <desc>The wait is over! Ron Burgundy is back! After losing his job, Ron reassembles the news team and squares off against a new rival in the comedy that critics are calling “one of the funniest movies of the year!”*Richard Roeper, CHICAGO SUN TIMES</desc>
-    <icon src="https://images.pluto.tv/episodes/5f5f3a3da93c29001ae12676/poster_1780317721620.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20130101</date>
-    <series-id system="pluto">5f5f3a3ca93c29001ae1266e</series-id>
-    <category>Movie</category>
-    <category>Romantic comedy</category>
-    <category>Comedy</category>
-  </programme>
-  <programme start="20261219215944 +0000" stop="20261219234144 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>Un vecino con pocas luces</title>
-    <episode-num system="original-air-date">20061103000000 +0000</episode-num>
-    <desc>Una comedia familiar sobre la envidia, conflictos de vecinos, decoración del hogar... y el espíritu navideño.</desc>
-    <icon src="https://images.pluto.tv/episodes/6076b669235736001ac44379/poster_1788997685751.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20061103</date>
-    <series-id system="pluto">6076b668235736001ac44373</series-id>
-    <category>Movie</category>
-    <category>Entertainment</category>
+  <programme start="20261220154317 +0000" stop="20261220170917 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>23-F: El día más difícil del Rey</title>
+    <episode-num system="onscreen">S01E01</episode-num>
+    <episode-num system="pluto">5f4e1867fa72a5001a5fa9eb</episode-num>
+    <episode-num system="original-air-date">20090101000000 +0000</episode-num>
+    <desc>El 23 de febrero de 1981, un grupo de mandos militares perpetraron un intento de golpe de Estado durante la votación del candidato a la presidencia del Gobierno, Leopoldo Calvo Sotelo. Estos mandos militares se proponen modificar la situación a su manera.</desc>
+    <icon src="https://images.pluto.tv/series/5f4e1865fa72a5001a5fa9d5/tile_1768933441550.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20090101</date>
+    <series-id system="pluto">5f4e1865fa72a5001a5fa9d5</series-id>
+    <sub-title>1</sub-title>
+    <category>Drama</category>
+    <category>Series</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261219234144 +0000" stop="20261220012244 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Vacaciones en el infierno</title>
@@ -123396,8 +123361,8 @@
     <icon src="https://images.pluto.tv/episodes/62861ebaa6d5630013068a37/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">62861eb9a6d5630013068a30</series-id>
-    <category>Movie</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220012244 +0000" stop="20261220031701 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La felicidad nunca viene sola</title>
@@ -123406,8 +123371,8 @@
     <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120627</date>
     <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220031701 +0000" stop="20261220051001 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Mi pie izquierdo</title>
@@ -123416,8 +123381,8 @@
     <icon src="https://images.pluto.tv/episodes/62384c89ff21e500131cb453/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19890101</date>
     <series-id system="pluto">62384c88ff21e500131cb44c</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Biographical Drama</category>
   </programme>
   <programme start="20261220051001 +0000" stop="20261220051801 +0000" channel="5f1ac1f1b66c76000790ef27">
@@ -123430,8 +123395,8 @@
     <date>00010101</date>
     <series-id system="pluto">64c79bbda1c6130008f89738</series-id>
     <sub-title>Disponible en Pluto TV</sub-title>
-    <category>News &amp; Information</category>
     <category>Series</category>
+    <category>News &amp; Information</category>
   </programme>
   <programme start="20261220051801 +0000" stop="20261220065044 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Aprendiz de gigoló</title>
@@ -123440,8 +123405,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130831</date>
     <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220065044 +0000" stop="20261220081537 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Juerga de mamis</title>
@@ -123450,8 +123415,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b3d24ffc6644289c4e65a/poster_1779121445229.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">6a0b3d23ffc6644289c4e63b</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220081537 +0000" stop="20261220095220 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Espiando a los detectives</title>
@@ -123460,8 +123425,8 @@
     <icon src="https://images.pluto.tv/episodes/6ad634a9b60195e27eb03465/poster_1792423082593.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20080101</date>
     <series-id system="pluto">6ad634a8b60195e27eb03447</series-id>
-    <category>Movie</category>
     <category>Romance</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220095220 +0000" stop="20261220112808 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La Mirada</title>
@@ -123470,8 +123435,8 @@
     <icon src="https://images.pluto.tv/episodes/68ff8ea669032f4edf06e0e6/poster_1761579274321.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20121121</date>
     <series-id system="pluto">68ff8ea569032f4edf06e0c7</series-id>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220112808 +0000" stop="20261220133208 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Viaje a Italia</title>
@@ -123480,18 +123445,29 @@
     <icon src="https://images.pluto.tv/episodes/618263c1b5d0e9001a8ca993/poster_1768603331067.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20140101</date>
     <series-id system="pluto">618263bfb5d0e9001a8ca98d</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
-  </programme>
-  <programme start="20261219202923 +0000" stop="20261219220225 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Bajo amenaza</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>En un thriller de infarto, Kyle (Nicolas Cage) se enfrenta a brutales intrusos para proteger a su familia (Nicole Kidman) en un mortal allanamiento de morada..</desc>
-    <icon src="https://images.pluto.tv/episodes/674efb32882f6d0013ac1364/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">674efb30882f6d0013ac1343</series-id>
     <category>Movie</category>
+  </programme>
+  <programme start="20261220133208 +0000" stop="20261220153828 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Rush</title>
+    <episode-num system="original-air-date">20130927000000 +0000</episode-num>
+    <desc>James Hunt y Niki Lauda, dos pilotos de Fórmula 1 extremadamente hábiles, mantienen entre sí una intensa rivalidad. Sin embargo, es su enemistad lo que les lleva al límite.</desc>
+    <icon src="https://images.pluto.tv/episodes/67371a41321c190013a008c1/poster_1776168361199.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130927</date>
+    <series-id system="pluto">67371a40321c190013a008a0</series-id>
+    <category>Action</category>
+    <category>Blockbusters</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261220153828 +0000" stop="20261220175828 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>El Jurado</title>
+    <episode-num system="original-air-date">20031009000000 +0000</episode-num>
+    <desc>En este thriller lleno de suspense, un "asesor" del jurado despiadado y de alto precio no se detendrá ante nada para asegurar un veredicto en un juicio explosivo.</desc>
+    <icon src="https://images.pluto.tv/episodes/6065a148f3fd5d001b808033/poster_1778886002735.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20031009</date>
+    <series-id system="pluto">6065a143f3fd5d001b80802d</series-id>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261219220225 +0000" stop="20261220003826 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Z, la ciudad perdida</title>
@@ -123500,9 +123476,9 @@
     <icon src="https://images.pluto.tv/episodes/6a9eb825da71d9a75fe40b0e/poster_1789443721055.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170315</date>
     <series-id system="pluto">6a9eb825da71d9a75fe40aee</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Action</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220003826 +0000" stop="20261220020726 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Fago</title>
@@ -123524,8 +123500,8 @@
     <icon src="https://images.pluto.tv/episodes/611a5514456b21001aa1a578/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20151119</date>
     <series-id system="pluto">611a5513456b21001aa1a572</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220034926 +0000" stop="20261220053658 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Primavera, Verano, Otoño, Invierno… y Primavera</title>
@@ -123534,9 +123510,9 @@
     <icon src="https://images.pluto.tv/episodes/698b0651aa2e5284022fec78/poster_1770718836249.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20030814</date>
     <series-id system="pluto">698b0650aa2e5284022fec58</series-id>
-    <category>Independent Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261220053658 +0000" stop="20261220071104 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Hierro 3</title>
@@ -123545,9 +123521,9 @@
     <icon src="https://images.pluto.tv/episodes/698b0a132d86f8753525c984/poster_1770719764438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20050429</date>
     <series-id system="pluto">698b0a112d86f8753525c964</series-id>
-    <category>Independent Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261220071104 +0000" stop="20261220084222 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El Arco</title>
@@ -123556,9 +123532,9 @@
     <icon src="https://images.pluto.tv/episodes/698472958c4cf95f2a3c4af6/poster_1770287766077.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20050512</date>
     <series-id system="pluto">698472938c4cf95f2a3c4ad6</series-id>
-    <category>Independent Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261220084222 +0000" stop="20261220105915 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Conociendo a Matsuko</title>
@@ -123567,9 +123543,9 @@
     <icon src="https://images.pluto.tv/episodes/6984bd1f2d86f87535add843/poster_1770306848272.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20060527</date>
     <series-id system="pluto">6984bd1e2d86f87535add823</series-id>
-    <category>Independent Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261220105915 +0000" stop="20261220130315 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Happy End</title>
@@ -123578,9 +123554,9 @@
     <icon src="https://images.pluto.tv/episodes/60d0436b28f1d30013ed38eb/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d0436a28f1d30013ed38e5</series-id>
-    <category>Independent Drama</category>
-    <category>Movie</category>
     <category>Drama</category>
+    <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261220130315 +0000" stop="20261220151915 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El tercer asesinato</title>
@@ -123589,30 +123565,19 @@
     <icon src="https://images.pluto.tv/episodes/60d1863dd2de2a0013003804/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20171027</date>
     <series-id system="pluto">60d1863cd2de2a00130037fe</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
-  </programme>
-  <programme start="20261219192409 +0000" stop="20261219214509 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Fuera de control</title>
-    <episode-num system="original-air-date">19990423000000 +0000</episode-num>
-    <desc>Una rivalidad motivada por la cafeína y el machismo entre Nick y Russell, dos controladores aéreos muy competitivos, donde el ganador podría perderlo todo.</desc>
-    <icon src="https://images.pluto.tv/episodes/6076b692235736001ac4476d/poster_1768608372386.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19990423</date>
-    <series-id system="pluto">6076b691235736001ac44767</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
+  </programme>
+  <programme start="20261220151915 +0000" stop="20261220173915 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>El viajante</title>
+    <episode-num system="original-air-date">20170303000000 +0000</episode-num>
+    <desc>Oscar a Mejor Película Internacional (2016). Ante el peligro de derrumbe del edificio en el que viven de alquiler, Emad y Rana se ven obligados a mudarse. Un incidente con la inquilina anterior cambiará dramáticamente la vida de la joven pareja.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0436428f1d30013ed37b0/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170303</date>
+    <series-id system="pluto">60d0436328f1d30013ed37aa</series-id>
+    <category>Foreign Drama</category>
     <category>Drama</category>
-  </programme>
-  <programme start="20261219214509 +0000" stop="20261219233909 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Siete días y una vida</title>
-    <episode-num system="original-air-date">20020426000000 +0000</episode-num>
-    <desc>El mundo perfecto de una hermosa reportera de televisión en Seattle se vuelve pedazos luego de que predicen su muerte en siete días.</desc>
-    <icon src="https://images.pluto.tv/episodes/6076b67d235736001ac44569/poster_1779317281527.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20020426</date>
-    <series-id system="pluto">6076b67c235736001ac44563</series-id>
     <category>Movie</category>
-    <category>Romantic comedy</category>
-    <category>Romance</category>
   </programme>
   <programme start="20261219233909 +0000" stop="20261220010709 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Una Momia Divertida: El Escarabajo Dorado</title>
@@ -123621,8 +123586,8 @@
     <icon src="https://images.pluto.tv/episodes/5fe9af39636004001a794d45/poster_1769027772142.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5fe9af38636004001a794d3f</series-id>
-    <category>Movie</category>
     <category>Action</category>
+    <category>Movie</category>
     <category>Children</category>
   </programme>
   <programme start="20261220010709 +0000" stop="20261220023509 +0000" channel="5f1ac8099c49f600076579b2">
@@ -123632,8 +123597,8 @@
     <icon src="https://images.pluto.tv/episodes/60a36e8f5ff04300139de017/poster_1769026681440.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60a36e8e5ff04300139de011</series-id>
-    <category>Movie</category>
     <category>Action</category>
+    <category>Movie</category>
     <category>Children</category>
   </programme>
   <programme start="20261220023509 +0000" stop="20261220041409 +0000" channel="5f1ac8099c49f600076579b2">
@@ -123643,8 +123608,8 @@
     <icon src="https://images.pluto.tv/episodes/60cb5693adcfc00013d4f35f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20090101</date>
     <series-id system="pluto">60cb5692adcfc00013d4f359</series-id>
-    <category>Movie</category>
     <category>Action</category>
+    <category>Movie</category>
     <category>Children</category>
   </programme>
   <programme start="20261220041409 +0000" stop="20261220054230 +0000" channel="5f1ac8099c49f600076579b2">
@@ -123654,9 +123619,9 @@
     <icon src="https://images.pluto.tv/episodes/67ef8a7e89ba442cd928c0d6/poster_1778873416351.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">67ef8a7d89ba442cd928c0b3</series-id>
-    <category>Movie</category>
-    <category>Romantic comedy</category>
     <category>Comedy</category>
+    <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220054230 +0000" stop="20261220074843 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Una casa de locos</title>
@@ -123665,9 +123630,9 @@
     <icon src="https://images.pluto.tv/episodes/67ef8a7989ba442cd927ece3/poster_1778872448459.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">67ef8a7889ba442cd927ecbe</series-id>
-    <category>Movie</category>
-    <category>Romantic comedy</category>
     <category>Comedy</category>
+    <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220074843 +0000" stop="20261220092443 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Los Dalton Contra Lucky Luke</title>
@@ -123676,8 +123641,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4eaccbdb45a1001a79515d/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f4eacc9db45a1001a795155</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220092443 +0000" stop="20261220111700 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Tras la pista del zorro</title>
@@ -123686,8 +123651,8 @@
     <icon src="https://images.pluto.tv/episodes/695b86016a5d6e3860f5a155/poster_1767605762352.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">695b86006a5d6e3860f5a134</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220111700 +0000" stop="20261220132800 +0000" channel="5f1ac8099c49f600076579b2">
     <title>El precio de la fama</title>
@@ -123696,29 +123661,29 @@
     <icon src="https://images.pluto.tv/episodes/60d0436f28f1d30013ed39c3/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20151002</date>
     <series-id system="pluto">60d0436f28f1d30013ed39bd</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
-  <programme start="20261219185107 +0000" stop="20261219211507 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>La señorita Julia</title>
+  <programme start="20261220132800 +0000" stop="20261220152100 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>El viaje del director de recursos humanos</title>
     <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <desc>El director de recursos humanos de la mayor panadería de Jerusalén tiene problemas. Se ha separado de su esposa; se ha distanciado de su hija, y está atrapado en un trabajo que le saca de quicio.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d2d7c9fad1f80013b321de/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
-    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
-    <category>Movie</category>
-    <category>Comedy</category>
-  </programme>
-  <programme start="20261219211507 +0000" stop="20261219231007 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>En tránsito</title>
-    <episode-num system="original-air-date">20180615000000 +0000</episode-num>
-    <desc>Segunda Guerra Mundial. En Marsella, refugiados de toda Europa embarcan rumbo a América, huyendo de la ocupación nazi. Entre ellos, el joven alemán Georg, suplanta la identidad de un escritor para utilizar su visado, que le garantiza refugio en México.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d2d7cdfad1f80013b32b9e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20180615</date>
-    <series-id system="pluto">60d2d7cdfad1f80013b32b98</series-id>
-    <category>Movie</category>
+    <series-id system="pluto">60d2d7c9fad1f80013b321d8</series-id>
+    <category>Foreign Drama</category>
     <category>Drama</category>
-    <category>Biographical Drama</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261220152100 +0000" stop="20261220172400 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Mi casa en París</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Mathias, un desventurado neoyorquino sin esposa, sin hijos y sin un céntimo, hereda de su padre, con quien no se hablaba, una enorme en casa en París, de la que quiere deshacerse lo antes posible.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0438028f1d30013ed3e46/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437e28f1d30013ed3e40</series-id>
+    <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261219231007 +0000" stop="20261220005407 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>El amor es extraño</title>
@@ -123727,8 +123692,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0437628f1d30013ed3c18/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20141107</date>
     <series-id system="pluto">60d0437628f1d30013ed3c12</series-id>
-    <category>Movie</category>
     <category>Romance</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220005407 +0000" stop="20261220030639 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Señor y Señora Adelman</title>
@@ -123737,9 +123702,9 @@
     <icon src="https://images.pluto.tv/episodes/64d1fd0cb97a1e0013cb03e9/poster_1769044728282.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190212</date>
     <series-id system="pluto">64d1fd0bb97a1e0013cb03c5</series-id>
-    <category>Movie</category>
-    <category>Romantic comedy</category>
     <category>Comedy</category>
+    <category>Romantic comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220030639 +0000" stop="20261220043553 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>El permiso</title>
@@ -123748,9 +123713,9 @@
     <icon src="https://images.pluto.tv/episodes/6502cb92c5645000137ea73a/poster_1768608345432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">6502cb90c5645000137ea71b</series-id>
-    <category>Movie</category>
     <category>Dark Humor &amp; Black Comedies</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220043553 +0000" stop="20261220062036 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>La segunda oportunidad</title>
@@ -123759,8 +123724,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0c3771114ca7fcbe9c4467/poster_1779185522453.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a0c3770114ca7fcbe9c4446</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220062036 +0000" stop="20261220075534 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Love After Love</title>
@@ -123769,8 +123734,8 @@
     <icon src="https://images.pluto.tv/episodes/6a219fa0a87694f9963ac5e9/poster_1780588449288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180330</date>
     <series-id system="pluto">6a219f9fa87694f9963ac5c9</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220075534 +0000" stop="20261220092616 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Sí quiero, pero no quiero</title>
@@ -123779,8 +123744,8 @@
     <icon src="https://images.pluto.tv/episodes/6a21a1057c1064824542ed91/poster_1780588806130.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20040913</date>
     <series-id system="pluto">6a21a1047c1064824542ed71</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220092616 +0000" stop="20261220112446 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Afterglow</title>
@@ -123789,8 +123754,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0af401fcc735ec75f24dab/poster_1779102722132.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19970511</date>
     <series-id system="pluto">6a0af400fcc735ec75f24d8a</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261220112446 +0000" stop="20261220131903 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>La felicidad nunca viene sola</title>
@@ -123799,8 +123764,28 @@
     <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120627</date>
     <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261220131903 +0000" stop="20261220145146 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Aprendiz de gigoló</title>
+    <episode-num system="original-air-date">20130831000000 +0000</episode-num>
+    <desc>Un hombre convence a su amigo para trabajar como gigoló, lo que provoca situaciones cómicas y complicadas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a0b31e59db2f8937b420af3/poster_1779118566155.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130831</date>
+    <series-id system="pluto">6a0b31e49db2f8937b420ad4</series-id>
+    <category>Comedy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261220145146 +0000" stop="20261220163846 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>El amor no es lo que era</title>
+    <episode-num system="original-air-date">20130101000000 +0000</episode-num>
+    <desc>Tres historias de amor que se desarrollan en la misma ciudad. Paz y Jorge llevan tres años casados pero su matrimonio no funciona, la relación se está apagando y ninguno de los dos encuentra la solución.</desc>
+    <icon src="https://images.pluto.tv/episodes/61a4a4efeeb8a3001307b624/poster_1769039282180.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130101</date>
+    <series-id system="pluto">61a4a4eeeeb8a3001307b61e</series-id>
+    <category>Comedy</category>
+    <category>Movie</category>
   </programme>
 	<programme start="20261219025500 +0100" stop="20261219044400 +0100" channel="Cines Verdi TV">
     <title>Documento sobre Farö 1979</title>
@@ -131360,6 +131345,756 @@
     <rating system="MPAA">
       <value>TVPG</value>
     </rating>
+  </programme>
+  <programme start="20261219010000 +0000" stop="20261219040000 +0000" channel="SKY SPORTS 1 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">NHL</category>
+    <category lang="es">Hockey</category>
+    <category>Sports</category>
+    <desc lang="es">Hockey NHL
+Enfrentamiento de hockey sobre hielo entre los Chicago Blackhawks y los Ottawa Senators.</desc>
+    <icon src="https://iptv-epg.org/images/t_FaZd2JEzgxDU_CSjjJ3pVKmtLo0yh1P-C-PG2hg-4T1ZOkkxafPnlen_OC-C9sjtEMhUX50DjCJnJYLyo0hMr6bnJfHn8QGlPV3QjgXltwmUQOOQ3M-CHcYuv84WZbNAxHjR4kf6S_ii2OOi7DFoVvo9Ue9ksFGJB3gmN6HQ"/>
+    <title lang="es">Chicago Blackhawks vs. Ottawa Senators</title>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Valladolid vs. Tenerife.</desc>
+    <title lang="es">Valladolid vs. Tenerife</title>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Almería vs. Albacete BP.</desc>
+    <title lang="es">Almería vs. Albacete BP</title>
+  </programme>
+  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Wanda diamond league 2026 Lon.</desc>
+    <title lang="es">Wanda diamond league 2026 Lon</title>
+  </programme>
+  <programme start="20261219100000 +0000" stop="20261219130000 +0000" channel="SKY SPORTS 1 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">NHL</category>
+    <category lang="es">Hockey</category>
+    <category>Sports</category>
+    <desc lang="es">Hockey NHL
+Enfrentamiento de hockey sobre hielo entre los Chicago Blackhawks y los Ottawa Senators.</desc>
+    <icon src="https://iptv-epg.org/images/t_FaZd2JEzgxDU_CSjjJ3pVKmtLo0yh1P-C-PG2hg-4T1ZOkkxafPnlen_OC-C9sjtEMhUX50DjCJnJYLyo0hMr6bnJfHn8QGlPV3QjgXltwmUQOOQ3M-CHcYuv84WZbNAxHjR4kf6S_ii2OOi7DFoVvo9Ue9ksFGJB3gmN6HQ"/>
+    <title lang="es">Chicago Blackhawks vs. Ottawa Senators</title>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">CE Ssabadell vs. UD las Palmas.</desc>
+    <title lang="es">CE Ssabadell vs. UD las Palmas</title>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261219171500 +0000" stop="20261219173000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="SKY SPORTS 1 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <desc lang="es">Desde el estadio San Mamés ubicado en la ciudad de Bilbao en el País Vasco en España, se enfrentan los equipos Athletic Club de Bilbao versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/t2Ueu27N-aUQkJ5BBR7LWppnfTYbIEcHnDqaCfjxfQl91-3gxkrMnUi8CyTlMUzLvYaR_1t2PuEorCBYAy2stQ88ypzIYxVlPDrlZEp_2jgzvZiRgHIgRgosRrhTCKWMEaCQDupKcE0QJqMjBmfzFCaG87nq-g"/>
+    <title lang="es">Athletic Club vs. Real Madrid</title>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">CD Sabadell vs. UD las Palmas.</desc>
+    <title lang="es">CD Sabadell vs. UD las Palmas</title>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Hockey NHL
+Montreal Canadiens vs. Minnesota Wild.</desc>
+    <title lang="es">Montreal Canadiens vs. Minnesota Wild</title>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">AD Ceuta FC vs. Eibar.</desc>
+    <title lang="es">AD Ceuta FC vs. Eibar</title>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">ISU 2026-2027 men - free skat.</desc>
+    <title lang="es">ISU 2026-2027 men - free skat</title>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">ISU 2026-2027 men - free skat.</desc>
+    <title lang="es">ISU 2026-2027 men - free skat</title>
+  </programme>
+  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="SKY SPORTS 1 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <desc lang="es">Desde el estadio San Mamés ubicado en la ciudad de Bilbao en el País Vasco en España, se enfrentan los equipos Athletic Club de Bilbao versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/t2Ueu27N-aUQkJ5BBR7LWppnfTYbIEcHnDqaCfjxfQl91-3gxkrMnUi8CyTlMUzLvYaR_1t2PuEorCBYAy2stQ88ypzIYxVlPDrlZEp_2jgzvZiRgHIgRgosRrhTCKWMEaCQDupKcE0QJqMjBmfzFCaG87nq-g"/>
+    <title lang="es">Athletic Club vs. Real Madrid</title>
+  </programme>
+  <programme start="20261220073000 +0000" stop="20261220093000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Burgos CF vs. Girona.</desc>
+    <title lang="es">Burgos CF vs. Girona</title>
+  </programme>
+  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Fútbol LaLiga FC Futures
+Elche vs. Rayo Vallecano.</desc>
+    <title lang="es">Elche vs. Rayo Vallecano</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220130000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Hockey NHL
+Montreal Canadiens vs. Minnesota Wild.</desc>
+    <title lang="es">Montreal Canadiens vs. Minnesota Wild</title>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220151500 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261220171500 +0000" stop="20261220173000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="SKY SPORTS 1 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Desde el estadio Vicente Calderón, ubicado en la ciudad de Madrid, España, se enfrentan los equipos Club Atlético de Madrid versus Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/DVza_hjk7J9mN5Vo_v2ZDcoagtYHLvyshwHfCIVFoJSGj0vUZOcVAWuzX5jysXUK8QxpGjtaAgH1BS5SAb401sCCZZmI3Ru_5fJH8op7m0-YVJz_Z5hvVKzYN0_8gATnle55pwRr38I-BGOeu2D4M0BrVFcN25mQxgE"/>
+    <title lang="es">Atlético de Madrid vs. Villarreal</title>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261221010000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Hockey NHL
+Montreal Canadiens vs. Minnesota Wild.</desc>
+    <title lang="es">Montreal Canadiens vs. Minnesota Wild</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221040000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Hockey NHL
+Seattle Kraken vs. Colorado Avalanche.</desc>
+    <title lang="es">Seattle Kraken vs. Colorado Avalanche</title>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">Fútbol LaLiga
+Getafe vs. Levante.</desc>
+    <title lang="es">Getafe vs. Levante</title>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221100000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221140000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221180000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221220000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222020000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222060000 +0000" channel="SKY SPORTS 1 MX">
+    <desc lang="es">SKY Sports.</desc>
+    <title lang="es">SKY Sports</title>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219023000 +0000" stop="20261219043000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Real Zaragoza vs. Barcelona.</desc>
+    <title lang="es">Real Zaragoza vs. Barcelona</title>
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219060000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Arosa Sociedad Cultural vs. At.</desc>
+    <title lang="es">Arosa Sociedad Cultural vs. At</title>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Arosa Sociedad Cultural vs. At.</desc>
+    <title lang="es">Arosa Sociedad Cultural vs. At</title>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Enfrentamiento deportivo en el que la Real Sociedad de Fútbol se enfrenta con el Getafe Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/bAJ3WUJ78jzfOQQX8R6xZFp0QTQ6ldtomvAqQNWVEM8CIvIMDPi_z1_O4mgiZYOxsoVTGu503-1OySSfzxfA5PfivCLDD93OknNOV76_SC3pmmdFoJhICzOUDk0EfdApAHHZ7f8iz0Ael1zMsWSte78"/>
+    <title lang="es">Real Sociedad vs. Getafe</title>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219093000 +0000" stop="20261219101500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sky Sports 16.</desc>
+    <title lang="es">Sky Sports 16</title>
+  </programme>
+  <programme start="20261219101500 +0000" stop="20261219121500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
+    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
+    <title lang="es">Elche vs. Sevilla</title>
+  </programme>
+  <programme start="20261219121500 +0000" stop="20261219124500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">LALIGA Show
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sevilla vs. R. Racing Club.</desc>
+    <title lang="es">Sevilla vs. R. Racing Club</title>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219151500 +0000" stop="20261219171500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261219171500 +0000" stop="20261219173000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219194500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sky Sports 16.</desc>
+    <title lang="es">Sky Sports 16</title>
+  </programme>
+  <programme start="20261219194500 +0000" stop="20261219200000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
+    <title lang="es">Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220101500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sky Sports 16.</desc>
+    <title lang="es">Sky Sports 16</title>
+  </programme>
+  <programme start="20261220101500 +0000" stop="20261220104500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261220104500 +0000" stop="20261220124500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
+    <title lang="es">Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261220124500 +0000" stop="20261220130000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220151500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220171500 +0000" stop="20261220173000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220193000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Fútbol LaLiga
+Alavés vs. Elche.</desc>
+    <title lang="es">Alavés vs. Elche</title>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220194500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sky Sports 16.</desc>
+    <title lang="es">Sky Sports 16</title>
+  </programme>
+  <programme start="20261220194500 +0000" stop="20261220200000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
+    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Fútbol LaLiga
+Celta de Vigo vs. Atlético de Madrid.</desc>
+    <title lang="es">Celta de Vigo vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
+    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Fútbol LaLiga
+Alavés vs. Elche.</desc>
+    <title lang="es">Alavés vs. Elche</title>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sky Sports 16.</desc>
+    <title lang="es">Sky Sports 16</title>
+  </programme>
+  <programme start="20261221083000 +0000" stop="20261221103000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221114500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Sky Sports 16.</desc>
+    <title lang="es">Sky Sports 16</title>
+  </programme>
+  <programme start="20261221114500 +0000" stop="20261221134500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261221134500 +0000" stop="20261221154500 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Fútbol LaLiga
+Alavés vs. Elche.</desc>
+    <title lang="es">Alavés vs. Elche</title>
+  </programme>
+  <programme start="20261221154500 +0000" stop="20261221174500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261221174500 +0000" stop="20261221194500 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
+    <title lang="es">Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261221194500 +0000" stop="20261221200000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="SKY SPORTS 16 MX">
+    <desc lang="es">Fútbol LaLiga
+Celta de Vigo vs. Atlético de Madrid.</desc>
+    <title lang="es">Celta de Vigo vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
+    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222040000 +0000" channel="SKY SPORTS 16 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261219020000 +0000" stop="20261219040000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Real Ávila vs. Real Madrid.</desc>
+    <title lang="es">Real Ávila vs. Real Madrid</title>
+  </programme>
+  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219043000 +0000" stop="20261219060000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Real Zaragoza vs. Barcelona.</desc>
+    <title lang="es">Real Zaragoza vs. Barcelona</title>
+  </programme>
+  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Real Zaragoza vs. Barcelona.</desc>
+    <title lang="es">Real Zaragoza vs. Barcelona</title>
+  </programme>
+  <programme start="20261219063000 +0000" stop="20261219083000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Arosa Sociedad Cultural vs. At.</desc>
+    <title lang="es">Arosa Sociedad Cultural vs. At</title>
+  </programme>
+  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Enfrentamiento deportivo en el que la Real Sociedad de Fútbol se enfrenta con el Getafe Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/bAJ3WUJ78jzfOQQX8R6xZFp0QTQ6ldtomvAqQNWVEM8CIvIMDPi_z1_O4mgiZYOxsoVTGu503-1OySSfzxfA5PfivCLDD93OknNOV76_SC3pmmdFoJhICzOUDk0EfdApAHHZ7f8iz0Ael1zMsWSte78"/>
+    <title lang="es">Real Sociedad vs. Getafe</title>
+  </programme>
+  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219113000 +0000" stop="20261219121500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261219121500 +0000" stop="20261219141500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
+    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
+    <title lang="es">Elche vs. Sevilla</title>
+  </programme>
+  <programme start="20261219141500 +0000" stop="20261219144500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">LaLiga Show.</desc>
+    <title lang="es">LaLiga Show</title>
+  </programme>
+  <programme start="20261219144500 +0000" stop="20261219150000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sevilla vs. R. Racing Club.</desc>
+    <title lang="es">Sevilla vs. R. Racing Club</title>
+  </programme>
+  <programme start="20261219170000 +0000" stop="20261219171500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219171500 +0000" stop="20261219191500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261219191500 +0000" stop="20261219193000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219193000 +0000" stop="20261219213000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">CA Osasuna vs. Villarreal.</desc>
+    <title lang="es">CA Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261219213000 +0000" stop="20261219214500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261219214500 +0000" stop="20261219220000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
+    <title lang="es">Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261220120000 +0000" stop="20261220121500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261220121500 +0000" stop="20261220124500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">LALIGA Show
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261220124500 +0000" stop="20261220144500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
+    <title lang="es">Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261220144500 +0000" stop="20261220150000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261220173000 +0000" stop="20261220193000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Real Sporting de Gijón vs. CD L.</desc>
+    <title lang="es">Real Sporting de Gijón vs. CD L</title>
+  </programme>
+  <programme start="20261220193000 +0000" stop="20261220213000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Fútbol LaLiga
+Alavés vs. Elche.</desc>
+    <title lang="es">Alavés vs. Elche</title>
+  </programme>
+  <programme start="20261220213000 +0000" stop="20261220214500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261220214500 +0000" stop="20261220220000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
+    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
+    <title lang="es">Barcelona vs. Real Sociedad</title>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Fútbol LaLiga
+Celta de Vigo vs. Atlético de Madrid.</desc>
+    <title lang="es">Celta de Vigo vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
+    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Fútbol LaLiga
+Alavés vs. Elche.</desc>
+    <title lang="es">Alavés vs. Elche</title>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221123000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
+    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
+    <title lang="es">Valencia vs. Espanyol</title>
+  </programme>
+  <programme start="20261221123000 +0000" stop="20261221134500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Sky Sports 24.</desc>
+    <title lang="es">Sky Sports 24</title>
+  </programme>
+  <programme start="20261221134500 +0000" stop="20261221154500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
+    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
+    <title lang="es">Rayo Vallecano vs. Málaga</title>
+  </programme>
+  <programme start="20261221154500 +0000" stop="20261221174500 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Fútbol LaLiga
+Alavés vs. Elche.</desc>
+    <title lang="es">Alavés vs. Elche</title>
+  </programme>
+  <programme start="20261221174500 +0000" stop="20261221194500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
+    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
+    <title lang="es">Sevilla vs. Racing de Santander</title>
+  </programme>
+  <programme start="20261221194500 +0000" stop="20261221214500 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Deporte</category>
+    <category lang="es">Fútbol</category>
+    <desc lang="es">Fútbol LaLiga
+Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
+    <title lang="es">Osasuna vs. Villarreal</title>
+  </programme>
+  <programme start="20261221214500 +0000" stop="20261221220000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Previo.</desc>
+    <title lang="es">Previo</title>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261222000000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Athletic Club vs. Real Betis.</desc>
+    <title lang="es">Athletic Club vs. Real Betis</title>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222020000 +0000" channel="SKY SPORTS 24 MX">
+    <desc lang="es">Fútbol LaLiga
+Celta de Vigo vs. Atlético de Madrid.</desc>
+    <title lang="es">Celta de Vigo vs. Atlético de Madrid</title>
+  </programme>
+  <programme start="20261222020000 +0000" stop="20261222040000 +0000" channel="SKY SPORTS 24 MX">
+    <category lang="es">Fútbol</category>
+    <category lang="es">Fútbol Español</category>
+    <category lang="es">Fútbol Europeo</category>
+    <desc lang="es">Fútbol LaLiga
+Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
+    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
+    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
   </programme>
   <programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="ESPN">
     <title>SportsCenter</title>
@@ -156693,346 +157428,183 @@
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOQ5HP74LK9ZPNDY6FPG.jpg/a:h/im/WRC_SaudiArabia2025_Thumbnail.jpg?ht=exp=1797256874+hmac=2127615471905a5bf7d556ad2e335fcd" />
 	</programme>
-  <programme start="20261219010000 +0000" stop="20261219040000 +0000" channel="SKY SPORTS 1 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">NHL</category>
-    <category lang="es">Hockey</category>
-    <category>Sports</category>
-    <desc lang="es">Hockey NHL
-Enfrentamiento de hockey sobre hielo entre los Chicago Blackhawks y los Ottawa Senators.</desc>
-    <icon src="https://iptv-epg.org/images/t_FaZd2JEzgxDU_CSjjJ3pVKmtLo0yh1P-C-PG2hg-4T1ZOkkxafPnlen_OC-C9sjtEMhUX50DjCJnJYLyo0hMr6bnJfHn8QGlPV3QjgXltwmUQOOQ3M-CHcYuv84WZbNAxHjR4kf6S_ii2OOi7DFoVvo9Ue9ksFGJB3gmN6HQ"/>
-    <title lang="es">Chicago Blackhawks vs. Ottawa Senators</title>
+  <programme start="20261219213242 +0000" stop="20261219234359 +0000" channel="Sony One Hits Comedia">
+    <title>Superfumado</title>
+    <desc>Un par de drogadictos se convierten en objetivo de una banda cuando uno de ellos presencia un asesinato y huye con su compañero de quienes</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1973776263_2_20260629T215715298Z_86_imageprocessorclient-tvplus-linear-66fc4d58c8-8mt5v.png"/>
+    <rating>
+      <value>18</value>
+    </rating>
   </programme>
-  <programme start="20261219040000 +0000" stop="20261219060000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Valladolid vs. Tenerife.</desc>
-    <title lang="es">Valladolid vs. Tenerife</title>
+  <programme start="20261219234359 +0000" stop="20261220012846 +0000" channel="Sony One Hits Comedia">
+    <title>Ace Ventura: Pet Detective</title>
+    <desc>Él es el mejor que existe, de hecho, ¡él es el único! Él es Ace Ventura: Detective de mascotas, dedicado a encontrar a la mascota y marisc</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2270634879_0_20261010T035857220Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-sgst8.jpeg"/>
+    <rating>
+      <value>18</value>
+    </rating>
   </programme>
-  <programme start="20261219060000 +0000" stop="20261219080000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Almería vs. Albacete BP.</desc>
-    <title lang="es">Almería vs. Albacete BP</title>
+  <programme start="20261220012846 +0000" stop="20261220021956 +0000" channel="Sony One Hits Comedia">
+    <title>El Cascanueces Chiflado</title>
+    <desc>Marie se queda dormida esperando a que regresen sus padres y entra en el mágico mundo del Príncipe Cascanueces, un regalo de su tío. En su</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1235199126_0_20251004T092800272Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-t7nzf.jpeg"/>
   </programme>
-  <programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Wanda diamond league 2026 Lon.</desc>
-    <title lang="es">Wanda diamond league 2026 Lon</title>
+  <programme start="20261219213936 +0000" stop="20261219234634 +0000" channel="Sony One Hits Acción">
+    <title>Resident Evil: Bienvenidos a Raccoon</title>
+    <desc>Un grupo de supervivientes lucha por descubrir la verdad mientras una ciudad es invadida por el horror.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1655181666_0_20260225T202236910Z_77_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
+    <rating>
+      <value>14</value>
+    </rating>
   </programme>
-  <programme start="20261219100000 +0000" stop="20261219130000 +0000" channel="SKY SPORTS 1 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">NHL</category>
-    <category lang="es">Hockey</category>
-    <category>Sports</category>
-    <desc lang="es">Hockey NHL
-Enfrentamiento de hockey sobre hielo entre los Chicago Blackhawks y los Ottawa Senators.</desc>
-    <icon src="https://iptv-epg.org/images/t_FaZd2JEzgxDU_CSjjJ3pVKmtLo0yh1P-C-PG2hg-4T1ZOkkxafPnlen_OC-C9sjtEMhUX50DjCJnJYLyo0hMr6bnJfHn8QGlPV3QjgXltwmUQOOQ3M-CHcYuv84WZbNAxHjR4kf6S_ii2OOi7DFoVvo9Ue9ksFGJB3gmN6HQ"/>
-    <title lang="es">Chicago Blackhawks vs. Ottawa Senators</title>
+  <programme start="20261219234634 +0000" stop="20261220015122 +0000" channel="Sony One Hits Acción">
+    <title>Los Angeles De Charlie Al Limite</title>
+    <desc>Las tres agentes están de vuelta  Los ángeles están dispuestas a dar guerra para recuperar una información encriptada en dos anillos, qu</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690362617_0_20260311T203146803Z_66_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
   </programme>
-  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">CE Ssabadell vs. UD las Palmas.</desc>
-    <title lang="es">CE Ssabadell vs. UD las Palmas</title>
+  <programme start="20261219201513 +0000" stop="20261219214657 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Juego de dragones</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Para salvar su Reino de un ejército de muertos vivientes, un grupo de guerreros debe viajar a través de las tierras prohibidas luchando contra las temibles bestias que llaman hogar al Reino Oscuro.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abeb7899abe27364c216c6a/poster_1790883722405.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">6abeb7899abe27364c216c4b</series-id>
+    <category>Movie</category>
+    <category>Adventure</category>
+    <category>Action</category>
   </programme>
-  <programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">SKY Sports.</desc>
-    <title lang="es">SKY Sports</title>
+  <programme start="20261219214657 +0000" stop="20261219234857 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>El sustituto</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un exmarine se infiltra como profesor sustituto y descubre que una banda está aterrorizando al instituto. Como hay vidas amenazadas, se propone limpiarlo de delincuentes.</desc>
+    <icon src="https://images.pluto.tv/episodes/645a4971649e97001bfac16b/poster_1769194801407.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">645a4970649e97001bfac14c</series-id>
+    <category>Movie</category>
+    <category>Action</category>
   </programme>
-  <programme start="20261219171500 +0000" stop="20261219173000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">SKY Sports.</desc>
-    <title lang="es">SKY Sports</title>
+  <programme start="20261219201402 +0000" stop="20261219214908 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Código fuente</title>
+    <episode-num system="original-air-date">20110420000000 +0000</episode-num>
+    <desc>Jake Gyllenhaal protagoniza este thriller de acción sobre un hombre que despierta en el cuerpo de otro hombre para descubrir que solo él tiene la capacidad de detener un ataque terrorista en un tren de cercanías.</desc>
+    <icon src="https://images.pluto.tv/episodes/672dcc142678a50014518e59/poster_1776175563370.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20110420</date>
+    <series-id system="pluto">672dcc122678a50014518e37</series-id>
+    <category>Science fiction</category>
+    <category>Movie</category>
+    <category>Action</category>
   </programme>
-  <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="SKY SPORTS 1 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <desc lang="es">Desde el estadio San Mamés ubicado en la ciudad de Bilbao en el País Vasco en España, se enfrentan los equipos Athletic Club de Bilbao versus Real Madrid Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/t2Ueu27N-aUQkJ5BBR7LWppnfTYbIEcHnDqaCfjxfQl91-3gxkrMnUi8CyTlMUzLvYaR_1t2PuEorCBYAy2stQ88ypzIYxVlPDrlZEp_2jgzvZiRgHIgRgosRrhTCKWMEaCQDupKcE0QJqMjBmfzFCaG87nq-g"/>
-    <title lang="es">Athletic Club vs. Real Madrid</title>
+  <programme start="20261219214908 +0000" stop="20261219234710 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>El juego de Ender</title>
+    <episode-num system="original-air-date">20131024000000 +0000</episode-num>
+    <desc>Harrison Ford, Asa Butterfield, Hailee Steinfeld, Ben Kingsley, Viola Davis y Abigail Breslin protagonizan esta aventura de ciencia ficción repleta de acción basada en la novela superventas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6751648aa7fde50013705bae/poster_1777997882339.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20131024</date>
+    <series-id system="pluto">67516488a7fde50013705b8d</series-id>
+    <category>Science fiction</category>
+    <category>Movie</category>
+    <category>Action</category>
   </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">CD Sabadell vs. UD las Palmas.</desc>
-    <title lang="es">CD Sabadell vs. UD las Palmas</title>
+  <programme start="20261219194127 +0000" stop="20261219212827 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Cut Bank</title>
+    <episode-num system="original-air-date">20150821000000 +0000</episode-num>
+    <desc>Dwayne, un joven que fue atleta estrella y que ahora trabaja como mecánico, sueña con irse de la población de Cut Bank - la ciudad más fría de los EE.UU. - y mudarse a la gran ciudad, llevándose consigo a su novia Cassandra, que sueña con ser modelo.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0435b28f1d30013ed35a4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20150821</date>
+    <series-id system="pluto">60d0435a28f1d30013ed359e</series-id>
+    <category>Movie</category>
+    <category>Romance</category>
   </programme>
-  <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Hockey NHL
-Montreal Canadiens vs. Minnesota Wild.</desc>
-    <title lang="es">Montreal Canadiens vs. Minnesota Wild</title>
+  <programme start="20261219212827 +0000" stop="20261219233350 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Carga maldita</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Cuatro hombres desafortunados aceptan transportar una peligrosa carga de nitroglicerina a través de la peligrosa jungla latinoamericana.</desc>
+    <icon src="https://images.pluto.tv/episodes/655b4a4224664a0013bc73af/poster_1768609441926.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">655b4a4024664a0013bc7390</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
   </programme>
-  <programme start="20261220030000 +0000" stop="20261220050000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">AD Ceuta FC vs. Eibar.</desc>
-    <title lang="es">AD Ceuta FC vs. Eibar</title>
+  <programme start="20261219194944 +0000" stop="20261219215944 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Los amos de la noticia</title>
+    <episode-num system="original-air-date">20130101000000 +0000</episode-num>
+    <desc>The wait is over! Ron Burgundy is back! After losing his job, Ron reassembles the news team and squares off against a new rival in the comedy that critics are calling “one of the funniest movies of the year!”*Richard Roeper, CHICAGO SUN TIMES</desc>
+    <icon src="https://images.pluto.tv/episodes/5f5f3a3da93c29001ae12676/poster_1780317721620.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130101</date>
+    <series-id system="pluto">5f5f3a3ca93c29001ae1266e</series-id>
+    <category>Movie</category>
+    <category>Romantic comedy</category>
+    <category>Comedy</category>
   </programme>
-  <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">ISU 2026-2027 men - free skat.</desc>
-    <title lang="es">ISU 2026-2027 men - free skat</title>
+  <programme start="20261219215944 +0000" stop="20261219234144 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Un vecino con pocas luces</title>
+    <episode-num system="original-air-date">20061103000000 +0000</episode-num>
+    <desc>Una comedia familiar sobre la envidia, conflictos de vecinos, decoración del hogar... y el espíritu navideño.</desc>
+    <icon src="https://images.pluto.tv/episodes/6076b669235736001ac44379/poster_1788997685751.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20061103</date>
+    <series-id system="pluto">6076b668235736001ac44373</series-id>
+    <category>Movie</category>
+    <category>Entertainment</category>
   </programme>
-  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">ISU 2026-2027 men - free skat.</desc>
-    <title lang="es">ISU 2026-2027 men - free skat</title>
+  <programme start="20261219202923 +0000" stop="20261219220225 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Bajo amenaza</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>En un thriller de infarto, Kyle (Nicolas Cage) se enfrenta a brutales intrusos para proteger a su familia (Nicole Kidman) en un mortal allanamiento de morada..</desc>
+    <icon src="https://images.pluto.tv/episodes/674efb32882f6d0013ac1364/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">674efb30882f6d0013ac1343</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
   </programme>
-  <programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="SKY SPORTS 1 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <desc lang="es">Desde el estadio San Mamés ubicado en la ciudad de Bilbao en el País Vasco en España, se enfrentan los equipos Athletic Club de Bilbao versus Real Madrid Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/t2Ueu27N-aUQkJ5BBR7LWppnfTYbIEcHnDqaCfjxfQl91-3gxkrMnUi8CyTlMUzLvYaR_1t2PuEorCBYAy2stQ88ypzIYxVlPDrlZEp_2jgzvZiRgHIgRgosRrhTCKWMEaCQDupKcE0QJqMjBmfzFCaG87nq-g"/>
-    <title lang="es">Athletic Club vs. Real Madrid</title>
+  <programme start="20261219192409 +0000" stop="20261219214509 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Fuera de control</title>
+    <episode-num system="original-air-date">19990423000000 +0000</episode-num>
+    <desc>Una rivalidad motivada por la cafeína y el machismo entre Nick y Russell, dos controladores aéreos muy competitivos, donde el ganador podría perderlo todo.</desc>
+    <icon src="https://images.pluto.tv/episodes/6076b692235736001ac4476d/poster_1768608372386.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19990423</date>
+    <series-id system="pluto">6076b691235736001ac44767</series-id>
+    <category>Independent Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
   </programme>
-  <programme start="20261220073000 +0000" stop="20261220093000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Burgos CF vs. Girona.</desc>
-    <title lang="es">Burgos CF vs. Girona</title>
+  <programme start="20261219214509 +0000" stop="20261219233909 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Siete días y una vida</title>
+    <episode-num system="original-air-date">20020426000000 +0000</episode-num>
+    <desc>El mundo perfecto de una hermosa reportera de televisión en Seattle se vuelve pedazos luego de que predicen su muerte en siete días.</desc>
+    <icon src="https://images.pluto.tv/episodes/6076b67d235736001ac44569/poster_1779317281527.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20020426</date>
+    <series-id system="pluto">6076b67c235736001ac44563</series-id>
+    <category>Movie</category>
+    <category>Romantic comedy</category>
+    <category>Romance</category>
   </programme>
-  <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Fútbol LaLiga FC Futures
-Elche vs. Rayo Vallecano.</desc>
-    <title lang="es">Elche vs. Rayo Vallecano</title>
+  <programme start="20261219185107 +0000" stop="20261219211507 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>La señorita Julia</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
   </programme>
-  <programme start="20261220100000 +0000" stop="20261220130000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Hockey NHL
-Montreal Canadiens vs. Minnesota Wild.</desc>
-    <title lang="es">Montreal Canadiens vs. Minnesota Wild</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220151500 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">SKY Sports.</desc>
-    <title lang="es">SKY Sports</title>
-  </programme>
-  <programme start="20261220171500 +0000" stop="20261220173000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="SKY SPORTS 1 MX">
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <category lang="es">Fútbol Europeo</category>
-    <desc lang="es">Desde el estadio Vicente Calderón, ubicado en la ciudad de Madrid, España, se enfrentan los equipos Club Atlético de Madrid versus Villarreal Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/DVza_hjk7J9mN5Vo_v2ZDcoagtYHLvyshwHfCIVFoJSGj0vUZOcVAWuzX5jysXUK8QxpGjtaAgH1BS5SAb401sCCZZmI3Ru_5fJH8op7m0-YVJz_Z5hvVKzYN0_8gATnle55pwRr38I-BGOeu2D4M0BrVFcN25mQxgE"/>
-    <title lang="es">Atlético de Madrid vs. Villarreal</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221010000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Hockey NHL
-Montreal Canadiens vs. Minnesota Wild.</desc>
-    <title lang="es">Montreal Canadiens vs. Minnesota Wild</title>
-  </programme>
-  <programme start="20261221010000 +0000" stop="20261221040000 +0000" channel="SKY SPORTS 1 MX">
-    <desc lang="es">Hockey NHL
-Seattle Kraken vs. Colorado Avalanche.</desc>
-    <title lang="es">Seattle Kraken vs. Colorado Avalanche</title>
+  <programme start="20261219211507 +0000" stop="20261219231007 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>En tránsito</title>
+    <episode-num system="original-air-date">20180615000000 +0000</episode-num>
+    <desc>Segunda Guerra Mundial. En Marsella, refugiados de toda Europa embarcan rumbo a América, huyendo de la ocupación nazi. Entre ellos, el joven alemán Georg, suplanta la identidad de un escritor para utilizar su visado, que le garantiza refugio en México.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d2d7cdfad1f80013b32b9e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180615</date>
+    <series-id system="pluto">60d2d7cdfad1f80013b32b98</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="SKY SPORTS 16 MX">
     <desc lang="es">Real Ávila vs. Real Madrid.</desc>
     <title lang="es">Real Ávila vs. Real Madrid</title>
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219023000 +0000" stop="20261219043000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Real Zaragoza vs. Barcelona.</desc>
-    <title lang="es">Real Zaragoza vs. Barcelona</title>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219060000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Arosa Sociedad Cultural vs. At.</desc>
-    <title lang="es">Arosa Sociedad Cultural vs. At</title>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Arosa Sociedad Cultural vs. At.</desc>
-    <title lang="es">Arosa Sociedad Cultural vs. At</title>
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219070000 +0000" stop="20261219090000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-Enfrentamiento deportivo en el que la Real Sociedad de Fútbol se enfrenta con el Getafe Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/bAJ3WUJ78jzfOQQX8R6xZFp0QTQ6ldtomvAqQNWVEM8CIvIMDPi_z1_O4mgiZYOxsoVTGu503-1OySSfzxfA5PfivCLDD93OknNOV76_SC3pmmdFoJhICzOUDk0EfdApAHHZ7f8iz0Ael1zMsWSte78"/>
-    <title lang="es">Real Sociedad vs. Getafe</title>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219093000 +0000" stop="20261219101500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Sky Sports 16.</desc>
-    <title lang="es">Sky Sports 16</title>
-  </programme>
-  <programme start="20261219101500 +0000" stop="20261219121500 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
-    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
-    <title lang="es">Elche vs. Sevilla</title>
-  </programme>
-  <programme start="20261219121500 +0000" stop="20261219124500 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">LALIGA Show
-Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
-    <title lang="es">Sevilla vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Sevilla vs. R. Racing Club.</desc>
-    <title lang="es">Sevilla vs. R. Racing Club</title>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219151500 +0000" stop="20261219171500 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
-    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
-    <title lang="es">Valencia vs. Espanyol</title>
-  </programme>
-  <programme start="20261219171500 +0000" stop="20261219173000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219194500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Sky Sports 16.</desc>
-    <title lang="es">Sky Sports 16</title>
-  </programme>
-  <programme start="20261219194500 +0000" stop="20261219200000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219200000 +0000" stop="20261219220000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
-    <title lang="es">Barcelona vs. Real Sociedad</title>
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
-    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
-    <title lang="es">Valencia vs. Espanyol</title>
-  </programme>
-  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
-    <title lang="es">Sevilla vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
-    <title lang="es">Barcelona vs. Real Sociedad</title>
-  </programme>
-  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
-    <title lang="es">Osasuna vs. Villarreal</title>
-  </programme>
-  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
-    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
-    <title lang="es">Valencia vs. Espanyol</title>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
-    <title lang="es">Sevilla vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220101500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Sky Sports 16.</desc>
-    <title lang="es">Sky Sports 16</title>
-  </programme>
-  <programme start="20261220101500 +0000" stop="20261220104500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261220104500 +0000" stop="20261220124500 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
-    <title lang="es">Osasuna vs. Villarreal</title>
-  </programme>
-  <programme start="20261220124500 +0000" stop="20261220130000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220130000 +0000" stop="20261220150000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
-    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
-    <title lang="es">Rayo Vallecano vs. Málaga</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220151500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220171500 +0000" stop="20261220173000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220173000 +0000" stop="20261220193000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Fútbol LaLiga
-Alavés vs. Elche.</desc>
-    <title lang="es">Alavés vs. Elche</title>
-  </programme>
-  <programme start="20261220193000 +0000" stop="20261220194500 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Sky Sports 16.</desc>
-    <title lang="es">Sky Sports 16</title>
-  </programme>
-  <programme start="20261220194500 +0000" stop="20261220200000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220200000 +0000" stop="20261220220000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <category lang="es">Fútbol Europeo</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
-    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
-    <title lang="es">Barcelona vs. Real Sociedad</title>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="SKY SPORTS 16 MX">
-    <desc lang="es">Fútbol LaLiga
-Celta de Vigo vs. Atlético de Madrid.</desc>
-    <title lang="es">Celta de Vigo vs. Atlético de Madrid</title>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="SKY SPORTS 16 MX">
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <category lang="es">Fútbol Europeo</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
-    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
   </programme>
   <programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="SKY SPORTS 24 MX">
     <category lang="es">Deporte</category>
@@ -157040,221 +157612,6 @@ Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrent
 El Real Betis Balompié se enfrenta al Real Racing Club de Santander.</desc>
     <icon src="https://iptv-epg.org/images/4a0WGph3f-zc_3ChV2_EtXq45-E0gMuJekqqKt7vzlJ7QrD7YZh6T2ixcGnDYWgv8bJ54IUg34ptwQD4uoxSgUWTlGejoYl7TYd7BGVN72C-pEJSGRYxrI78KOY6Byo5HuL0FJ_L7Th9iB67Mc495qwE0l9k3K3Fkc9l"/>
     <title lang="es">Real Betis vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261219020000 +0000" stop="20261219040000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Real Ávila vs. Real Madrid.</desc>
-    <title lang="es">Real Ávila vs. Real Madrid</title>
-  </programme>
-  <programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219043000 +0000" stop="20261219060000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Real Zaragoza vs. Barcelona.</desc>
-    <title lang="es">Real Zaragoza vs. Barcelona</title>
-  </programme>
-  <programme start="20261219060000 +0000" stop="20261219063000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Real Zaragoza vs. Barcelona.</desc>
-    <title lang="es">Real Zaragoza vs. Barcelona</title>
-  </programme>
-  <programme start="20261219063000 +0000" stop="20261219083000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Arosa Sociedad Cultural vs. At.</desc>
-    <title lang="es">Arosa Sociedad Cultural vs. At</title>
-  </programme>
-  <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-Enfrentamiento deportivo en el que la Real Sociedad de Fútbol se enfrenta con el Getafe Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/bAJ3WUJ78jzfOQQX8R6xZFp0QTQ6ldtomvAqQNWVEM8CIvIMDPi_z1_O4mgiZYOxsoVTGu503-1OySSfzxfA5PfivCLDD93OknNOV76_SC3pmmdFoJhICzOUDk0EfdApAHHZ7f8iz0Ael1zMsWSte78"/>
-    <title lang="es">Real Sociedad vs. Getafe</title>
-  </programme>
-  <programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219113000 +0000" stop="20261219121500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261219121500 +0000" stop="20261219141500 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-El Elche Club de Fútbol se enfrenta al Sevilla Fútbol Club.</desc>
-    <icon src="https://iptv-epg.org/images/o-jA8RcytaStBjzmr3bRj8hfPZCpfjET8I5XmPDKNkWZ0hyRmul4yqGiS5kJtJXzGzRskgOLvZeqa5FAo98Qn9Yay5lDTacFi85uKl9r24-NTfRdhM4A1Pl4uaF-_Q-eIAKWtus0Db4Lsg"/>
-    <title lang="es">Elche vs. Sevilla</title>
-  </programme>
-  <programme start="20261219141500 +0000" stop="20261219144500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">LaLiga Show.</desc>
-    <title lang="es">LaLiga Show</title>
-  </programme>
-  <programme start="20261219144500 +0000" stop="20261219150000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sevilla vs. R. Racing Club.</desc>
-    <title lang="es">Sevilla vs. R. Racing Club</title>
-  </programme>
-  <programme start="20261219170000 +0000" stop="20261219171500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219171500 +0000" stop="20261219191500 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
-    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
-    <title lang="es">Valencia vs. Espanyol</title>
-  </programme>
-  <programme start="20261219191500 +0000" stop="20261219193000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219193000 +0000" stop="20261219213000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">CA Osasuna vs. Villarreal.</desc>
-    <title lang="es">CA Osasuna vs. Villarreal</title>
-  </programme>
-  <programme start="20261219213000 +0000" stop="20261219214500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261219214500 +0000" stop="20261219220000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
-    <title lang="es">Barcelona vs. Real Sociedad</title>
-  </programme>
-  <programme start="20261220000000 +0000" stop="20261220020000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
-    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
-    <title lang="es">Valencia vs. Espanyol</title>
-  </programme>
-  <programme start="20261220020000 +0000" stop="20261220040000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
-    <title lang="es">Sevilla vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261220040000 +0000" stop="20261220060000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
-    <title lang="es">Barcelona vs. Real Sociedad</title>
-  </programme>
-  <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
-    <title lang="es">Osasuna vs. Villarreal</title>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Valencia Club de Fútbol y el Reial Club Deportiu Espanyol de Barcelona.</desc>
-    <icon src="https://iptv-epg.org/images/3Ma-nLJyBlBECuTx4PmzaDK1QOerUtn_mbbHhjpFnGKD72zM6Gc8w5ncVeVenwoISj3d7JvX5HijiaPO_ZjCmItBuUPp0n9ZZCSfdLAqDuZl8Q03EdpasOqiJg7VZJFQjXfohyltoO_l5R4_bl4"/>
-    <title lang="es">Valencia vs. Espanyol</title>
-  </programme>
-  <programme start="20261220100000 +0000" stop="20261220120000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Sevilla Fútbol Club y el Real Racing Club de Santander.</desc>
-    <icon src="https://iptv-epg.org/images/PCR3PnKyCHzhV3XRNniThypfaNQKNS20guMnzdBH_46LVtsiEKUC_vehOJ_J52E2vztCEzuzTvd0DQFl-YCbru3n2ThJ1SnQWLZRc868Wai3tHthDSFw1d_NhUSQDGbI_KssIRq6uOfsEdFZEWhgA41sDsXSW6wd"/>
-    <title lang="es">Sevilla vs. Racing de Santander</title>
-  </programme>
-  <programme start="20261220120000 +0000" stop="20261220121500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261220121500 +0000" stop="20261220124500 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">LALIGA Show
-Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
-    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
-    <title lang="es">Rayo Vallecano vs. Málaga</title>
-  </programme>
-  <programme start="20261220124500 +0000" stop="20261220144500 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Partido de fútbol entre el Club Atlético Osasuna y el Villarreal Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/Ia438Q_iDxZEcVDGv7EUC57IN_JZnX5o4irmTRxLkutxF02ecq11dTOg-Wr0nTRj0b6o_8MofH67nC-Rli4uzcnNslndFtRpHGv7h6Rs8wzBtosrKvd4Ldxm7-vNAevZ7KJ0zVIExE1Q55oOipJD"/>
-    <title lang="es">Osasuna vs. Villarreal</title>
-  </programme>
-  <programme start="20261220144500 +0000" stop="20261220150000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Campo de Fútbol de Vallecas se enfrentan los equipos Rayo Vallecano de Madrid, S.A.D. (Rayo) versus Málaga Club de Fútbol (Málaga CF).</desc>
-    <icon src="https://iptv-epg.org/images/EYBMWLDJymfSxA5OcR__5NbJhn8LrDyHgASSvcDGNP40N6KaFV1VNvsGwqycoUomMh1gopE0sq3-dYntNKkZTjj4-aGdy3K4-fKODFr7vw4H7Z-dE4tfvBnii_CpK9v9ff0gB2VH7to7XvsIkuc8nlrF"/>
-    <title lang="es">Rayo Vallecano vs. Málaga</title>
-  </programme>
-  <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261220173000 +0000" stop="20261220193000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Real Sporting de Gijón vs. CD L.</desc>
-    <title lang="es">Real Sporting de Gijón vs. CD L</title>
-  </programme>
-  <programme start="20261220193000 +0000" stop="20261220213000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Fútbol LaLiga
-Alavés vs. Elche.</desc>
-    <title lang="es">Alavés vs. Elche</title>
-  </programme>
-  <programme start="20261220213000 +0000" stop="20261220214500 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Sky Sports 24.</desc>
-    <title lang="es">Sky Sports 24</title>
-  </programme>
-  <programme start="20261220214500 +0000" stop="20261220220000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Previo.</desc>
-    <title lang="es">Previo</title>
-  </programme>
-  <programme start="20261220220000 +0000" stop="20261221000000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Fútbol</category>
-    <category lang="es">Fútbol Español</category>
-    <category lang="es">Fútbol Europeo</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrentan los equipos Real Club Deportivo de La Coruña versus Real Madrid Club de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/71xGpZZZqYKDVigU8PfZjWkL2Dq-3Z87YildLF8UzI6ukWiUlCW9qksdcFRBEkQZiyg-naopEZfeYWLmXePvWbxE-9UxGYFcni_TTu-2bx-7-1SlSr7g-7b-mWKsParEjMZ_p5WRtwZcEB8mhBGCXEg5VBQntuvM8qeg7w"/>
-    <title lang="es">Deportivo La Coruña vs. Real Madrid</title>
-  </programme>
-  <programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="SKY SPORTS 24 MX">
-    <category lang="es">Deporte</category>
-    <category lang="es">Fútbol</category>
-    <desc lang="es">Fútbol LaLiga
-Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrentan los equipos Fútbol Club Barcelona versus la Real Sociedad de Fútbol.</desc>
-    <icon src="https://iptv-epg.org/images/la1nc9zjPkZ6QmVBqfU8mwj--2yxf7P6H31Oqzh_61i6huqizeUCxkh_hRPdCAxZAikhgAXEbnIozLigK8uIlesffhU34z6lswTClwNrcI5TAnYKuiLOmIunGFKb26Nl-Oc79lZwIPAdEvS5Ek6n-pyLFZQ"/>
-    <title lang="es">Barcelona vs. Real Sociedad</title>
-  </programme>
-  <programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="SKY SPORTS 24 MX">
-    <desc lang="es">Fútbol LaLiga
-Celta de Vigo vs. Atlético de Madrid.</desc>
-    <title lang="es">Celta de Vigo vs. Atlético de Madrid</title>
   </programme>
   <programme start="20261219020000 +0000" stop="20261219043000 +0000" channel="FOX DEPORTES">
     <title lang="es">Live: MLS Cup 2026</title>
@@ -171287,17 +171644,6 @@ Celta de Vigo vs. Atlético de Madrid.</desc>
     <icon src="https://images.pluto.tv/episodes/6abfe3109abe27364cf23354/poster_1790960403326.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20151211</date>
     <series-id system="pluto">6abfe3109abe27364cf23335</series-id>
-    <category>Science fiction</category>
-    <category>Movie</category>
-  </programme>
-  <programme start="20261219013707 +0000" stop="20261219031707 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Megashark Vs. Kolossus</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>En busca de una nueva fuente de energía, los rusos despiertan accidentalmente el Kolossus – un robot gigante de la Guerra Fría. Al mismo tiempo, aparece un nuevo Mega Shark, amenazando la seguridad mundial.</desc>
-    <icon src="https://images.pluto.tv/episodes/603cf12c4d8d87001aaa9124/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">603cf12b4d8d87001aaa911e</series-id>
-    <category>Action</category>
     <category>Science fiction</category>
     <category>Movie</category>
   </programme>
