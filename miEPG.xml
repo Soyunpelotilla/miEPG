@@ -74770,14 +74770,6 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261222121818 +0000" stop="20261222140811 +0000" channel="Sony One Hits Comedia">
-    <title>Dick y Jane Ladrones de Risa</title>
-    <desc>Nada más ascender, el ambicioso Dick se ve obligado a comparecer ante las cámaras de televisión para explicar por qué el presidente de su</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293966839_5_20251031T214703367Z_91_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261222140811 +0000" stop="20261222161749 +0000" channel="Sony One Hits Comedia">
     <title>Paternidad</title>
     <desc>Kevin Hart protagoniza esta conmovedora historia real sobre un padre viudo que se enfrenta a dudas, miedos, angustias y pañales sucios mie</desc>
@@ -74795,14 +74787,6 @@
     <title>Zohan: Licencia Para Peinar</title>
     <desc>Zohan es un agente de élite del Mossad que guarda un secreto: su sueño es convertirse en peluquero en Estados Unidos. Aprovechando una pel</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1029881934_0_20250704T092439883Z_51_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261222115853 +0000" stop="20261222140139 +0000" channel="Sony One Hits Acción">
-    <title>Monster Hunter</title>
-    <desc>Un pelotón militar es transportado a un mundo hostil donde debe luchar contra monstruos colosales para sobrevivir.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2278664410_0_20261012T194714846Z_121_imageprocessorclient-tvplus-linear-b5879c6c6-lfwpc.jpeg"/>
     <rating>
       <value>12</value>
     </rating>
@@ -74826,6 +74810,14 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293997947_0_20251031T214702712Z_87_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
     <rating>
       <value>14</value>
+    </rating>
+  </programme>
+  <programme start="20261222200300 +0000" stop="20261222220546 +0000" channel="Sony One Hits Acción">
+    <title>Monster Hunter</title>
+    <desc>Un pelotón militar es transportado a un mundo hostil donde debe luchar contra monstruos colosales para sobrevivir.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2278664410_0_20261012T194714846Z_121_imageprocessorclient-tvplus-linear-b5879c6c6-lfwpc.jpeg"/>
+    <rating>
+      <value>12</value>
     </rating>
   </programme>
 	<programme start="20261221003400 +0100" stop="20261221012600 +0100" channel="National Geographic">
@@ -120332,6 +120324,14 @@ Desde el estadio Camp Nou ubicado en la ciudad de Barcelona, España, se enfrent
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOIB27RTGDS9F3RWSS84.jpg/a:p/im:i:c_limit,w_1920/FOIB27RTGDS9F3RWSS84_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261222121818 +0000" stop="20261222140811 +0000" channel="Sony One Hits Comedia">
+    <title>Dick y Jane Ladrones de Risa</title>
+    <desc>Nada más ascender, el ambicioso Dick se ve obligado a comparecer ante las cámaras de televisión para explicar por qué el presidente de su</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293966839_5_20251031T214703367Z_91_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
 	<programme start="20261222201100 +0100" stop="20261222203000 +0100" channel="Movistar Plus">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP</sub-title>
