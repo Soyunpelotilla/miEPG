@@ -85901,14 +85901,6 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261222223937 +0000" stop="20261223004657 +0000" channel="Sony One Hits Comedia">
-    <title>El Romance De Murphy</title>
-    <desc>Lo último que Emma Moriarty (Sally Field) esperaba encontrar en Eunice, Arizona, era el amor. Pero cuando ella y su hijo (Corey Haim) se m</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869257454_3_20250508T202413597Z_53_imageprocessorclient-tvplus-linear-6fb5b47f79-hws2j.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261223004657 +0000" stop="20261223023852 +0000" channel="Sony One Hits Comedia">
     <title>Una Casa Patas Arriba</title>
     <desc>Una casa patas arriba es la continuación de la tronchante comedia familiar de   2005 de Revolution Studios, Are We There Yet?, y continúa</desc>
@@ -85927,12 +85919,12 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222220546 +0000" stop="20261223010651 +0000" channel="Sony One Hits Acción">
-    <title>Once Upon A Time In Hollywood</title>
-    <desc>Érase una vez... en Hollywood de Quentin Tarantino, nos traslada a Los Ángeles de 1969, donde todo está cambiando, y donde la estrella de</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1585090831_0_20260129T202952581Z_130_imageprocessorclient-tvplus-linear-85d7d49859-xxwwz.jpeg"/>
+  <programme start="20261223065423 +0000" stop="20261223085156 +0000" channel="Sony One Hits Comedia">
+    <title>Mr. Deeds</title>
+    <desc>Deeds (Adam Sandler) es un ingenuo provinciano que vive en un pueblo de New Hampshire. Como propietario de "Deeds' Pizza", la única pizzer</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1406300932_5_20251204T065005747Z_136_imageprocessorclient-tvplus-linear-85d7d49859-drfrv.jpeg"/>
     <rating>
-      <value>14</value>
+      <value>7</value>
     </rating>
   </programme>
   <programme start="20261223010651 +0000" stop="20261223033108 +0000" channel="Sony One Hits Acción">
@@ -85957,6 +85949,14 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1534440797_1_20260108T182649434Z_111_imageprocessorclient-tvplus-linear-85d7d49859-z5txn.jpeg"/>
     <rating>
       <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261223075720 +0000" stop="20261223095123 +0000" channel="Sony One Hits Acción">
+    <title>The Dark Tower (2017)</title>
+    <desc>Un mundo moribundo. Un paisaje del viejo oeste, donde el tiempo no corre de forma normal, donde ciudades y regiones enteras desaparecieron</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1534361295_3_20260108T182642487Z_68_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
+    <rating>
+      <value>12</value>
     </rating>
   </programme>
 	<programme start="20261222003900 +0100" stop="20261222013200 +0100" channel="National Geographic">
@@ -142800,6 +142800,22 @@ Alavés vs. Elche.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FO4TY4YV27RY7K7S2N02.jpg/a:p/im:i:c_limit,w_1920/FO4TY4YV27RY7K7S2N02_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261222223937 +0000" stop="20261223004657 +0000" channel="Sony One Hits Comedia">
+    <title>El Romance De Murphy</title>
+    <desc>Lo último que Emma Moriarty (Sally Field) esperaba encontrar en Eunice, Arizona, era el amor. Pero cuando ella y su hijo (Corey Haim) se m</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869257454_3_20250508T202413597Z_53_imageprocessorclient-tvplus-linear-6fb5b47f79-hws2j.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261222220546 +0000" stop="20261223010651 +0000" channel="Sony One Hits Acción">
+    <title>Once Upon A Time In Hollywood</title>
+    <desc>Érase una vez... en Hollywood de Quentin Tarantino, nos traslada a Los Ángeles de 1969, donde todo está cambiando, y donde la estrella de</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1585090831_0_20260129T202952581Z_130_imageprocessorclient-tvplus-linear-85d7d49859-xxwwz.jpeg"/>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
   <programme start="20261222202111 +0000" stop="20261222223937 +0000" channel="Sony One Hits Comedia">
     <title>Hitch: Especialista en ligues</title>
     <desc>En esta sofisticada comedia romántica Alex "Hitch" Hitchens (Will Smith) es un legendario (y deliberadamente anónimo) "doctor de citas", q</desc>
