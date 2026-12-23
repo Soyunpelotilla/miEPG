@@ -159,6 +159,17 @@ perl -i -ne '
     echo '</tv>'
 } > miEPG.xml
 
+# Arreglar fotos de Rally rechazadas: si la ruta a:h falla, usar la a:p
+grep -oE 'https://img\.liiift\.io/[^" ]+/a:h/[^" ]+' miEPG.xml | sort -u | while IFS= read -r url; do
+  codigo=$(curl -L -s -o /dev/null -w '%{http_code}' -A "$UA" -H 'Range: bytes=0-0' --max-time 15 "$url")
+  case "$codigo" in 2*|3*) continue ;; esac
+  alt=$(printf '%s' "$url" | sed -E 's#^(https://img\.liiift\.io/v1/[^/]+/)([^/.]+)\.(jpg|jpeg)/a:h/.*#\1\2.\3/a:p/im:i:c_limit,w_640/\2_reference_keyframe.jpg#')
+  [ "$alt" = "$url" ] && continue
+  codigo_alt=$(curl -L -s -o /dev/null -w '%{http_code}' -A "$UA" -H 'Range: bytes=0-0' --max-time 15 "$alt")
+  case "$codigo_alt" in 2*|3*) ;; *) continue ;; esac
+  URL="$url" ALT="$alt" perl -i -pe 'BEGIN { $u = $ENV{URL}; $a = $ENV{ALT} } s/\Q$u\E/$a/g' miEPG.xml
+done
+
 echo "─── VALIDACION FINAL DEL XML ───"
 error_log=$(xmllint --noout miEPG.xml 2>&1)
 if [ $? -eq 0 ]; then
