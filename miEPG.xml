@@ -92831,22 +92831,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261223223252 +0000" stop="20261224002659 +0000" channel="Sony One Hits Comedia">
-    <title>No Me Mientas Que Te Creo</title>
-    <desc>Los populares cómicos Richard Pryor y Gene Wilder son un par de mentirosos patológicos hechos el uno para el otro.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1552258146_1_20260115T205212026Z_152_imageprocessorclient-tvplus-linear-85d7d49859-mxj4d.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224002659 +0000" stop="20261224021226 +0000" channel="Sony One Hits Comedia">
-    <title>Un Diploma Muy Caro</title>
-    <desc>John Plummer (Jason Lee) es un hombre trabajador como cualquier otro que está a punto de casarse con su novia desde hace muchos años, Elai</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2016700837_0_20260715T003512766Z_129_imageprocessorclient-tvplus-linear-66fc4d58c8-gbvhf.png"/>
-    <rating>
-      <value>7</value>
-    </rating>
-  </programme>
   <programme start="20261224021226 +0000" stop="20261224035713 +0000" channel="Sony One Hits Comedia">
     <title>Ace Ventura: Pet Detective</title>
     <desc>Él es el mejor que existe, de hecho, ¡él es el único! Él es Ace Ventura: Detective de mascotas, dedicado a encontrar a la mascota y marisc</desc>
@@ -92865,14 +92849,6 @@
     <desc>Mientras trabaja de cartero, una preciosa chica rubia se acerca a Cantinflas y le pide que entregue una carta muy importante en la planta</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1255873999_0_20251014T032943924Z_26_imageprocessorclient-tvplus-linear-5db7c6bc99-qhr8k.jpeg"/>
   </programme>
-  <programme start="20261223234232 +0000" stop="20261224014156 +0000" channel="Sony One Hits Acción">
-    <title>Legión</title>
-    <desc>Dios ha perdido la fe en el ser humano, así que ha decidido enviar a su legión de ángeles a la Tierra para exterminar a la raza humana por</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2163005049_0_20260903T213245293Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
-    <rating>
-      <value>14</value>
-    </rating>
-  </programme>
   <programme start="20261224014156 +0000" stop="20261224033329 +0000" channel="Sony One Hits Acción">
     <title>30 Dias de Oscuridad 2: Tinieblas</title>
     <desc>Ha pasado casi un año desde que los vampiros diezmaron la población de Barrow, Alaska. Stella, que llora la muerte de su marido, ha viajad</desc>
@@ -92890,6 +92866,14 @@
     <title>Los Angeles De Charlie Al Limite</title>
     <desc>Las tres agentes están de vuelta  Los ángeles están dispuestas a dar guerra para recuperar una información encriptada en dos anillos, qu</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690362617_0_20260311T203146803Z_66_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224074837 +0000" stop="20261224094240 +0000" channel="Sony One Hits Acción">
+    <title>The Dark Tower (2017)</title>
+    <desc>Un mundo moribundo. Un paisaje del viejo oeste, donde el tiempo no corre de forma normal, donde ciudades y regiones enteras desaparecieron</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1534361295_3_20260108T182642487Z_68_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
     <rating>
       <value>12</value>
     </rating>
@@ -153540,6 +153524,30 @@ Desde el estadio Riazor, ubicado en la ciudad de La Coruña, España, se enfrent
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOA7DNDNQRRPZPHVCJIZ.jpg/a:p/im:i:c_limit,w_1920/WRC_EKOAcropolisRallyGreece2026_Thumbnail.jpg" />
 	</programme>
+  <programme start="20261223223252 +0000" stop="20261224002659 +0000" channel="Sony One Hits Comedia">
+    <title>No Me Mientas Que Te Creo</title>
+    <desc>Los populares cómicos Richard Pryor y Gene Wilder son un par de mentirosos patológicos hechos el uno para el otro.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1552258146_1_20260115T205212026Z_152_imageprocessorclient-tvplus-linear-85d7d49859-mxj4d.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224002659 +0000" stop="20261224021226 +0000" channel="Sony One Hits Comedia">
+    <title>Un Diploma Muy Caro</title>
+    <desc>John Plummer (Jason Lee) es un hombre trabajador como cualquier otro que está a punto de casarse con su novia desde hace muchos años, Elai</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2016700837_0_20260715T003512766Z_129_imageprocessorclient-tvplus-linear-66fc4d58c8-gbvhf.png"/>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261223234232 +0000" stop="20261224014156 +0000" channel="Sony One Hits Acción">
+    <title>Legión</title>
+    <desc>Dios ha perdido la fe en el ser humano, así que ha decidido enviar a su legión de ángeles a la Tierra para exterminar a la raza humana por</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2163005049_0_20260903T213245293Z_1_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
+    <rating>
+      <value>14</value>
+    </rating>
+  </programme>
   <programme start="20261223205027 +0000" stop="20261223223252 +0000" channel="Sony One Hits Comedia">
     <title>The Animal (2001)</title>
     <desc>Puede que no parezca mucho, pero lo que cuenta está dentro. El genio de la comedia Rob Schneider (Deuce Bigalow: Male Gigolo, Big Daddy),</desc>
