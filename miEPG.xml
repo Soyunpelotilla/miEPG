@@ -62714,12 +62714,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261225191601 +0000" stop="20261225212502 +0000" channel="Sony One Hits Comedia">
-    <title>El Ministro y Yo</title>
-    <desc>Cantinflas consigue un empleo de alto nivel y nos muestra los defectos de la burocracia con una gran dosis de diversión.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1167501208_0_20250902T191131965Z_70_imageprocessorclient-tvplus-linear-5db7c6bc99-s56jx.jpeg"/>
-    <episode-num system="onscreen">S05E06</episode-num>
-  </programme>
   <programme start="20261225212502 +0000" stop="20261226002209 +0000" channel="Sony One Hits Comedia">
     <title>Pepe</title>
     <desc>Cuando Don Juan, el magnífico cabello que crió, es adquirido por el director de cine Ted Holt (Dan Dailey), Pepe (Cantinflas), un sencillo</desc>
@@ -62740,6 +62734,11 @@
     <rating>
       <value>12</value>
     </rating>
+  </programme>
+  <programme start="20261226041101 +0000" stop="20261226055747 +0000" channel="Sony One Hits Comedia">
+    <title>One Christmas Eve</title>
+    <desc>Una serie de contratiempos amenaza los intentos de una madre recién divorciada de brindar una perfecta primera Navidad a sus dos hijos ''s</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1907213363_1_20260605T075936292Z_52_imageprocessorclient-tvplus-linear-66fc4d58c8-z6qh7.png"/>
   </programme>
   <programme start="20261225211545 +0000" stop="20261225233847 +0000" channel="Sony One Hits Acción">
     <title>Bad Boys For Life</title>
@@ -108315,6 +108314,12 @@
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOIMJBJUG3QYDPCFYKG4.jpg/a:p/im:i:c_limit,w_1920/FOIMJBJUG3QYDPCFYKG4_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261225191601 +0000" stop="20261225212502 +0000" channel="Sony One Hits Comedia">
+    <title>El Ministro y Yo</title>
+    <desc>Cantinflas consigue un empleo de alto nivel y nos muestra los defectos de la burocracia con una gran dosis de diversión.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1167501208_0_20250902T191131965Z_70_imageprocessorclient-tvplus-linear-5db7c6bc99-s56jx.jpeg"/>
+    <episode-num system="onscreen">S05E06</episode-num>
+  </programme>
   <programme start="20261225170520 +0000" stop="20261225191601 +0000" channel="Sony One Hits Comedia">
     <title>El Extra</title>
     <desc>En esta divertida comedia, un extra cinematográfico soñador hace todo lo que está en sus manos para que una joven actriz consiga su oportu</desc>
