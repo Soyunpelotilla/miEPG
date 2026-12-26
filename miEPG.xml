@@ -63638,13 +63638,10 @@
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261226164622 +0000" stop="20261226190739 +0000" channel="Sony One Hits Acción">
-    <title>Inferno</title>
-    <desc>Robert Langdon (Tom Hanks) sigue un rastro de pistas a través de Europa con Sienna Brooks (Felicity Jones) para detener un virus que acaba</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2160477828_0_20260903T020335864Z_28_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.png"/>
-    <rating>
-      <value>12</value>
-    </rating>
+  <programme start="20261227004433 +0000" stop="20261227025049 +0000" channel="Sony One Hits Comedia">
+    <title>Lilo, mi amigo el cocodrilo</title>
+    <desc>Cuando la familia Primm se muda a la ciudad de Nueva York, su joven hijo Josh lucha por adaptarse a su nueva escuela y a sus nuevos amigos</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1850982668_1_20260514T183509575Z_52_imageprocessorclient-tvplus-linear-665b769d5c-cz5fr.jpeg"/>
   </programme>
   <programme start="20261226190739 +0000" stop="20261226212503 +0000" channel="Sony One Hits Acción">
     <title>Total Recall (Desafío Total)</title>
@@ -107209,6 +107206,14 @@ sobrevivir a las duras condiciones.</desc>
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOAFPZYV3QRDU926CFAX.jpg/a:p/im:i:c_limit,w_1920/FOAFPZYV3QRDU926CFAX_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261226164622 +0000" stop="20261226190739 +0000" channel="Sony One Hits Acción">
+    <title>Inferno</title>
+    <desc>Robert Langdon (Tom Hanks) sigue un rastro de pistas a través de Europa con Sienna Brooks (Felicity Jones) para detener un virus que acaba</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2160477828_0_20260903T020335864Z_28_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.png"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
 	<programme start="20261227102500 +0100" stop="20261227110000 +0100" channel="Neox">
     <title>Friends T3</title>
     <sub-title>1996 | TP | ★6.2/10</sub-title>
