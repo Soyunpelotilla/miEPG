@@ -95798,14 +95798,6 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261226002209 +0000" stop="20261226021917 +0000" channel="Sony One Hits Comedia">
-    <title>Step Brothers</title>
-    <desc>Dos hombres mimados viven con sus respectivos padres sin pareja. Cuando ellos se enamoran y se casan, se convierten en hermanastros.</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293997432_5_20251031T214703367Z_19_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261226021917 +0000" stop="20261226041101 +0000" channel="Sony One Hits Comedia">
     <title>Ese Poli Es Un Panoli</title>
     <desc>Las cosas no salen como se planearon cuando un detective implacable planea una vigilancia en la casa de los Robbersons, junto a la cual es</desc>
@@ -95827,13 +95819,10 @@
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225233847 +0000" stop="20261226015854 +0000" channel="Sony One Hits Acción">
-    <title>Stealth</title>
-    <desc>Un escuadrón de pilotos de élite se embarca en una peligrosa misión. Intentan neutralizar un prototipo de avión de combate que está fuera</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2163044415_0_20260903T213245296Z_51_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
+  <programme start="20261226075036 +0000" stop="20261226093600 +0000" channel="Sony One Hits Comedia">
+    <title>Se Armó El Belén</title>
+    <desc>Un burro pequeño pero valiente llamado Bo anhela una vida más allá de su rutina diaria en el molino del pueblo. Un día, encuentra el coraj</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293997430_5_20251031T214703367Z_84_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
   </programme>
   <programme start="20261226015854 +0000" stop="20261226045959 +0000" channel="Sony One Hits Acción">
     <title>Once Upon A Time In Hollywood</title>
@@ -156534,6 +156523,22 @@
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOAFPZYV3QRDU926CFAX.jpg/a:p/im:i:c_limit,w_1920/FOAFPZYV3QRDU926CFAX_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261226002209 +0000" stop="20261226021917 +0000" channel="Sony One Hits Comedia">
+    <title>Step Brothers</title>
+    <desc>Dos hombres mimados viven con sus respectivos padres sin pareja. Cuando ellos se enamoran y se casan, se convierten en hermanastros.</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293997432_5_20251031T214703367Z_19_imageprocessorclient-tvplus-linear-5db7c6bc99-gdlst.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225233847 +0000" stop="20261226015854 +0000" channel="Sony One Hits Acción">
+    <title>Stealth</title>
+    <desc>Un escuadrón de pilotos de élite se embarca en una peligrosa misión. Intentan neutralizar un prototipo de avión de combate que está fuera</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2163044415_0_20260903T213245296Z_51_imageprocessorclient-tvplus-linear-b5879c6c6-5w9tj.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261225212502 +0000" stop="20261226002209 +0000" channel="Sony One Hits Comedia">
     <title>Pepe</title>
     <desc>Cuando Don Juan, el magnífico cabello que crió, es adquirido por el director de cine Ted Holt (Dan Dailey), Pepe (Cantinflas), un sencillo</desc>
