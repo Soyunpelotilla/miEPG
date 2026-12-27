@@ -1438,7 +1438,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227102700 +0100" stop="20261227105300 +0100" channel="M+ LaLiga">
+	<programme start="20261227102700 +0100" stop="20261227105900 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Sevilla FC - UD Las Palmas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -1449,7 +1449,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227105300 +0100" stop="20261227111900 +0100" channel="M+ LaLiga">
+	<programme start="20261227105900 +0100" stop="20261227113100 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: RCD Espanyol - B. Leverkusen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -1460,7 +1460,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227111900 +0100" stop="20261227114500 +0100" channel="M+ LaLiga">
+	<programme start="20261227113100 +0100" stop="20261227120200 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Inter - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -1471,7 +1471,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227114500 +0100" stop="20261227121100 +0100" channel="M+ LaLiga">
+	<programme start="20261227120200 +0100" stop="20261227123500 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Juventus - Getafe</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -1482,8 +1482,8 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227121100 +0100" stop="20261227123700 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Atlético de Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures</title>
+	<programme start="20261227123500 +0100" stop="20261227130800 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Atlético de Madrid - Tenerife</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -1493,9 +1493,9 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227123700 +0100" stop="20261227130300 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+	<programme start="20261227130800 +0100" stop="20261227134000 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - PSG</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -1503,13 +1503,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261227130300 +0100" stop="20261227132900 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+	<programme start="20261227134000 +0100" stop="20261227141300 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -1517,9 +1514,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261227132900 +0100" stop="20261227135900 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+	<programme start="20261227141300 +0100" stop="20261227144800 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -1532,22 +1532,7 @@
 			<value>8.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227135900 +0100" stop="20261227143000 +0100" channel="M+ LaLiga">
-    <title>Informe Robinson T7 · De Conchi Amancio a Conchi Maradona</title>
-    <sub-title>2019 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Hace 50 años se disputó el primer partido de fútbol femenino en España. Ocurrió en Madrid y el encuentro acabó con un resultado de cinco goles a uno a favor del Sizam, un equipo liderado por una adolescente de 13 años de nombre Conchi Sánchez.
-· País: España
-· Presenta: Michael Robinson.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3807217" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261227143000 +0100" stop="20261227162600 +0100" channel="M+ LaLiga">
+	<programme start="20261227144800 +0100" stop="20261227163800 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -1558,18 +1543,18 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227162600 +0100" stop="20261227165700 +0100" channel="M+ LaLiga">
-    <title>90 años de historias T2019 · Larrañaga y Górriz</title>
-    <sub-title>2019 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Juan Antonio Larrañaga Gurrutxaga, futbolista español de los años 80 y principios de los 90, es protagonista estelar de LaLiga por ser el jugador que más partidos consecutivos ha disputado en estos 90 años. Un total de 202 encuentros de carrerilla.
+	<programme start="20261227163800 +0100" stop="20261227165700 +0100" channel="M+ LaLiga">
+    <title>El Legado de Raúl</title>
+    <sub-title>2020 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Programa deportes) En el verano de 2010 Raúl González Blanco aterrizaba en Alemania para jugar en el Schalke 04. Cómo fue su vida en esos dos años pasa por comprender las razones que le llevaron hasta allí.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3807164" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3820140" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261227165700 +0100" stop="20261227172300 +0100" channel="M+ LaLiga">
@@ -1649,7 +1634,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227195900 +0100" stop="20261227203000 +0100" channel="M+ LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -2118,7 +2103,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227123000 +0100" stop="20261227130000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Atlético de Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Atlético de Madrid - Tenerife</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -2129,8 +2114,8 @@
 		</rating>
 	</programme>
 	<programme start="20261227130000 +0100" stop="20261227133000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - PSG</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -2138,13 +2123,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227133000 +0100" stop="20261227140000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -2152,9 +2134,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227140000 +0100" stop="20261227143000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -2320,7 +2305,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227203000 +0100" stop="20261227210000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -3397,7 +3382,7 @@
 	</programme>
 	<programme start="20261227160000 +0100" stop="20261227181500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 4: Alcorcón - Gimnàstic</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -3405,9 +3390,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227181500 +0100" stop="20261227203000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 4: Zaragoza - Cartagena</title>
@@ -3648,7 +3630,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227110000 +0100" stop="20261227114000 +0100" channel="M+ Vamos">
+	<programme start="20261227110000 +0100" stop="20261227114300 +0100" channel="M+ Vamos">
     <title>Informe Plus. Atypical Spanish</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) El patinaje sobre hielo español vive una etapa de transformación, frescura y vanguardia. La británica Olivia Smart y el alemán Tim Dieck conforman una alianza tan singular como brillante que compite con orgullo y entusiasmo representando a España.
@@ -3663,7 +3645,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227114000 +0100" stop="20261227125100 +0100" channel="M+ Vamos">
+	<programme start="20261227114300 +0100" stop="20261227125100 +0100" channel="M+ Vamos">
     <title>¡Qué suerte hemos tenido!</title>
     <sub-title>2024 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un reportaje especial que, de la mano de las personas que más cerca han estado de Rafa Nadal, echa la vista atrás para recordar la carrera inolvidable de un deportista irrepetible. Los mejores golpes y las victorias épicas del mejor deportista español.
@@ -3677,9 +3659,9 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227125100 +0100" stop="20261227150000 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 14: La Laguna Tenerife - Bilbao Basket T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+	<programme start="20261227125100 +0100" stop="20261227151400 +0100" channel="M+ Vamos">
+    <title>Liga Endesa T26/27 · Jornada 14: La Laguna Tenerife - Bilbao Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -3687,11 +3669,8 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261227150000 +0100" stop="20261227153000 +0100" channel="M+ Vamos">
+	<programme start="20261227151400 +0100" stop="20261227154500 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3706,7 +3685,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227153000 +0100" stop="20261227163500 +0100" channel="M+ Vamos">
+	<programme start="20261227154500 +0100" stop="20261227164600 +0100" channel="M+ Vamos">
     <title>Vamos al Frontón T2026 E52</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Todos los amantes de este deporte tienen una cita en ¡Vamos al frontón!</desc>
@@ -3716,18 +3695,34 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227163500 +0100" stop="20261227180000 +0100" channel="M+ Vamos">
-    <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★7.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
-· País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4525470" />
+	<programme start="20261227164600 +0100" stop="20261227173000 +0100" channel="M+ Vamos">
+    <title>Antoine Griezmann. Enamorado del Atleti</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <desc>(Documentales,Deportes) Vivimos junto a Antoine Griezmann el día que se despide ante su afición. Un documental íntimo que repasa sus sensaciones y reflexiones tras convertirse en una de las leyendas del club.
+· País: España
+· Dirección: Javier Jiménez Vaquerizo.
+· Producción: Atleti Studios.</desc>
+    <category>Documentales, Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4481571" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.0/10</value>
+			<value>7.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261227173000 +0100" stop="20261227180000 +0100" channel="M+ Vamos">
+    <title>Siempre hay una primera vez</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) España visita Chile para su eliminatoria de Copa Davis. Para ello, David Ferrer decide convocar a un equipo lleno de debutantes como Jódar y Mérida. Landaluce es casi novato también. Es la primera vez que España juega la Davis en terreno chileno.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4511858" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261227180000 +0100" stop="20261227200500 +0100" channel="M+ Vamos">
@@ -3772,9 +3767,9 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227221000 +0100" stop="20261228000200 +0100" channel="M+ Vamos">
+	<programme start="20261227221000 +0100" stop="20261228000800 +0100" channel="M+ Vamos">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -3783,10 +3778,10 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261228000200 +0100" stop="20261228014300 +0100" channel="M+ Vamos">
+	<programme start="20261228000800 +0100" stop="20261228014800 +0100" channel="M+ Vamos">
     <title>Topuria: Matador</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Documentales,Deportes) La historia de superación personal de Ilia Topuria, el flamante campeón mundial de Peso Ligero de UFC, desde su Georgia natal en guerra y su llegada a España. Hay muchos números uno, pero solo uno logra ser leyenda.
@@ -3801,7 +3796,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261228014300 +0100" stop="20261228031700 +0100" channel="M+ Vamos">
+	<programme start="20261228014800 +0100" stop="20261228032300 +0100" channel="M+ Vamos">
     <title>Estrellas del fútbol mundial: Paolo Rossi</title>
     <sub-title>2018 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Poco antes del Mundial 82, Paolo Rossi cumplía dos años de sanción por participar en una red de apuestas fraudulentas. Apenas tuvo tiempo de ponerse en forma, reaparecer, acabar como máximo goleador del torneo y llevar a Italia a la conquista del título.
@@ -3816,7 +3811,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261228031700 +0100" stop="20261228032800 +0100" channel="M+ Vamos">
+	<programme start="20261228032300 +0100" stop="20261228032900 +0100" channel="M+ Vamos">
     <title>Top Bakalá T26/27 E16</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3828,7 +3823,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261228032800 +0100" stop="20261228065800 +0100" channel="M+ Vamos">
+	<programme start="20261228032900 +0100" stop="20261228065800 +0100" channel="M+ Vamos">
     <title>Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger</title>
     <sub-title>TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.
@@ -4140,16 +4135,13 @@
 	</programme>
 	<programme start="20261227151000 +0100" stop="20261227170000 +0100" channel="M+ Vamos 2">
     <title>Torneo de Tokio T2026 · Final: Alcaraz - Lehecka</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Carlos Alcaraz acude al ATP 500 a defender el título logrado el año pasado y a seguir cogiendo la forma para el final de la temporada.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4508970" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227170000 +0100" stop="20261227180000 +0100" channel="M+ Vamos 2">
     <title>Informe Plus+. Ahora Quini</title>
@@ -4323,7 +4315,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227133000 +0100" stop="20261227144000 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO 27/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
+    <title>Carreras de Caballos- Turf T2026 · 27/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -4784,7 +4776,7 @@
 	</programme>
 	<programme start="20261227191000 +0100" stop="20261227211000 +0100" channel="M+ Liga de Campeones">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -4793,7 +4785,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261227211000 +0100" stop="20261227221000 +0100" channel="M+ Liga de Campeones">
@@ -4825,7 +4817,7 @@
 	</programme>
 	<programme start="20261227231000 +0100" stop="20261228011000 +0100" channel="M+ Liga de Campeones">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -4834,7 +4826,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228011000 +0100" stop="20261228013000 +0100" channel="M+ Liga de Campeones">
@@ -5164,7 +5156,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227144500 +0100" stop="20261227150000 +0100" channel="M+ Deportes">
+	<programme start="20261227144500 +0100" stop="20261227150100 +0100" channel="M+ Deportes">
     <title>Resumen Final Copa Davis</title>
     <sub-title>TP</sub-title>
     <desc>(Deportes,Tenis) Nadal se despide del tenis en la final a 8 de la Copa Davis que se disputa en Málaga. Las ocho mejores selecciones nacionales (España, Paises Bajos, Alemania, Canadá, Estados Unidos, Australia, Argentina e Italia) se miden en el Martín Carpena.</desc>
@@ -5174,7 +5166,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227150000 +0100" stop="20261227170500 +0100" channel="M+ Deportes">
+	<programme start="20261227150100 +0100" stop="20261227170400 +0100" channel="M+ Deportes">
     <title>Diamond League T2026 · Meeting: Bruselas II</title>
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Deportes,Atletismo) La Diamond League volverá a ser uno de los grandes focos de atención del atletismo en la temporada 2025. Serán 14 citas repartidas entre Europa, Asia, África y Estados Unidos, con la gran final de regreso en Zúrich (Suiza) durante el 27 y 28 de agosto.</desc>
@@ -5187,7 +5179,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227170500 +0100" stop="20261227180000 +0100" channel="M+ Deportes">
+	<programme start="20261227170400 +0100" stop="20261227180000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
@@ -5388,7 +5380,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261228195100 +0100" stop="20261228205000 +0100" channel="M+ Deportes">
-    <title>27/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
+    <title>Carreras de Caballos- Turf T2026 · 27/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -6007,20 +5999,17 @@
 	</programme>
 	<programme start="20261227135500 +0100" stop="20261227160000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Hungría T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.4/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4389907" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227160000 +0100" stop="20261227180000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de España: Carrera</title>
-    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.
 · País: España</desc>
     <category>Deportes, Motor</category>
@@ -6028,9 +6017,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227180000 +0100" stop="20261227185000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Miami T2026 · Sprint</title>
@@ -6281,7 +6267,7 @@
 	</programme>
 	<programme start="20261227125600 +0100" stop="20261227145000 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -6290,11 +6276,11 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261227145000 +0100" stop="20261227165600 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 17: Coventry City - Chelsea T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 17: Coventry City - Chelsea</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Coventry tiene una difícil vista ante el Chelsea de Xabi Alonso que busca la regularidad en la zona noble de la tabla.
 · País: Reino Unido</desc>
@@ -6320,7 +6306,7 @@
 	</programme>
 	<programme start="20261227172000 +0100" stop="20261227192500 +0100" channel="DAZN 1">
     <title>DIRECTO Jornada 17: Manchester United - Nottingham Forest T26/27 · Premier League</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -6328,6 +6314,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>4.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227192500 +0100" stop="20261227195000 +0100" channel="DAZN 1">
     <title>Premier Corner by Guiness 0,0 · Mikel Arteta</title>
@@ -7240,7 +7229,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227133000 +0100" stop="20261227145000 +0100" channel="Eurosport 1">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós F</title>
+    <title>Copa del mundo de ciclocrós F T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Lucinda Brand se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -7265,7 +7254,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261227150000 +0100" stop="20261227163000 +0100" channel="Eurosport 1">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -7331,7 +7320,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227220000 +0100" stop="20261227230000 +0100" channel="Eurosport 1">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -7785,7 +7774,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261227200000 +0100" stop="20261227210000 +0100" channel="Eurosport 2">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós F</title>
+    <title>Copa del mundo de ciclocrós F T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Lucinda Brand se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -7796,7 +7785,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227210000 +0100" stop="20261227220000 +0100" channel="Eurosport 2">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -8123,7 +8112,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261227162100 +0100" stop="20261227185400 +0100" channel="DAZN Baloncesto">
-    <title>DIRECTO Jornada 14: Leyma Coruña - Unicaja T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 14: Leyma Coruña - Unicaja</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -8199,8 +8188,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261227125100 +0100" stop="20261227152400 +0100" channel="DAZN Baloncesto 2">
-    <title>DIRECTO Jornada 14: La Laguna Tenerife - Bilbao Basket T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Endesa T26/27 · Jornada 14: La Laguna Tenerife - Bilbao Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -8208,9 +8197,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227152400 +0100" stop="20261227185100 +0100" channel="DAZN Baloncesto 2">
     <title>DAZN Baloncesto 2</title>
@@ -8283,7 +8269,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261227162100 +0100" stop="20261227185400 +0100" channel="DAZN Baloncesto 3">
-    <title>DIRECTO Jornada 14: Recoletas Salud - Casademont Zaragoza T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 14: Recoletas Salud - Casademont Zaragoza</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -9679,7 +9665,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227105500 +0100" stop="20261227120500 +0100" channel="La 1">
+	<programme start="20261227105500 +0100" stop="20261227115700 +0100" channel="La 1">
     <title>Viaje al centro de la tele T13 · Especial Mercedes Milá</title>
     <sub-title>2023 | TP | ★6.6/10</sub-title>
     <desc>(Entretenimiento,Zapping) Un divertido viaje por la trayectoria de Mercedes MIlá, la incisiva periodista que marcó una época en TVE, Con sus memorables entrevistas y las actuaciones musicales de los mejores intérpretes de la época.
@@ -9695,7 +9681,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227120500 +0100" stop="20261227130500 +0100" channel="La 1">
+	<programme start="20261227115700 +0100" stop="20261227130500 +0100" channel="La 1">
     <title>Viaje al centro de la tele T9 · Más setenta y pop</title>
     <sub-title>2020 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Zapping) Segunda parte de un viaje musical por los grupos y solistas españoles y extranjeros que triunfaron en la década de los setenta. Tequila, Los Diablos, Tony Ronald, Miguel Ríos, Víctor Manuel y Ana Belén.
@@ -10238,7 +10224,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227113200 +0100" stop="20261227115500 +0100" channel="La 2">
+	<programme start="20261227113200 +0100" stop="20261227120100 +0100" channel="La 2">
     <title>Pueblo de Dios T19/20</title>
     <sub-title>1982 | TP | ★6.2/10</sub-title>
     <desc>(Cultural/Educativo,Religión) Programa religioso que ofrece reportajes sobre el trabajo que realizan ONG en Sudamérica.
@@ -10254,7 +10240,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227115500 +0100" stop="20261227123000 +0100" channel="La 2">
+	<programme start="20261227120100 +0100" stop="20261227123400 +0100" channel="La 2">
     <title>Un país en bicicleta. Diario de una ciclista · El final del camino de Carrascalejo a Guadalupe</title>
     <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Documentales,Viajes) Ainara Hernando retoma su camino hacia Guadalupe desde Carrascalejo. Visita una quesería artesanal y explora el mundo del "Oleoturismo" en Villuercas Ibores Jara.
@@ -10269,7 +10255,7 @@
 			<value>5.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227123000 +0100" stop="20261227130000 +0100" channel="La 2">
+	<programme start="20261227123400 +0100" stop="20261227130700 +0100" channel="La 2">
     <title>Un país en bicicleta. Diario de una ciclista · Badajoz en bicicleta: la vía verde de La Jayona</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Viajes) Ainara Hernando pedalea por la Vía Verde La Jayona en Badajoz, un recorrido que fusiona historia minera y belleza natural. Su viaje comienza en Fuente del Arco, donde se encuentra con el alcalde antes de adentrarse en la ruta.
@@ -10284,7 +10270,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227130000 +0100" stop="20261227133000 +0100" channel="La 2">
+	<programme start="20261227130700 +0100" stop="20261227133300 +0100" channel="La 2">
     <title>Flash Moda</title>
     <sub-title>2017 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Moda) Un repaso a toda la actualidad del mundo de las pasarelas de la mano de Nieves Álvarez.
@@ -10299,7 +10285,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227133000 +0100" stop="20261227140000 +0100" channel="La 2">
+	<programme start="20261227133300 +0100" stop="20261227140200 +0100" channel="La 2">
     <title>RTVE responde T26/27 E96</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Información,Economía) La Defensora de la Audiencia, Beatriz Ariño, atiende las quejas, reclamaciones y sugerencias de los usuarios de la Corporación en el programa RTVE Responde.
@@ -10310,7 +10296,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227140000 +0100" stop="20261227142000 +0100" channel="La 2">
+	<programme start="20261227140200 +0100" stop="20261227141800 +0100" channel="La 2">
     <title>¡Qué animal! T6 · Vulnerables</title>
     <sub-title>2021 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Naturaleza) El programa explora los peligros a los que se enfrentan los animales que viven en la alta montaña. Son especies especialmente vulnerables debido a las sequías, las lluvias torrenciales y el calor.
@@ -10325,9 +10311,9 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227142000 +0100" stop="20261227144500 +0100" channel="La 2">
+	<programme start="20261227141800 +0100" stop="20261227144700 +0100" channel="La 2">
     <title>El escarabajo verde T25 · Puesta en libertad</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Entretenimiento,Magacín) Más de la mitad de las gallinas ponedoras en España viven enjauladas. Tras la presión social impulsada por la iniciativa ciudadana End the Cage Age, Bruselas prepara una ley para prohibir las jaulas.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
@@ -10335,8 +10321,11 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261227144500 +0100" stop="20261227153500 +0100" channel="La 2">
+	<programme start="20261227144700 +0100" stop="20261227153500 +0100" channel="La 2">
     <title>Saber y ganar fin de semana T16 E506</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Programa concurso presentado por jordi hurtado.</desc>
@@ -11005,7 +10994,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227110900 +0100" stop="20261227124500 +0100" channel="Antena 3">
+	<programme start="20261227110900 +0100" stop="20261227125700 +0100" channel="Antena 3">
     <title>La Voz Kids: Grandes momentos T6 E7</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Música,Programa de música) Espacio que recoge las mejores actuaciones del concurso musical. También ofrece grandes momentos tras el escenario y las valoraciones de los asesores.
@@ -11019,7 +11008,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227124500 +0100" stop="20261227135500 +0100" channel="Antena 3">
+	<programme start="20261227125700 +0100" stop="20261227135600 +0100" channel="Antena 3">
     <title>Cocina abierta de Karlos Arguiñano T16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Cocina) Disfruta de los programas al completo de Karlos Arguiñano en ATRESplayer. Menús diarios, trucos de cocina, postres con Eva Arguiñano y la innovación de Joseba Arguiñano.
@@ -11035,7 +11024,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227135500 +0100" stop="20261227150000 +0100" channel="Antena 3">
+	<programme start="20261227135600 +0100" stop="20261227145900 +0100" channel="Antena 3">
     <title>La ruleta de la suerte T2026 E4606</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso en el que los participantes hacen girar una ruleta para obtener premios.
@@ -11046,7 +11035,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261227150000 +0100" stop="20261227154500 +0100" channel="Antena 3">
+	<programme start="20261227145900 +0100" stop="20261227154500 +0100" channel="Antena 3">
     <title>Antena 3 Noticias mediodía (Fin de semana)</title>
     <sub-title>★6.4/10</sub-title>
     <desc>(Información,Informativo) Edición del mediodía de los informativos del fin de semana de Antena 3, que sigue la estructura de los noticiarios diarios de la cadena. Las noticias acontecidas en las últimas horas son las protagonistas de este espacio.
@@ -11576,7 +11565,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227110300 +0100" stop="20261227123000 +0100" channel="Cuatro">
+	<programme start="20261227110300 +0100" stop="20261227123300 +0100" channel="Cuatro">
     <title>Viajeros Cuatro: La Palma y El Hierro</title>
     <sub-title>2021 | ⑦ | ★6.2/10</sub-title>
     <desc>(Documentales,Viajes) El programa redescubre La Palma y El Hierro en esta edición. En su recorrido por estas dos islas canarias, el equipo encabezado por Estefanía Masó recorre también Santa Cruz de La Palma, donde dará a conocer la tradicional Fiesta de los Indianos.
@@ -11590,7 +11579,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227123000 +0100" stop="20261227140000 +0100" channel="Cuatro">
+	<programme start="20261227123300 +0100" stop="20261227135700 +0100" channel="Cuatro">
     <title>Viajeros Cuatro: Marsella y Mónaco</title>
     <sub-title>2018 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Viajes) "Viajeros Cuatro" explora el glamour de Mónaco, uno paraíso para las mayores fortunas del planeta, y la multiculturalidad de Marsella, conocida como la Marrakech de Francia (01/08/2018).
@@ -11606,7 +11595,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227140000 +0100" stop="20261227145500 +0100" channel="Cuatro">
+	<programme start="20261227135700 +0100" stop="20261227145500 +0100" channel="Cuatro">
     <title>Noticias Cuatro fin de semana</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Diego Arce y Marta Reyero presentan el informativo de Cuatro durante el fin de semana, repasando las últimas noticias sucedidas en todos los ámbitos.
@@ -11618,7 +11607,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227145500 +0100" stop="20261227151500 +0100" channel="Cuatro">
+	<programme start="20261227145500 +0100" stop="20261227151700 +0100" channel="Cuatro">
     <title>ElDesmarque de Cuatro mediodía fin de semana</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Espacio que repasa la actualidad futbolística.
@@ -11629,7 +11618,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227151500 +0100" stop="20261227153000 +0100" channel="Cuatro">
+	<programme start="20261227151700 +0100" stop="20261227153000 +0100" channel="Cuatro">
     <title>El tiempo</title>
     <sub-title>2017 | ★6.0/10</sub-title>
     <desc>(Información,Meteorología) Espacio informativo que ofrece la previsión meteorológica.
@@ -11642,12 +11631,43 @@
 		</star-rating>
 	</programme>
 	<programme start="20261227153000 +0100" stop="20261227180000 +0100" channel="Cuatro">
-    <title>Cine</title>
-    <desc>Programa por determinar...</desc>
+    <title>Dungeons &amp; Dragons: honor entre ladrones</title>
+    <sub-title>2023 | ⑫ | ★7.2/10</sub-title>
+    <desc>(Cine,Fantástico) Los honorables ladrones Edgin y Holga esperan conseguir un indulto que los saque de su helada cárcel y les ayude a reencontrarse con la hija de Edgin y con la malvada hechicera Sofina, cuya trampa los llevó a prisión por hurto mayor y engaño.
+· País: Australia, Canadá, Estados Unidos, Islandia y Reino Unido
+· Dirección: John Francis Daley, Jonathan Goldstein.
+· Reparto: Chris Pine, Michelle Rodriguez, Hugh Grant, Regé-Jean Page, Sophia Lillis, Justice Smith, Daisy Head, Chloe Coleman.
+· Guion: John Francis Daley, Jonathan Goldstein, Chris McKay, Michael Gilio.
+· Música: Lorne Balfe.
+· Producción: Brian Goldner, Jeremy Latcham.
+· Productora: Paramount Pictures, Allspark Pictures.</desc>
+    <category>Cine, Fantástico</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFOXGEF2200085" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.2/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227180000 +0100" stop="20261227200000 +0100" channel="Cuatro">
-    <title>Cine</title>
-    <desc>Programa por determinar...</desc>
+    <title>Astérix y Obélix al servicio de su majestad</title>
+    <sub-title>2012 | TP | ★6.4/10</sub-title>
+    <desc>(Cine,Aventuras) Un pequeño poblado bretón resiste obstinadamente el acoso de las tropas romanas de César. Pero cuando sus fuerzas comienzan a debilitarse, su reina, Cordelaia, envia a su oficial más leal, Buentórax, a la Galia para pedir ayuda a Astérix y Obélix.
+· País: España, Francia, Hungría e Italia
+· Dirección: Laurent Tirard.
+· Reparto: Gérard Depardieu, Edouard Baer, Guillaume Gallienne, Valérie Lemercier, Vincent Lacoste, Catherine Deneuve, Tristán Ulloa, Fabrice Luchini, Jean Rochefort, Götz Otto, Atmen Kelif, Neri Marcoré, Niccolò Senni, Luchini Fabrice.
+· Guion: Grégoire Vigneron.
+· Música: Klaus Badelt.
+· Productora: Fidélité Films, Lucky Red, Wild Bunch.</desc>
+    <category>Cine, Aventuras</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MC4F973603" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227200000 +0100" stop="20261227205500 +0100" channel="Cuatro">
     <title>Noticias Cuatro fin de semana</title>
@@ -12006,7 +12026,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227114300 +0100" stop="20261227150000 +0100" channel="Telecinco">
+	<programme start="20261227114300 +0100" stop="20261227145900 +0100" channel="Telecinco">
     <title>Got Talent España T11 E6</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.
@@ -12021,7 +12041,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227150000 +0100" stop="20261227153000 +0100" channel="Telecinco">
+	<programme start="20261227145900 +0100" stop="20261227153000 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Informativo) Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.
@@ -12119,7 +12139,7 @@
 	</programme>
 	<programme start="20261227220000 +0100" stop="20261228020000 +0100" channel="Telecinco">
     <title>Gran Hermano VIP. Noche de confesiones T9 E6</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Telerrealidad) Los famosos de Gran Hermano VIP se enfrentan a revelaciones íntimas, viejas rencillas y emociones a flor de piel. Entre secretos, sorpresas y tensiones, la convivencia se transforma y surgen giros que pueden cambiar el destino del reality.
 · País: España</desc>
     <category>Entretenimiento, Telerrealidad</category>
@@ -12127,6 +12147,9 @@
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261228020000 +0100" stop="20261228022500 +0100" channel="Telecinco">
     <title>Gran Madrid Show</title>
@@ -12473,7 +12496,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261227104700 +0100" stop="20261227120000 +0100" channel="La Sexta">
+	<programme start="20261227104700 +0100" stop="20261227115400 +0100" channel="La Sexta">
     <title>Equipo de investigación</title>
     <sub-title>2025 | ⑦ | ★6.0/10</sub-title>
     <desc>(Información,Reportaje) Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.
@@ -12489,7 +12512,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227120000 +0100" stop="20261227125500 +0100" channel="La Sexta">
+	<programme start="20261227115400 +0100" stop="20261227125400 +0100" channel="La Sexta">
     <title>Equipo de investigación</title>
     <sub-title>2025 | ⑦ | ★6.0/10</sub-title>
     <desc>(Información,Reportaje) Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.
@@ -12505,7 +12528,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227125500 +0100" stop="20261227140000 +0100" channel="La Sexta">
+	<programme start="20261227125400 +0100" stop="20261227135500 +0100" channel="La Sexta">
     <title>Equipo de investigación</title>
     <sub-title>2025 | ⑦ | ★6.0/10</sub-title>
     <desc>(Información,Reportaje) Gloria Serra presenta este programa semanal que ofrece diferentes reportajes de investigación periodística centrados en temas de actualidad.
@@ -12521,7 +12544,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227140000 +0100" stop="20261227150500 +0100" channel="La Sexta">
+	<programme start="20261227135500 +0100" stop="20261227150300 +0100" channel="La Sexta">
     <title>laSexta Noticias Fin de Semana</title>
     <sub-title>2014 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Informativo que resume lo más destacado del día de la mano de Ana Cuesta.
@@ -12533,7 +12556,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261227150500 +0100" stop="20261227151500 +0100" channel="La Sexta">
+	<programme start="20261227150300 +0100" stop="20261227151500 +0100" channel="La Sexta">
     <title>laSexta Deportes Fin de Semana</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Deportes) Un espacio que recoge toda la actualidad deportiva de cada jornada. El programa, presentado porÓscar Rincón, ofrece la más completa información del fútbol, el mejor baloncesto nacional e internacional y la Fórmula 1.
@@ -14825,7 +14848,6 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICT911447" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -14842,7 +14864,6 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICT911448" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -14859,7 +14880,6 @@
 · Música: Guillermo Maestro, Miguel Ruiz de Elvira.
 · Productora: Globomedia.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MFDFICF911449" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
@@ -18210,7 +18230,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227111600 +0100" stop="20261227114200 +0100" channel="Teledeporte">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>DIRECTO Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -18254,8 +18274,8 @@
 		</rating>
 	</programme>
 	<programme start="20261227125900 +0100" stop="20261227132500 +0100" channel="Teledeporte">
-    <title>Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - PSG</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -18263,12 +18283,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227132500 +0100" stop="20261227145500 +0100" channel="Teledeporte">
-    <title>DIRECTO Namur T26/27 · Copa del mundo de ciclocrós F</title>
+    <title>Copa del mundo de ciclocrós F T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Lucinda Brand se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -18279,7 +18296,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227145500 +0100" stop="20261227164800 +0100" channel="Teledeporte">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -18290,8 +18307,8 @@
 		</rating>
 	</programme>
 	<programme start="20261227164800 +0100" stop="20261227170700 +0100" channel="Teledeporte">
-    <title>Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -18299,9 +18316,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227170700 +0100" stop="20261227172500 +0100" channel="Teledeporte">
-    <title>Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -18348,7 +18368,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227203800 +0100" stop="20261227212600 +0100" channel="Teledeporte">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -18414,7 +18434,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227233400 +0100" stop="20261228000000 +0100" channel="Teledeporte">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -18467,7 +18487,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261228055000 +0100" stop="20261228060000 +0100" channel="Teledeporte">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -18639,8 +18659,8 @@
 		</rating>
 	</programme>
 	<programme start="20261227130000 +0100" stop="20261227133000 +0100" channel="Replay">
-    <title>Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - PSG</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -18648,13 +18668,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>10.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261227133000 +0100" stop="20261227140000 +0100" channel="Replay">
-    <title>Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -18662,9 +18679,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227140000 +0100" stop="20261227143000 +0100" channel="Replay">
-    <title>Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -18706,8 +18726,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261227160000 +0100" stop="20261227163000 +0100" channel="Replay">
-    <title>Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -18715,9 +18735,12 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227163000 +0100" stop="20261227170000 +0100" channel="Replay">
-    <title>Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -18808,7 +18831,7 @@
 		</rating>
 	</programme>
 	<programme start="20261227203000 +0100" stop="20261227210000 +0100" channel="Replay">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -19592,7 +19615,7 @@
 	</programme>
 	<programme start="20261227223000 +0100" stop="20261227230000 +0100" channel="24 Horas">
     <title>El escarabajo verde T25 · Puesta en libertad</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Entretenimiento,Magacín) Más de la mitad de las gallinas ponedoras en España viven enjauladas. Tras la presión social impulsada por la iniciativa ciudadana End the Cage Age, Bruselas prepara una ley para prohibir las jaulas.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
@@ -19600,6 +19623,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227230000 +0100" stop="20261227233000 +0100" channel="24 Horas">
     <title>Noticias 24H</title>
@@ -24289,7 +24315,6 @@
 · País: Canadá y Estados Unidos
 · Reparto: Hilary Farr, David Visentin.</desc>
     <category>Entretenimiento, Telerrealidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIT4491793" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24301,7 +24326,6 @@
 · País: Canadá y Estados Unidos
 · Reparto: Hilary Farr, David Visentin.</desc>
     <category>Ocio y Aficiones, Decoración</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1317121" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24316,7 +24340,7 @@
 · País: Canadá y Estados Unidos
 · Reparto: Hilary Farr, David Visentin.</desc>
     <category>Ocio y Aficiones, Decoración</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1317113" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIT1317113" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24331,7 +24355,7 @@
 · País: Canadá y Estados Unidos
 · Reparto: Hilary Farr, David Visentin.</desc>
     <category>Ocio y Aficiones, Decoración</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIF1317115" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MDIVINIT1317115" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -26859,16 +26883,15 @@
 	</programme>
 	<programme start="20261227094500 +0100" stop="20261227104000 +0100" channel="Energy">
     <title>Scorpion T2 E24 · Con Toby o sin Toby</title>
-    <sub-title>2015 | ⑦ | ★6.0/10</sub-title>
+    <sub-title>2015 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) El equipo corre contra el tiempo para detener a un exmiembro inestable de Scorpion, Mark Collins, que secuestra y amenaza con matar a Toby si no se cumplen sus demandas.
 · País: Estados Unidos
 · Dirección: Nick Santora.
 · Reparto: Ari Stidham, Eddie Kaye Thomas, Katharine McPhee, Elyes Gabel, Robert Patrick, Jadyn Wong.
 · Productora: K/O Paper Products, Blackjack Productions, Perfect Storm Entertainment.</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1281765" />
 		<rating system="ES">
-			<value>7</value>
+			<value>12</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
@@ -26876,16 +26899,15 @@
 	</programme>
 	<programme start="20261227104000 +0100" stop="20261227113500 +0100" channel="Energy">
     <title>Scorpion T3 E1 · Guerra Civil</title>
-    <sub-title>2016 | ⑦ | ★6.4/10</sub-title>
+    <sub-title>2016 | ⑫ | ★6.4/10</sub-title>
     <desc>(Series,Drama) El equipo Scorpion debe dejar a un lado sus problemas personales y sentimentales cuando unos hackers anónimos, con motivos desconocidos, toman el control de aviones militares.
 · País: Estados Unidos
 · Dirección: Nick Santora.
 · Reparto: Eddie Kaye Thomas, Katharine McPhee, Elyes Gabel, Robert Patrick, Jadyn Wong, Ari Stidham.
 · Productora: K/O Paper Products, Blackjack Productions, Perfect Storm Entertainment.</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1335325" />
 		<rating system="ES">
-			<value>7</value>
+			<value>12</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
@@ -26893,16 +26915,15 @@
 	</programme>
 	<programme start="20261227113500 +0100" stop="20261227124000 +0100" channel="Energy">
     <title>Scorpion T3 E2 · Más Guerra Civil</title>
-    <sub-title>2016 | ⑦ | ★4.8/10</sub-title>
+    <sub-title>2016 | ⑫ | ★4.8/10</sub-title>
     <desc>(Series,Drama) Justo cuando el equipo Scorpion avanza contra los piratas informáticos que controlan las armas navales estadounidenses, descubren que también se han apoderado de un submarino nuclear.
 · País: Estados Unidos
 · Dirección: Nick Santora.
 · Reparto: Eddie Kaye Thomas, Katharine McPhee, Elyes Gabel, Robert Patrick, Jadyn Wong, Ari Stidham.
 · Productora: K/O Paper Products, Blackjack Productions, Perfect Storm Entertainment.</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1335326" />
 		<rating system="ES">
-			<value>7</value>
+			<value>12</value>
 		</rating>
 		<star-rating system="ES">
 			<value>4.8/10</value>
@@ -26910,15 +26931,14 @@
 	</programme>
 	<programme start="20261227124000 +0100" stop="20261227134000 +0100" channel="Energy">
     <title>Mentes criminales T15 E5 · Fantasma</title>
-    <sub-title>2019 | ⑯ | ★6.4/10</sub-title>
+    <sub-title>2019 | ⑫ | ★6.4/10</sub-title>
     <desc>(Series,Policíaca) Tras una serie de terribles tiroteos, el equipo viaja a Des Plaines, Illinois, para investigar lo que parece ser un asesino en serie imitador.
 · País: Estados Unidos
 · Reparto: Matthew Gray Gubler, Lola Glaudini, Mandy Patinkin, Shemar Moore, Thomas Gibson, A.J. Cook.
 · Productora: Touchstone Television, Paramount Television, Paramount Network Television Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1757154" />
 		<rating system="ES">
-			<value>16</value>
+			<value>12</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
@@ -26932,7 +26952,7 @@
 · Reparto: Matthew Gray Gubler, Lola Glaudini, Mandy Patinkin, Shemar Moore, Thomas Gibson, A.J. Cook.
 · Productora: Touchstone Television, Paramount Television, Paramount Network Television Productions.</desc>
     <category>Series, Policíaca</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYF1757155" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MENERGYT1757155" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -27693,7 +27713,6 @@
 · Guion: Marcello Olivieri, Luca Biglione, Marco Barboni.
 · Productora: R.T.I. (RADIO TELEVISION INTERAMERICANA S.A.), DAP Italy, HDNM Entertainment, RTI.</desc>
     <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MBEMADT4245723" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31222,7 +31241,7 @@
 	</programme>
 	<programme start="20261228025300 +0100" stop="20261228034200 +0100" channel="Ten">
     <title>Dateline en español</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Actualidad) Episodios clásicos de Dateline NBC, con misterios cautivadores de crímenes reales, documentales impactantes e investigaciones a fondo.
 · País: Estados Unidos</desc>
     <category>Documentales, Actualidad</category>
@@ -31231,12 +31250,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228034200 +0100" stop="20261228042800 +0100" channel="Ten">
     <title>Dateline en español</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Actualidad) Episodios clásicos de Dateline NBC, con misterios cautivadores de crímenes reales, documentales impactantes e investigaciones a fondo.
 · País: Estados Unidos</desc>
     <category>Documentales, Actualidad</category>
@@ -31245,12 +31264,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228042800 +0100" stop="20261228051400 +0100" channel="Ten">
     <title>Dateline en español</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Actualidad) Episodios clásicos de Dateline NBC, con misterios cautivadores de crímenes reales, documentales impactantes e investigaciones a fondo.
 · País: Estados Unidos</desc>
     <category>Documentales, Actualidad</category>
@@ -31259,12 +31278,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228051400 +0100" stop="20261228060000 +0100" channel="Ten">
     <title>Dateline en español</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Actualidad) Episodios clásicos de Dateline NBC, con misterios cautivadores de crímenes reales, documentales impactantes e investigaciones a fondo.
 · País: Estados Unidos</desc>
     <category>Documentales, Actualidad</category>
@@ -31273,7 +31292,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228060000 +0100" stop="20261228064300 +0100" channel="Ten">
@@ -39352,7 +39371,7 @@
 	</programme>
 	<programme start="20261227153500 +0100" stop="20261227172000 +0100" channel="TV3">
     <title>Muerte en el lago T1 E18 · Apnea</title>
-    <sub-title>2024 | ⑫</sub-title>
+    <sub-title>2024 | ⑫ | ★10.0/10</sub-title>
     <desc>(Series,Drama) Serie policíaca protagonizada po los detectives Oberländer y Zeiler que investigan casos de asesinato.
 · País: Alemania y Austria
 · Dirección: Michael Schneider.
@@ -39364,6 +39383,9 @@
 		<rating system="ES">
 			<value>12</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261227172000 +0100" stop="20261227190000 +0100" channel="TV3">
     <title>Muerte en el lago T1 E19 · El Messies</title>
@@ -43389,14 +43411,14 @@
 	</programme>
 	<programme start="20261228205000 +0100" stop="20261228213000 +0100" channel="TV Canaria">
     <title>Canarias. Tierra de volcanes</title>
-    <sub-title>2021 | ★6.4/10</sub-title>
+    <sub-title>2021 | ★6.2/10</sub-title>
     <desc>(Documentales,Naturaleza) Canarias es un archipiélago de gran interés desde el punto de vista de la geología.
 · País: España
 · Dirección: Sergio Negrín Sacramento.</desc>
     <category>Documentales, Naturaleza</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/MCANARF1947556" />
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228213000 +0100" stop="20261228221000 +0100" channel="TV Canaria">
@@ -44591,7 +44613,7 @@
 	</programme>
 	<programme start="20261227215000 +0100" stop="20261227220000 +0100" channel="M+ Clásicos">
     <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
 · País: España</desc>
     <category>Entretenimiento</category>
@@ -44600,7 +44622,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.4/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261227220000 +0100" stop="20261227233300 +0100" channel="M+ Clásicos">
@@ -46652,7 +46674,7 @@
 	</programme>
 	<programme start="20261228031500 +0100" stop="20261228050100 +0100" channel="M+ Indie">
     <title>Directoras sin piedad</title>
-    <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2025 | ⑯ | ★5.8/10</sub-title>
     <desc>(Documentales,Documental cine) "La verdad es que las mujeres hacen las películas más duras", le dijo la directora de culto Kira Muratova a la cineasta Isa Willinger al comienzo de su carrera. En el documental Isa se cuestiona si las mujeres hacen películas más duras que los hombres.
 · País: Alemania
 · Dirección: Isabella Willinger.
@@ -46663,7 +46685,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228050100 +0100" stop="20261228064700 +0100" channel="M+ Indie">
@@ -46686,7 +46708,7 @@
 	</programme>
 	<programme start="20261228064700 +0100" stop="20261228081500 +0100" channel="M+ Indie">
     <title>La herencia del mal</title>
-    <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2025 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Thriller) En los páramos de North Yorkshire, durante la época victoriana, Mary Stevens, una mujer maorí que busca la verdad sobre su familia, llega a Hawkser Manor. En sus sombríos pasillos, aparecen visiones ancestrales que revelan un misterio aterrador.
 · País: Nueva Zelanda y Reino Unido
 · Dirección: Taratoa Stappard.
@@ -46698,7 +46720,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228081500 +0100" stop="20261228105400 +0100" channel="M+ Indie">
@@ -47521,7 +47543,7 @@
 	</programme>
 	<programme start="20261227101400 +0100" stop="20261227102300 +0100" channel="M+ Originales">
     <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
 · País: España</desc>
     <category>Entretenimiento</category>
@@ -47530,7 +47552,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.4/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261227102300 +0100" stop="20261227110000 +0100" channel="M+ Originales">
@@ -48274,7 +48296,7 @@
 	</programme>
 	<programme start="20261228173300 +0100" stop="20261228174100 +0100" channel="M+ Originales">
     <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
 · País: España</desc>
     <category>Entretenimiento</category>
@@ -48283,7 +48305,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.4/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228174100 +0100" stop="20261228190200 +0100" channel="M+ Originales">
@@ -62910,14 +62932,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261227130852 +0000" stop="20261227151750 +0000" channel="Sony One Hits Comedia">
-    <title>Con Derecho A Roce</title>
-    <desc>Una cazatalentos y su nuevo cliente, ambos salidos de sendas relaciones desastrosas, hacen un pacto: serán "amigos con derecho a roce". Y</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1585702342_0_20260130T004647085Z_106_imageprocessorclient-tvplus-linear-85d7d49859-5pt4p.jpeg"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
   <programme start="20261227151750 +0000" stop="20261227172332 +0000" channel="Sony One Hits Comedia">
     <title>Dos Familias Y Una Boda</title>
     <desc>Dos familias de clases sociales muy diferentes chocan cuando se reúnen para celebrar una boda.</desc>
@@ -62936,18 +62950,16 @@
     <desc>Cantinflas es un agente de policía que debe mantener el orden en la ciudad, pero la diversión está asegurada cuando las cosas empiezan a d</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1255923713_0_20251014T032949031Z_126_imageprocessorclient-tvplus-linear-5db7c6bc99-qhr8k.png"/>
   </programme>
-  <programme start="20261227133747 +0000" stop="20261227153255 +0000" channel="Sony One Hits Acción">
-    <title>Resident Evil</title>
-    <sub-title>Venganza</sub-title>
-    <desc>El mortífero virus T de la Corporación Umbrella se extiende por el planeta y transforma a gente común y corriente en legiones de muertos v</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1481138039_4_20251227T045943872Z_51_imageprocessorclient-tvplus-linear-85d7d49859-9m9zg.png"/>
+  <programme start="20261227215618 +0000" stop="20261228001005 +0000" channel="Sony One Hits Comedia">
+    <title>Desmadre De Padre</title>
+    <desc>Cuando todavía era un adolescente, Donny (Adam Sandler) tuvo un hijo, Todd (Andy Samberg), al que crió como padre soltero hasta que cumpli</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869257527_3_20250508T202420082Z_50_imageprocessorclient-tvplus-linear-6fb5b47f79-hws2j.png"/>
     <rating>
-      <value>12</value>
+      <value>18</value>
     </rating>
   </programme>
   <programme start="20261227153255 +0000" stop="20261227172850 +0000" channel="Sony One Hits Acción">
-    <title>Resident Evil</title>
-    <sub-title>Ultratumba</sub-title>
+    <title>Resident Evil: Ultratumba</title>
     <desc>Alice (Milla Jovovich) está de vuelta en la cuarta entrega de la saga Resident Evil.  Ahora, sin poderes superhumanos, se unirá a sus comp</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1481174926_0_20251227T045933559Z_94_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.png"/>
     <rating>
@@ -62968,6 +62980,14 @@
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1552240498_1_20260115T205212026Z_120_imageprocessorclient-tvplus-linear-85d7d49859-mxj4d.jpeg"/>
     <rating>
       <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261227212732 +0000" stop="20261227235732 +0000" channel="Sony One Hits Acción">
+    <title>La Leyenda Del Zorro</title>
+    <desc>¡El justiciero de la capa original ha regresado! Antonio Banderas y la ganadora del Oscar(r) Catherine Zeta-Jones (2002, mejor actriz de r</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2160047839_0_20260902T193323736Z_22_imageprocessorclient-tvplus-linear-b5879c6c6-ntrtq.jpeg"/>
+    <rating>
+      <value>7</value>
     </rating>
   </programme>
 	<programme start="20261227064500 +0100" stop="20261227073000 +0100" channel="National Geographic">
@@ -70768,7 +70788,7 @@
 	</programme>
 	<programme start="20261228090300 +0100" stop="20261228093200 +0100" channel="BBC Earth">
     <title>Fauna letal: Uganda</title>
-    <sub-title>TP | ★5.8/10</sub-title>
+    <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) El zoólogo británico Steve Backshall recorre los cinco continentes en busca de los 60 animales más letales del mundo. Backshall se adentrará en desiertos, selvas, ciénagas... para descubrir el hábitat de conocidos y sorprendentes depredadores.
 · País: Reino Unido
 · Dirección: Gavin Boyland, Nikki Waldron.</desc>
@@ -70778,7 +70798,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228093200 +0100" stop="20261228100100 +0100" channel="BBC Earth">
@@ -70995,7 +71015,7 @@
 	</programme>
 	<programme start="20261228192400 +0100" stop="20261228195300 +0100" channel="BBC Earth">
     <title>Fauna letal: Uganda</title>
-    <sub-title>TP | ★5.8/10</sub-title>
+    <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) El zoólogo británico Steve Backshall recorre los cinco continentes en busca de los 60 animales más letales del mundo. Backshall se adentrará en desiertos, selvas, ciénagas... para descubrir el hábitat de conocidos y sorprendentes depredadores.
 · País: Reino Unido
 · Dirección: Gavin Boyland, Nikki Waldron.</desc>
@@ -71005,7 +71025,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261228195300 +0100" stop="20261228202200 +0100" channel="BBC Earth">
@@ -79108,27 +79128,6 @@
 			<value>4.1/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261227105715 +0000" stop="20261227123203 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>El heredero del billón de dólares</title>
-    <episode-num system="original-air-date">19770303000000 +0000</episode-num>
-    <desc>Guido Falcone tiene que viajar, dentro de veinte días, a San Francisco desde su Italia natal para reclamar su herencia de un billón de dólares.</desc>
-    <icon src="https://images.pluto.tv/episodes/695b88d16a5d6e3860f6034a/poster_1767606482877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19770303</date>
-    <series-id system="pluto">695b88d06a5d6e3860f6032a</series-id>
-    <category>Movie</category>
-    <category>Comedy</category>
-  </programme>
-  <programme start="20261227123203 +0000" stop="20261227141343 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>Hiena salvaje</title>
-    <episode-num system="original-air-date">19790101000000 +0000</episode-num>
-    <desc>Shing Lung (Jackie Chan) pasó toda su niñez aprendiendo el estilo secreto de Kung Fu de su abuelo. Su abuelo siempre lo advirtió de mantener el secreto del arte, pero Lung nunca rechazaba una pelea, lo que originó desastrosos resultados.</desc>
-    <icon src="https://images.pluto.tv/episodes/655cc5f22085480014d22ab2/poster_1769188322194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19790101</date>
-    <series-id system="pluto">655cc5f02085480014d22a94</series-id>
-    <category>Action</category>
-    <category>Movie</category>
-    <category>Action Comedies</category>
-  </programme>
   <programme start="20261227141343 +0000" stop="20261227153905 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El super chef</title>
     <episode-num system="original-air-date">19970131000000 +0000</episode-num>
@@ -79137,8 +79136,8 @@
     <date>19970131</date>
     <series-id system="pluto">655cbee81d1d8e00135eca20</series-id>
     <category>Action</category>
-    <category>Movie</category>
     <category>Action Comedies</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261227153905 +0000" stop="20261227173430 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Jui kuen - El Mono Borracho en el Ojo del Tigre</title>
@@ -79167,9 +79166,9 @@
     <icon src="https://images.pluto.tv/episodes/6ad79f804452050dd5ffa61f/poster_1792515969243.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6ad79f804452050dd5ffa600</series-id>
-    <category>Adventure</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261227210044 +0000" stop="20261227223958 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>12 balas</title>
@@ -79178,9 +79177,9 @@
     <icon src="https://images.pluto.tv/episodes/69d8b941fe5af36223220651/poster_1775810882874.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">69d8b940fe5af36223220630</series-id>
-    <category>Adventure</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261227223958 +0000" stop="20261228001558 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>The Substitute 3: Winner Takes All ES</title>
@@ -79199,9 +79198,9 @@
     <icon src="https://images.pluto.tv/episodes/6ae0b9a3a586c4b3c91de003/poster_1793112484346.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6ae0b9a3a586c4b3c91ddfe4</series-id>
-    <category>Adventure</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261228013846 +0000" stop="20261228031355 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Indomable</title>
@@ -79223,14 +79222,23 @@
     <category>Action</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261227114208 +0000" stop="20261227132208 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Megashark Vs. Kolossus</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>En busca de una nueva fuente de energía, los rusos despiertan accidentalmente el Kolossus – un robot gigante de la Guerra Fría. Al mismo tiempo, aparece un nuevo Mega Shark, amenazando la seguridad mundial.</desc>
-    <icon src="https://images.pluto.tv/episodes/603cf12c4d8d87001aaa9124/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">603cf12b4d8d87001aaa911e</series-id>
-    <category>Science fiction</category>
+  <programme start="20261228045655 +0000" stop="20261228062355 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Mentira de familias</title>
+    <episode-num system="original-air-date">20170101000000 +0000</episode-num>
+    <desc>Después de que sus padres murieran en lo que parece un accidente de coche, Emily y sus hermanos menores se mudan a un pequeño pueblo de Luisiana. Pronto comienzan a suceder cosas extrañas, dando a los hermanos la sensación de que están siendo observados.</desc>
+    <icon src="https://images.pluto.tv/episodes/6389eb952da7ac0013987318/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170101</date>
+    <series-id system="pluto">6389eb932da7ac0013987310</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261228062355 +0000" stop="20261228082755 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Más Allá De La Onda Expansiva</title>
+    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
+    <desc>Un artificiero inculpado decide escapar de la vigilancia policial para tratar de descubrir la verdad</desc>
+    <icon src="https://images.pluto.tv/episodes/64103a61183a5400136fa8f4/poster_1768606205128.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20200101</date>
+    <series-id system="pluto">64103a60183a5400136fa8d5</series-id>
     <category>Action</category>
     <category>Movie</category>
   </programme>
@@ -79251,8 +79259,8 @@
     <icon src="https://images.pluto.tv/episodes/608fa38b6a72b000130cc8ae/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20140101</date>
     <series-id system="pluto">608fa3896a72b000130cc8a8</series-id>
-    <category>Science fiction</category>
     <category>Action</category>
+    <category>Science fiction</category>
     <category>Movie</category>
   </programme>
   <programme start="20261227164828 +0000" stop="20261227182347 +0000" channel="5f6a38eaa5b68b0007a00e7a">
@@ -79273,8 +79281,8 @@
     <date>20100101</date>
     <series-id system="pluto">603cf1264d8d87001aaa9099</series-id>
     <category>Action</category>
-    <category>Movie</category>
     <category>Deadly Disasters</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261227200447 +0000" stop="20261227214247 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Jurassic Games</title>
@@ -79283,9 +79291,9 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b7734aa70a001a4fd419/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">5fe9b7724aa70a001a4fd413</series-id>
-    <category>Adventure</category>
-    <category>Science fiction</category>
     <category>Movie</category>
+    <category>Science fiction</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261227214247 +0000" stop="20261228010207 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Hijos de Dune</title>
@@ -79304,8 +79312,8 @@
     <icon src="https://images.pluto.tv/episodes/636a6ef63cd246001343e17c/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">636a6ef53cd246001343e174</series-id>
-    <category>Science fiction</category>
     <category>Action</category>
+    <category>Science fiction</category>
     <category>Movie</category>
   </programme>
   <programme start="20261228022907 +0000" stop="20261228045752 +0000" channel="5f6a38eaa5b68b0007a00e7a">
@@ -79315,29 +79323,29 @@
     <icon src="https://images.pluto.tv/episodes/6abfae22e92f4736330608a1/poster_1790946918115.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">6abfae22e92f473633060882</series-id>
-    <category>Adventure</category>
+    <category>Movie</category>
     <category>Action</category>
+    <category>Adventure</category>
+  </programme>
+  <programme start="20261228045752 +0000" stop="20261228063130 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Batalla espacial: La armada ataca</title>
+    <episode-num system="original-air-date">20210112000000 +0000</episode-num>
+    <desc>En 2420, después de que una raza de alienígenas y poderosos magos esclavizaran a gran parte de la humanidad, un grupo de rebeldes organiza un contraataque pilotando una flota de naves espaciales.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abfbfeab60195e27ee6b837/poster_1790951403704.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20210112</date>
+    <series-id system="pluto">6abfbfeab60195e27ee6b818</series-id>
+    <category>Science fiction</category>
     <category>Movie</category>
   </programme>
-  <programme start="20261227105531 +0000" stop="20261227122308 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Campus Code</title>
-    <episode-num system="original-air-date">20130213000000 +0000</episode-num>
-    <desc>Un grupo de estudiantes lucha contra fuerzas desconocidas en su campus para encontrar respuestas.</desc>
-    <icon src="https://images.pluto.tv/episodes/68ff8a63fa0f5ccff5b552b0/poster_1761597675050.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20130213</date>
-    <series-id system="pluto">68ff8a62fa0f5ccff5b55291</series-id>
+  <programme start="20261228063130 +0000" stop="20261228080713 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>White Space</title>
+    <episode-num system="original-air-date">20151211000000 +0000</episode-num>
+    <desc>La tripulación de una nave pesquera espacial se enfrenta a una criatura cósmica gigantesca y mortal mientras opera en un sector inexplorado del espacio.</desc>
+    <icon src="https://images.pluto.tv/episodes/6abfe3109abe27364cf23354/poster_1790960403326.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20151211</date>
+    <series-id system="pluto">6abfe3109abe27364cf23335</series-id>
+    <category>Science fiction</category>
     <category>Movie</category>
-    <category>Thriller</category>
-  </programme>
-  <programme start="20261227122308 +0000" stop="20261227142651 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Beyond The Edge</title>
-    <episode-num system="original-air-date">20170207000000 +0000</episode-num>
-    <desc>Un científico y un piloto se ofrecen voluntarios para una misión de alto nivel destinada a llegar al fin del universo. Después de 13 años, la nave se estrella en el fin del universo y se adentra en lo desconocido.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a2827a5a87694f996fd4c17/poster_1781016486208.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20170207</date>
-    <series-id system="pluto">6a2827a3a87694f996fd4bf7</series-id>
-    <category>Movie</category>
-    <category>Thriller</category>
   </programme>
   <programme start="20261227142651 +0000" stop="20261227164320 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El duodécimo hombre</title>
@@ -79357,8 +79365,8 @@
     <icon src="https://images.pluto.tv/episodes/6389eb952da7ac0013987318/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">6389eb932da7ac0013987310</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261227181020 +0000" stop="20261227194426 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Hierro 3</title>
@@ -79368,8 +79376,8 @@
     <date>20050429</date>
     <series-id system="pluto">698b0a112d86f8753525c964</series-id>
     <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261227194426 +0000" stop="20261227211544 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El Arco</title>
@@ -79379,8 +79387,8 @@
     <date>20050512</date>
     <series-id system="pluto">698472938c4cf95f2a3c4ad6</series-id>
     <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261227211544 +0000" stop="20261227225926 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El fantasma rojo</title>
@@ -79389,9 +79397,9 @@
     <icon src="https://images.pluto.tv/episodes/6abfaad5e92f47363302302f/poster_1790946099280.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6abfaad5e92f473633023010</series-id>
-    <category>Adventure</category>
-    <category>Action</category>
     <category>Movie</category>
+    <category>Action</category>
+    <category>Adventure</category>
   </programme>
   <programme start="20261227225926 +0000" stop="20261228004524 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Selección natural</title>
@@ -79400,8 +79408,8 @@
     <icon src="https://images.pluto.tv/episodes/6abfb4aa73415cc4ae2b5855/poster_1790948523527.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6abfb4aa73415cc4ae2b5836</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261228004524 +0000" stop="20261228020811 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>La mente de Menno</title>
@@ -79410,8 +79418,8 @@
     <icon src="https://images.pluto.tv/episodes/6a219ccd7918fece01f03351/poster_1780588095441.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a219ccc7918fece01f03331</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261228020811 +0000" stop="20261228043044 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>El gran golpe</title>
@@ -79420,28 +79428,27 @@
     <icon src="https://images.pluto.tv/episodes/698b0658aa2e52840230d770/poster_1770718837379.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120725</date>
     <series-id system="pluto">698b0656aa2e52840230d750</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
-  </programme>
-  <programme start="20261227104357 +0000" stop="20261227125841 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>The Ghost Writer</title>
-    <episode-num system="original-air-date">20100218000000 +0000</episode-num>
-    <desc>El cineasta Roman Polanski aumenta el suspense en un thriller sobre un escritor (Ewan McGregor) que redacta las memorias de un ex primer ministro (Pierce Brosnan).</desc>
-    <icon src="https://images.pluto.tv/episodes/6735d3ffb7ea5e0013a6a2e2/poster_1781251202413.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20100218</date>
-    <series-id system="pluto">6735d3fdb7ea5e0013a6a2c0</series-id>
     <category>Movie</category>
-    <category>Thriller</category>
   </programme>
-  <programme start="20261227125841 +0000" stop="20261227145141 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>Mi pie izquierdo</title>
-    <episode-num system="original-air-date">19890101000000 +0000</episode-num>
-    <desc>Ganadora de Oscars (1989): Mejor Actor y Actriz secundaria. Basada en la biografía de Christy Brown. Aquejado de parálisis cerebral, gracias a su tenacidad y al incondicional apoyo de su madre, consiguió su integración en la sociedad.</desc>
-    <icon src="https://images.pluto.tv/episodes/62384c89ff21e500131cb453/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19890101</date>
-    <series-id system="pluto">62384c88ff21e500131cb44c</series-id>
-    <category>Drama</category>
-    <category>Biographical Drama</category>
+  <programme start="20261228043044 +0000" stop="20261228062302 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Breve encuentro</title>
+    <episode-num system="original-air-date">19740101000000 +0000</episode-num>
+    <desc>Adaptación televisiva de la obra de Noël Coward. Un hombre y una mujer no pueden evitar enamorarse.</desc>
+    <icon src="https://images.pluto.tv/episodes/695b8e71a7396485f81f352f/poster_1767607926245.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19740101</date>
+    <series-id system="pluto">695b8e70a7396485f81f350f</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261228062302 +0000" stop="20261228092004 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>El detective de Arthur Hailey</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Un asesino en serie accede a confesarlo todo, pero sólo si es al detective, antiguo cura, que lo arrestó.</desc>
+    <icon src="https://images.pluto.tv/episodes/654a2dc905bcdf001a32a43d/poster_1782272529813.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">654a2dc805bcdf001a32a41e</series-id>
+    <category>Thriller</category>
     <category>Movie</category>
   </programme>
   <programme start="20261227145141 +0000" stop="20261227162424 +0000" channel="5f1ac1f1b66c76000790ef27">
@@ -79492,8 +79499,8 @@
     <icon src="https://images.pluto.tv/episodes/6065a148f3fd5d001b808033/poster_1778886002735.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20031009</date>
     <series-id system="pluto">6065a143f3fd5d001b80802d</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261228001925 +0000" stop="20261228024825 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Melancolía</title>
@@ -79503,8 +79510,8 @@
     <date>20110111</date>
     <series-id system="pluto">60d18630d2de2a0013003593</series-id>
     <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261228024825 +0000" stop="20261228044325 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Siempre Alice</title>
@@ -79514,29 +79521,29 @@
     <date>20150118</date>
     <series-id system="pluto">60d0438228f1d30013ed3e9b</series-id>
     <category>Drama</category>
+    <category>Movie</category>
     <category>Independent Drama</category>
-    <category>Movie</category>
   </programme>
-  <programme start="20261227102638 +0000" stop="20261227123138 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>El Lute: Camina o revienta</title>
-    <episode-num system="original-air-date">19870101000000 +0000</episode-num>
-    <desc>En 1960, una familia de quinquis recorre Extremadura. La vida tan dura que llevan causa la muerte de la madre. El hijo, Eleuterio Sánchez, roba unas gallinas y es condenado a seis meses de cárcel...</desc>
-    <icon src="https://images.pluto.tv/episodes/62a9e1e965c30400136adae4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19870101</date>
-    <series-id system="pluto">62a9e1e665c30400136adadd</series-id>
+  <programme start="20261228044325 +0000" stop="20261228064600 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Albert Nobbs</title>
+    <episode-num system="original-air-date">20110831000000 +0000</episode-num>
+    <desc>Irlanda, siglo XIX. Una mujer (Glenn Close) se disfraza de hombre para poder trabajar y sobrevivir. El film obtuvo 3 nominaciones a los Oscar, 2011.</desc>
+    <icon src="https://images.pluto.tv/episodes/69ef3d7811a68f7704228cac/poster_1777286521911.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20110831</date>
+    <series-id system="pluto">69ef3d7811a68f7704228c8c</series-id>
     <category>Drama</category>
-    <category>Biographical Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
-  <programme start="20261227123138 +0000" stop="20261227142738 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>Todo por un sueño</title>
-    <episode-num system="original-air-date">19950101000000 +0000</episode-num>
-    <desc>Suzanne sueña con convertirse en una presentadora estrella de la televisión. No quiere que nada ni nadie se interponga en su camino. Por esa razón intentará eliminar a su marido, que representa un gran obstáculo para su carrera.</desc>
-    <icon src="https://images.pluto.tv/episodes/6189443d836015001bd072b3/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19950101</date>
-    <series-id system="pluto">6189443b836015001bd072ad</series-id>
+  <programme start="20261228064600 +0000" stop="20261228083944 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Amor de ida y vuelta</title>
+    <episode-num system="original-air-date">20181107000000 +0000</episode-num>
+    <desc>Dos actores de fenómenos televisivos (Juego de Tronos y Sex Education) protagonizan este fantástico romance. Un joven (Asa Butterfield) inventa una máquina del tiempo para recuperar a su exnovia (Sophie Turner).</desc>
+    <icon src="https://images.pluto.tv/episodes/69fb6f5f4c1064447fbcb0ae/poster_1778085728331.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20181107</date>
+    <series-id system="pluto">69fb6f5e4c1064447fbcb08f</series-id>
+    <category>Science fiction</category>
     <category>Movie</category>
-    <category>Comedy</category>
   </programme>
   <programme start="20261227142738 +0000" stop="20261227171138 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>La decisión de Sophie</title>
@@ -79557,8 +79564,8 @@
     <date>20140101</date>
     <series-id system="pluto">5f4f5cbcfa72a5001a5fd696</series-id>
     <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261227190338 +0000" stop="20261227205938 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Todo por un sueño</title>
@@ -79577,8 +79584,8 @@
     <icon src="https://images.pluto.tv/episodes/674efb32882f6d0013ac1364/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">674efb30882f6d0013ac1343</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261227223240 +0000" stop="20261228002740 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Caza de brujas</title>
@@ -79588,8 +79595,8 @@
     <date>19910315</date>
     <series-id system="pluto">60795a09f6870e001a5d0547</series-id>
     <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261228002740 +0000" stop="20261228021340 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>El Chico de la Burbuja de Plástico</title>
@@ -79627,27 +79634,28 @@
     <category>Drama</category>
     <category>Series</category>
   </programme>
-  <programme start="20261227105632 +0000" stop="20261227124011 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Diario de un ejecutivo agresivo</title>
-    <episode-num system="original-air-date">20060608000000 +0000</episode-num>
-    <desc>Jack Giamoro, el mejor cazatalentos de Los Ángeles, parece tenerlo todo: una carrera de éxito, dinero y una hermosa mujer. Pero se siente vacío y decide asistir a las clases de creación literaria del pomposo y temperamental sr. Primkin.</desc>
-    <icon src="https://images.pluto.tv/episodes/654378c1a78f0d001a7ee478/poster_1790670601556.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20060608</date>
-    <series-id system="pluto">654378c0a78f0d001a7ee459</series-id>
-    <category>Movie</category>
-    <category>Comedy</category>
-    <category>Late Night Comedies</category>
+  <programme start="20261228051140 +0000" stop="20261228064040 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Fago</title>
+    <episode-num system="onscreen">S01E03</episode-num>
+    <episode-num system="pluto">5f4f5cf9fa72a5001a5fdafa</episode-num>
+    <episode-num system="original-air-date">20080101000000 +0000</episode-num>
+    <desc>Los altos mandos ya conocen la noticia: las muestras analizadas señalan a Eugenio Riaza como artífice del asesinato de Mateo Ibarra.</desc>
+    <icon src="https://images.pluto.tv/series/5f4f5cf8fa72a5001a5fdadb/tile_1768935611264.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=900&amp;q=75&amp;w=900"/>
+    <date>20080101</date>
+    <series-id system="pluto">5f4f5cf8fa72a5001a5fdadb</series-id>
+    <sub-title>Culpable o inocente</sub-title>
+    <category>Drama</category>
+    <category>Series</category>
   </programme>
-  <programme start="20261227124011 +0000" stop="20261227141011 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Conversaciones con otras mujeres</title>
-    <episode-num system="original-air-date">20050101000000 +0000</episode-num>
-    <desc>Un hombre y una mujer próximos a los cuarenta se conocen en una boda en un hotel neoyorkino. Entablarán una conversación llena de ingenio y dobles sentidos en la que cada uno va cercando al otro con la precisión de un felino.</desc>
-    <icon src="https://images.pluto.tv/episodes/63d2481af97d0100131e0fbc/poster_1769036042412.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20050101</date>
-    <series-id system="pluto">63d24818f97d0100131e0f9d</series-id>
-    <category>Dark Humor &amp; Black Comedies</category>
+  <programme start="20261228064040 +0000" stop="20261228082240 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>En lo profundo del bosque</title>
+    <episode-num system="original-air-date">20151119000000 +0000</episode-num>
+    <desc>Tommaso, un niño de 4 años, desaparece durante un festival. Cinco años después, encontraron a un niño sin nombre y sin documentos. Coincidencias de ADN: él es Tommi, pero su madre se pregunta si ese niño no es realmente su hijo.</desc>
+    <icon src="https://images.pluto.tv/episodes/611a5514456b21001aa1a578/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20151119</date>
+    <series-id system="pluto">611a5513456b21001aa1a572</series-id>
+    <category>Thriller</category>
     <category>Movie</category>
-    <category>Comedy</category>
   </programme>
   <programme start="20261227141011 +0000" stop="20261227153504 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Juerga de mamis</title>
@@ -79720,9 +79728,9 @@
     <icon src="https://images.pluto.tv/episodes/61aa2e4460119800132546c8/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">61aa2e4260119800132546c2</series-id>
-    <category>Children</category>
-    <category>Animated</category>
     <category>Movie</category>
+    <category>Animated</category>
+    <category>Children</category>
   </programme>
   <programme start="20261228012939 +0000" stop="20261228030439 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Mision Katmandú</title>
@@ -79731,9 +79739,9 @@
     <icon src="https://images.pluto.tv/episodes/62384c64ff21e500131cafaa/poster_1768608736699.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">62384c63ff21e500131cafa3</series-id>
-    <category>Children</category>
-    <category>Animated</category>
     <category>Movie</category>
+    <category>Animated</category>
+    <category>Children</category>
   </programme>
   <programme start="20261228030439 +0000" stop="20261228044639 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Kika Superbruja: El viaje a Mandolán</title>
@@ -79742,19 +79750,31 @@
     <icon src="https://images.pluto.tv/episodes/62384c9cff21e500131cb6ce/poster_1768608770046.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20110101</date>
     <series-id system="pluto">62384c9bff21e500131cb6c7</series-id>
-    <category>Children</category>
     <category>Movie</category>
     <category>Family Classics</category>
+    <category>Children</category>
   </programme>
-  <programme start="20261227111314 +0000" stop="20261227131614 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>Mi casa en París</title>
-    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
-    <desc>Mathias, un desventurado neoyorquino sin esposa, sin hijos y sin un céntimo, hereda de su padre, con quien no se hablaba, una enorme en casa en París, de la que quiere deshacerse lo antes posible.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d0438028f1d30013ed3e46/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>00010101</date>
-    <series-id system="pluto">60d0437e28f1d30013ed3e40</series-id>
+  <programme start="20261228044639 +0000" stop="20261228062339 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Radio Rebel</title>
+    <episode-num system="original-air-date">20110101000000 +0000</episode-num>
+    <desc>Seemingly shy Tara has a secret - she's Radio Rebel, the most popular radio DJ in Seattle. Now, with her school in the midst of a clique-crisis, it may be time for Tara to divulge her secret identity.</desc>
+    <icon src="https://images.pluto.tv/episodes/5f4948b061f1b1001afec7b3/poster_1794936982422.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20110101</date>
+    <series-id system="pluto">5f4948af61f1b1001afec7ab</series-id>
+    <category>Romantic comedy</category>
     <category>Movie</category>
     <category>Comedy</category>
+  </programme>
+  <programme start="20261228062339 +0000" stop="20261228075939 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Kika Superbruja y el Libro de los Hechizos: Kika Superbruja y el Libro de los Hechizos</title>
+    <episode-num system="original-air-date">20090101000000 +0000</episode-num>
+    <desc>Kika es una niña normal aunque un poco traviesa y aventurera. Un día, la joven encuentra un antiguo libro de magia, con el que empieza a revivir un sinfín de aventuras. A su lado, le acompaña su fiel aliado Héctor, un pequeño dragón.</desc>
+    <icon src="https://images.pluto.tv/episodes/62384c8fff21e500131cb4c3/poster_1768608730136.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20090101</date>
+    <series-id system="pluto">62384c8dff21e500131cb4bc</series-id>
+    <category>Movie</category>
+    <category>Family Classics</category>
+    <category>Children</category>
   </programme>
   <programme start="20261227131614 +0000" stop="20261227150614 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>45 Años</title>
@@ -79775,8 +79795,8 @@
     <date>20150118</date>
     <series-id system="pluto">60d0438228f1d30013ed3e9b</series-id>
     <category>Drama</category>
-    <category>Independent Drama</category>
     <category>Movie</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261227170114 +0000" stop="20261227184420 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Con la magia en los zapatos</title>
@@ -79825,9 +79845,9 @@
     <icon src="https://images.pluto.tv/episodes/6735dc77b7ea5e0013a6b8e6/poster_1768606204192.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20061021</date>
     <series-id system="pluto">6735dc76b7ea5e0013a6b8c5</series-id>
+    <category>Romantic comedy</category>
     <category>Romance</category>
     <category>Movie</category>
-    <category>Romantic comedy</category>
   </programme>
   <programme start="20261228014335 +0000" stop="20261228031735 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Te pido un taxi</title>
@@ -79848,6 +79868,16 @@
     <series-id system="pluto">675824d02678a500143c7439</series-id>
     <category>Romance</category>
     <category>Movie</category>
+  </programme>
+  <programme start="20261228051440 +0000" stop="20261228070041 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Una boda de muerte</title>
+    <episode-num system="original-air-date">20111015000000 +0000</episode-num>
+    <desc>Un joven viaja a Australia para casarse, pero la despedida de soltero con sus amigos convierte la boda en un caos lleno de situaciones absurdas.</desc>
+    <icon src="https://images.pluto.tv/episodes/69ef77277f004573bed13400/poster_1777301287977.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20111015</date>
+    <series-id system="pluto">69ef77267f004573bed133e1</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
   </programme>
 	<programme start="20261227014400 +0100" stop="20261227033200 +0100" channel="Cines Verdi TV">
     <title>Chantaje contra una esposa</title>
@@ -106813,6 +106843,239 @@
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FO4W7H5UDKUY653Q1SH6.jpg/a:p/im:i:c_limit,w_1920/FO4W7H5UDKUY653Q1SH6_reference_keyframe.jpg" />
 	</programme>
+	<programme start="20261227121100 +0100" stop="20261227123700 +0100" channel="M+ LaLiga">
+    <title>DIRECTO Fase de grupos: Atlético de Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
+· País: España</desc>
+    <category>Deportes, Fútbol 7</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4526566" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261227123700 +0100" stop="20261227130300 +0100" channel="M+ LaLiga">
+    <title>DIRECTO Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
+· País: España</desc>
+    <category>Deportes, Fútbol 7</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4526548" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261227130300 +0100" stop="20261227132900 +0100" channel="M+ LaLiga">
+    <title>DIRECTO Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
+· País: España</desc>
+    <category>Deportes, Fútbol 7</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4526544" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261227132900 +0100" stop="20261227135900 +0100" channel="M+ LaLiga">
+    <title>DIRECTO Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
+· País: España</desc>
+    <category>Deportes, Fútbol 7</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4526550" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>8.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261227135900 +0100" stop="20261227143000 +0100" channel="M+ LaLiga">
+    <title>Informe Robinson T7 · De Conchi Amancio a Conchi Maradona</title>
+    <sub-title>2019 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) Hace 50 años se disputó el primer partido de fútbol femenino en España. Ocurrió en Madrid y el encuentro acabó con un resultado de cinco goles a uno a favor del Sizam, un equipo liderado por una adolescente de 13 años de nombre Conchi Sánchez.
+· País: España
+· Presenta: Michael Robinson.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3807217" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261227143000 +0100" stop="20261227162600 +0100" channel="M+ LaLiga">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+· País: España</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4491166" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261227162600 +0100" stop="20261227165700 +0100" channel="M+ LaLiga">
+    <title>90 años de historias T2019 · Larrañaga y Górriz</title>
+    <sub-title>2019 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) Juan Antonio Larrañaga Gurrutxaga, futbolista español de los años 80 y principios de los 90, es protagonista estelar de LaLiga por ser el jugador que más partidos consecutivos ha disputado en estos 90 años. Un total de 202 encuentros de carrerilla.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F3807164" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+  <programme start="20261227130852 +0000" stop="20261227151750 +0000" channel="Sony One Hits Comedia">
+    <title>Con Derecho A Roce</title>
+    <desc>Una cazatalentos y su nuevo cliente, ambos salidos de sendas relaciones desastrosas, hacen un pacto: serán "amigos con derecho a roce". Y</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1585702342_0_20260130T004647085Z_106_imageprocessorclient-tvplus-linear-85d7d49859-5pt4p.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261227133747 +0000" stop="20261227153255 +0000" channel="Sony One Hits Acción">
+    <title>Resident Evil</title>
+    <sub-title>Venganza</sub-title>
+    <desc>El mortífero virus T de la Corporación Umbrella se extiende por el planeta y transforma a gente común y corriente en legiones de muertos v</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1481138039_4_20251227T045943872Z_51_imageprocessorclient-tvplus-linear-85d7d49859-9m9zg.png"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261227105715 +0000" stop="20261227123203 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>El heredero del billón de dólares</title>
+    <episode-num system="original-air-date">19770303000000 +0000</episode-num>
+    <desc>Guido Falcone tiene que viajar, dentro de veinte días, a San Francisco desde su Italia natal para reclamar su herencia de un billón de dólares.</desc>
+    <icon src="https://images.pluto.tv/episodes/695b88d16a5d6e3860f6034a/poster_1767606482877.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19770303</date>
+    <series-id system="pluto">695b88d06a5d6e3860f6032a</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261227123203 +0000" stop="20261227141343 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Hiena salvaje</title>
+    <episode-num system="original-air-date">19790101000000 +0000</episode-num>
+    <desc>Shing Lung (Jackie Chan) pasó toda su niñez aprendiendo el estilo secreto de Kung Fu de su abuelo. Su abuelo siempre lo advirtió de mantener el secreto del arte, pero Lung nunca rechazaba una pelea, lo que originó desastrosos resultados.</desc>
+    <icon src="https://images.pluto.tv/episodes/655cc5f22085480014d22ab2/poster_1769188322194.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19790101</date>
+    <series-id system="pluto">655cc5f02085480014d22a94</series-id>
+    <category>Action</category>
+    <category>Movie</category>
+    <category>Action Comedies</category>
+  </programme>
+  <programme start="20261227114208 +0000" stop="20261227132208 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Megashark Vs. Kolossus</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>En busca de una nueva fuente de energía, los rusos despiertan accidentalmente el Kolossus – un robot gigante de la Guerra Fría. Al mismo tiempo, aparece un nuevo Mega Shark, amenazando la seguridad mundial.</desc>
+    <icon src="https://images.pluto.tv/episodes/603cf12c4d8d87001aaa9124/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">603cf12b4d8d87001aaa911e</series-id>
+    <category>Science fiction</category>
+    <category>Action</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261227105531 +0000" stop="20261227122308 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Campus Code</title>
+    <episode-num system="original-air-date">20130213000000 +0000</episode-num>
+    <desc>Un grupo de estudiantes lucha contra fuerzas desconocidas en su campus para encontrar respuestas.</desc>
+    <icon src="https://images.pluto.tv/episodes/68ff8a63fa0f5ccff5b552b0/poster_1761597675050.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20130213</date>
+    <series-id system="pluto">68ff8a62fa0f5ccff5b55291</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261227122308 +0000" stop="20261227142651 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Beyond The Edge</title>
+    <episode-num system="original-air-date">20170207000000 +0000</episode-num>
+    <desc>Un científico y un piloto se ofrecen voluntarios para una misión de alto nivel destinada a llegar al fin del universo. Después de 13 años, la nave se estrella en el fin del universo y se adentra en lo desconocido.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a2827a5a87694f996fd4c17/poster_1781016486208.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20170207</date>
+    <series-id system="pluto">6a2827a3a87694f996fd4bf7</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261227104357 +0000" stop="20261227125841 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>The Ghost Writer</title>
+    <episode-num system="original-air-date">20100218000000 +0000</episode-num>
+    <desc>El cineasta Roman Polanski aumenta el suspense en un thriller sobre un escritor (Ewan McGregor) que redacta las memorias de un ex primer ministro (Pierce Brosnan).</desc>
+    <icon src="https://images.pluto.tv/episodes/6735d3ffb7ea5e0013a6a2e2/poster_1781251202413.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20100218</date>
+    <series-id system="pluto">6735d3fdb7ea5e0013a6a2c0</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261227125841 +0000" stop="20261227145141 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Mi pie izquierdo</title>
+    <episode-num system="original-air-date">19890101000000 +0000</episode-num>
+    <desc>Ganadora de Oscars (1989): Mejor Actor y Actriz secundaria. Basada en la biografía de Christy Brown. Aquejado de parálisis cerebral, gracias a su tenacidad y al incondicional apoyo de su madre, consiguió su integración en la sociedad.</desc>
+    <icon src="https://images.pluto.tv/episodes/62384c89ff21e500131cb453/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19890101</date>
+    <series-id system="pluto">62384c88ff21e500131cb44c</series-id>
+    <category>Drama</category>
+    <category>Biographical Drama</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261227102638 +0000" stop="20261227123138 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>El Lute: Camina o revienta</title>
+    <episode-num system="original-air-date">19870101000000 +0000</episode-num>
+    <desc>En 1960, una familia de quinquis recorre Extremadura. La vida tan dura que llevan causa la muerte de la madre. El hijo, Eleuterio Sánchez, roba unas gallinas y es condenado a seis meses de cárcel...</desc>
+    <icon src="https://images.pluto.tv/episodes/62a9e1e965c30400136adae4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19870101</date>
+    <series-id system="pluto">62a9e1e665c30400136adadd</series-id>
+    <category>Drama</category>
+    <category>Biographical Drama</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20261227123138 +0000" stop="20261227142738 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Todo por un sueño</title>
+    <episode-num system="original-air-date">19950101000000 +0000</episode-num>
+    <desc>Suzanne sueña con convertirse en una presentadora estrella de la televisión. No quiere que nada ni nadie se interponga en su camino. Por esa razón intentará eliminar a su marido, que representa un gran obstáculo para su carrera.</desc>
+    <icon src="https://images.pluto.tv/episodes/6189443d836015001bd072b3/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19950101</date>
+    <series-id system="pluto">6189443b836015001bd072ad</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261227105632 +0000" stop="20261227124011 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Diario de un ejecutivo agresivo</title>
+    <episode-num system="original-air-date">20060608000000 +0000</episode-num>
+    <desc>Jack Giamoro, el mejor cazatalentos de Los Ángeles, parece tenerlo todo: una carrera de éxito, dinero y una hermosa mujer. Pero se siente vacío y decide asistir a las clases de creación literaria del pomposo y temperamental sr. Primkin.</desc>
+    <icon src="https://images.pluto.tv/episodes/654378c1a78f0d001a7ee478/poster_1790670601556.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20060608</date>
+    <series-id system="pluto">654378c0a78f0d001a7ee459</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+    <category>Late Night Comedies</category>
+  </programme>
+  <programme start="20261227124011 +0000" stop="20261227141011 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Conversaciones con otras mujeres</title>
+    <episode-num system="original-air-date">20050101000000 +0000</episode-num>
+    <desc>Un hombre y una mujer próximos a los cuarenta se conocen en una boda en un hotel neoyorkino. Entablarán una conversación llena de ingenio y dobles sentidos en la que cada uno va cercando al otro con la precisión de un felino.</desc>
+    <icon src="https://images.pluto.tv/episodes/63d2481af97d0100131e0fbc/poster_1769036042412.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20050101</date>
+    <series-id system="pluto">63d24818f97d0100131e0f9d</series-id>
+    <category>Dark Humor &amp; Black Comedies</category>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261227111314 +0000" stop="20261227131614 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Mi casa en París</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Mathias, un desventurado neoyorquino sin esposa, sin hijos y sin un céntimo, hereda de su padre, con quien no se hablaba, una enorme en casa en París, de la que quiere deshacerse lo antes posible.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0438028f1d30013ed3e46/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437e28f1d30013ed3e40</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
   <programme start="20261227085239 +0000" stop="20261227110217 +0000" channel="Sony One Hits Comedia">
     <title>Paternidad</title>
     <desc>Kevin Hart protagoniza esta conmovedora historia real sobre un padre viudo que se enfrenta a dudas, miedos, angustias y pañales sucios mie</desc>
