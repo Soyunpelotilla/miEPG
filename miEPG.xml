@@ -62871,11 +62871,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261227193955 +0000" stop="20261227215618 +0000" channel="Sony One Hits Comedia">
-    <title>El Patrullero 777</title>
-    <desc>Cantinflas es un agente de policía que debe mantener el orden en la ciudad, pero la diversión está asegurada cuando las cosas empiezan a d</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1255923713_0_20251014T032949031Z_126_imageprocessorclient-tvplus-linear-5db7c6bc99-qhr8k.png"/>
-  </programme>
   <programme start="20261227215618 +0000" stop="20261228001005 +0000" channel="Sony One Hits Comedia">
     <title>Desmadre De Padre</title>
     <desc>Cuando todavía era un adolescente, Donny (Adam Sandler) tuvo un hijo, Todd (Andy Samberg), al que crió como padre soltero hasta que cumpli</desc>
@@ -62893,14 +62888,6 @@
     <title>Ricki</title>
     <desc>Ricki es la líder de un grupo de música que se dedica a interpretar versiones de canciones de otros artistas, que buscando perseguir su su</desc>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_869326931_0_20250508T202412812Z_56_imageprocessorclient-tvplus-linear-6fb5b47f79-btpzm.png"/>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261227192811 +0000" stop="20261227212732 +0000" channel="Sony One Hits Acción">
-    <title>After Earth</title>
-    <desc>Un aterrizaje de emergencia deja tirados a Kitai Raige (Jaden Smith) y a su legendario padre Cypher (Will Smith) en la Tierra, 1000 años d</desc>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1552240498_1_20260115T205212026Z_120_imageprocessorclient-tvplus-linear-85d7d49859-mxj4d.jpeg"/>
     <rating>
       <value>12</value>
     </rating>
@@ -106761,6 +106748,19 @@
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FO4W7H5UDKUY653Q1SH6.jpg/a:p/im:i:c_limit,w_1920/FO4W7H5UDKUY653Q1SH6_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261227193955 +0000" stop="20261227215618 +0000" channel="Sony One Hits Comedia">
+    <title>El Patrullero 777</title>
+    <desc>Cantinflas es un agente de policía que debe mantener el orden en la ciudad, pero la diversión está asegurada cuando las cosas empiezan a d</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1255923713_0_20251014T032949031Z_126_imageprocessorclient-tvplus-linear-5db7c6bc99-qhr8k.png"/>
+  </programme>
+  <programme start="20261227192811 +0000" stop="20261227212732 +0000" channel="Sony One Hits Acción">
+    <title>After Earth</title>
+    <desc>Un aterrizaje de emergencia deja tirados a Kitai Raige (Jaden Smith) y a su legendario padre Cypher (Will Smith) en la Tierra, 1000 años d</desc>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1552240498_1_20260115T205212026Z_120_imageprocessorclient-tvplus-linear-85d7d49859-mxj4d.jpeg"/>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
   <programme start="20261227173430 +0000" stop="20261227193048 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>El mensajero</title>
     <episode-num system="original-air-date">20130130000000 +0000</episode-num>
