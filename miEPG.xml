@@ -1529,7 +1529,7 @@
 	</programme>
 	<programme start="20261231191500 +0100" stop="20261231211700 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 5: Levante UD - FC Barcelona</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -1537,9 +1537,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261231211700 +0100" stop="20261231215000 +0100" channel="M+ LaLiga">
     <title>90 años de historias T2019 · Miquel Soler</title>
@@ -2337,7 +2334,7 @@
 	</programme>
 	<programme start="20261231121200 +0100" stop="20261231134500 +0100" channel="Movistar Plus">
     <title>Wham! 10 días en China</title>
-    <sub-title>2026 | ⑦ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑦ | ★9.4/10</sub-title>
     <desc>(Documentales,Música) En abril de 1985, Wham! hizo historia al convertirse en el primer grupo de pop occidental en actuar en la China comunista. Los conciertos del dúo musical marcaron un hito cultural: el encuentro entre Oriente y Occidente, entre la música y la política.
 · País: Reino Unido
 · Dirección: Mike Christie.</desc>
@@ -2347,7 +2344,7 @@
 			<value>7</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>9.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261231134500 +0100" stop="20261231143800 +0100" channel="Movistar Plus">
@@ -2795,7 +2792,7 @@
 	</programme>
 	<programme start="20270101220000 +0100" stop="20270102003300 +0100" channel="Movistar Plus">
     <title>La bola negra</title>
-    <sub-title>2026 | ⑯ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
     <desc>(Cine,Drama) Tres hombres de distintas épocas quedan unidos por el deseo, la represión y una herencia familiar silenciada. Desde la Guerra Civil hasta 2017, sus historias confluyen alrededor de una obra inacabada de Federico García Lorca.
 · País: España y Francia
 · Dirección: Javier Ambrossi, Javier Calvo.
@@ -2810,7 +2807,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>8.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20270102003300 +0100" stop="20270102011600 +0100" channel="Movistar Plus">
@@ -2906,7 +2903,7 @@
 	</programme>
 	<programme start="20261231180000 +0100" stop="20261231201500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 12: Logroñés - Arenas Club</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -2914,13 +2911,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261231201500 +0100" stop="20261231225000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 12: Jaén - Zaragoza</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -2928,9 +2922,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261231225000 +0100" stop="20270101011000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 11: Real Madrid Castilla - Hércules</title>
@@ -3159,8 +3150,8 @@
 			<value>8.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261231175500 +0100" stop="20261231200100 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 17: Al Ittihad - Al Taawoun T26/27 · Liga Saudí</title>
+	<programme start="20261231175500 +0100" stop="20261231200700 +0100" channel="M+ Vamos">
+    <title>Liga Saudí T26/27 · Jornada 17: Al Ittihad - Al Taawoun</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
@@ -3170,7 +3161,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261231200100 +0100" stop="20261231205700 +0100" channel="M+ Vamos">
+	<programme start="20261231200700 +0100" stop="20261231210300 +0100" channel="M+ Vamos">
     <title>Maillot Verde. Otra forma de ganar · El rey de la montaña</title>
     <sub-title>2026 | TP | ★9.0/10</sub-title>
     <desc>(Documentales,Deportes) Tras años de trabajo, Caja Rural-Seguros RGA arranca el Tour de Francia consciente de que nadie espera grandes resultados de ellos. Frente a las enormes estructuras de los mejores equipos del mundo, parten como uno de los conjuntos más modestos.
@@ -3184,7 +3175,7 @@
 			<value>9.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261231205700 +0100" stop="20261231215900 +0100" channel="M+ Vamos">
+	<programme start="20261231210300 +0100" stop="20261231220500 +0100" channel="M+ Vamos">
     <title>Maillot Verde. Otra forma de ganar · Sobrevivir al Tour</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Documentales,Deportes) Con el paso de los días, el Tour deja de ser una carrera para convertirse en una cuestión de resistencia. Las fuerzas empiezan a escasear, las lesiones aparecen y la fatiga se instala en cada miembro del equipo.
@@ -3198,7 +3189,7 @@
 			<value>8.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261231215900 +0100" stop="20261231232400 +0100" channel="M+ Vamos">
+	<programme start="20261231220500 +0100" stop="20261231233000 +0100" channel="M+ Vamos">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
@@ -3212,7 +3203,7 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261231232400 +0100" stop="20270101003000 +0100" channel="M+ Vamos">
+	<programme start="20261231233000 +0100" stop="20270101003600 +0100" channel="M+ Vamos">
     <title>Informe Plus+. Víctimas de Indurain</title>
     <sub-title>2022 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Mucho se ha hablado de la historia de éxito de Miguel Indurain, pero, ¿cómo era enfrentarse a él desde dentro? Nos acercamos a la figura del navarro a través de aquellos que le padecieron. El miedo a Miguel marcó la carrera de otros grandes ciclistas.
@@ -3226,7 +3217,7 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101003000 +0100" stop="20270101010000 +0100" channel="M+ Vamos">
+	<programme start="20270101003600 +0100" stop="20270101010500 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E17</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3241,7 +3232,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101010000 +0100" stop="20270101013000 +0100" channel="M+ Vamos">
+	<programme start="20270101010500 +0100" stop="20270101013500 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3256,7 +3247,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101013000 +0100" stop="20270101020000 +0100" channel="M+ Vamos">
+	<programme start="20270101013500 +0100" stop="20270101020500 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E3</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3271,7 +3262,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101020000 +0100" stop="20270101023000 +0100" channel="M+ Vamos">
+	<programme start="20270101020500 +0100" stop="20270101023400 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E4</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3286,7 +3277,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101023000 +0100" stop="20270101030000 +0100" channel="M+ Vamos">
+	<programme start="20270101023400 +0100" stop="20270101030200 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E5</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3301,7 +3292,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101030000 +0100" stop="20270101033000 +0100" channel="M+ Vamos">
+	<programme start="20270101030200 +0100" stop="20270101033100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E6</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3316,7 +3307,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="M+ Vamos">
+	<programme start="20270101033100 +0100" stop="20270101040100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E7</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3331,7 +3322,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101040000 +0100" stop="20270101043000 +0100" channel="M+ Vamos">
+	<programme start="20270101040100 +0100" stop="20270101043100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E8</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3346,7 +3337,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101043000 +0100" stop="20270101050000 +0100" channel="M+ Vamos">
+	<programme start="20270101043100 +0100" stop="20270101050100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E9</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3361,7 +3352,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101050000 +0100" stop="20270101051900 +0100" channel="M+ Vamos">
+	<programme start="20270101050100 +0100" stop="20270101052000 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E10</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3376,7 +3367,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101051900 +0100" stop="20270101055000 +0100" channel="M+ Vamos">
+	<programme start="20270101052000 +0100" stop="20270101055100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E11</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3391,7 +3382,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101055000 +0100" stop="20270101061900 +0100" channel="M+ Vamos">
+	<programme start="20270101055100 +0100" stop="20270101062000 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E12</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3406,7 +3397,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101061900 +0100" stop="20270101064900 +0100" channel="M+ Vamos">
+	<programme start="20270101062000 +0100" stop="20270101065000 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E13</title>
     <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3421,7 +3412,7 @@
 			<value>5.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101064900 +0100" stop="20270101071900 +0100" channel="M+ Vamos">
+	<programme start="20270101065000 +0100" stop="20270101072000 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E14</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3436,7 +3427,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101071900 +0100" stop="20270101075000 +0100" channel="M+ Vamos">
+	<programme start="20270101072000 +0100" stop="20270101075100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E15</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3451,7 +3442,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101075000 +0100" stop="20270101082000 +0100" channel="M+ Vamos">
+	<programme start="20270101075100 +0100" stop="20270101082100 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -3466,7 +3457,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20270101082000 +0100" stop="20270101085300 +0100" channel="M+ Vamos">
+	<programme start="20270101082100 +0100" stop="20270101085300 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E17</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -4209,7 +4200,7 @@
 		</rating>
 	</programme>
 	<programme start="20261231175500 +0100" stop="20261231200000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Jornada 17: Al Ittihad - Al Taawoun T26/27 · Liga Saudí</title>
+    <title>Liga Saudí T26/27 · Jornada 17: Al Ittihad - Al Taawoun</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
@@ -4389,7 +4380,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20270101152000 +0100" stop="20270101172500 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 17: Al Ittihad - Al Taawoun T26/27 · Liga Saudí</title>
+    <title>Liga Saudí T26/27 · Jornada 17: Al Ittihad - Al Taawoun</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
@@ -4425,7 +4416,7 @@
 		</rating>
 	</programme>
 	<programme start="20270101200000 +0100" stop="20270101220000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 17: Al Ittihad - Al Taawoun T26/27 · Liga Saudí</title>
+    <title>Liga Saudí T26/27 · Jornada 17: Al Ittihad - Al Taawoun</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
@@ -5045,16 +5036,13 @@
 	</programme>
 	<programme start="20261231173700 +0100" stop="20261231210000 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · The Chevron Championship. Jornada 4</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Llega el primer major de la temporada que este año vuelve a cambiar de sede. Memorial Park acogerá el primer grande que contará con 5 españolas: Carlota Ciganda, Julia López, Carla Tejedo, Paula Martín y Andrea Revuelta.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/ficha/F4469971" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261231210000 +0100" stop="20261231215500 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
@@ -6460,7 +6448,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -6558,7 +6546,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -6616,7 +6604,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -6673,7 +6661,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -6973,7 +6961,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -7072,7 +7060,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -7116,7 +7104,7 @@
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESPF4488065" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MESP2F4488065" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -14315,7 +14303,7 @@
 	</programme>
 	<programme start="20261231150000 +0100" stop="20261231184500 +0100" channel="La Séptima">
     <title>50 días de La Séptima. Los Mejores Momentos: Fin De Semana</title>
-    <sub-title>2026 | ⑯ | ★10.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Programa especial recopilando los mejores momentos de Fin De Semana en estos primeros 50 días de La Séptima.
 · País: España</desc>
     <category>Información, Informativo</category>
@@ -14324,7 +14312,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261231184500 +0100" stop="20261231224500 +0100" channel="La Séptima">
@@ -21210,7 +21198,7 @@
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4483390" />
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4483389" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21248,7 +21236,7 @@
 	</programme>
 	<programme start="20270101022500 +0100" stop="20270101025500 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Cuartos de final: España - Bélgica</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -21256,10 +21244,13 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20270101025500 +0100" stop="20270101032500 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Semifinales: Francia - España</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los encuentros del Mundial 2026 comprimidos en pocos minutos para no perderse nada de lo que ocurra en la cita de Estados Unidos, México y Canadá.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -21267,6 +21258,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20270101032500 +0100" stop="20270101041900 +0100" channel="Teledeporte">
     <title>Resúmenes Mundial T1 · Dieciseisavos de final: Argentina - Cabo Verde</title>
@@ -21849,7 +21843,7 @@
 	</programme>
 	<programme start="20261231201500 +0100" stop="20261231221500 +0100" channel="Replay">
     <title>Copa del Rey T14/15 · Octavos: Real Madrid - At. Madrid</title>
-    <sub-title>2014 | TP | ★7.6/10</sub-title>
+    <sub-title>2014 | TP</sub-title>
     <desc>(Deportes,Fútbol) Partido de vuelta de los cuartos de final de Copa del Rey. El Atlético llega con una ventaja de dos goles obtenida en el Calderón, lo que obliga al Real Madrid a buscar una remontada y una mejoría en su juego.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -21857,9 +21851,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>7.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261231221500 +0100" stop="20261231224500 +0100" channel="Replay">
     <title>ESPN Combates históricos T1 · 2001 Vinny Pazienza vs Aaron Davis</title>
@@ -24229,13 +24220,17 @@
 	</programme>
 	<programme start="20261231230000 +0100" stop="20261231233500 +0100" channel="Clan">
     <title>Feliz 2027: la Casa de la Música</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Entretenimiento,Variedades) Uno de los grandes acontecimientos televisivos del año vuelve esta Nochevieja a RTVE.
 · País: España</desc>
     <category>Entretenimiento, Variedades</category>
+    <icon src="https://www.movistarplus.es/recorte/n/ficha/MCLANTVF4493584" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261231233500 +0100" stop="20270101000700 +0100" channel="Clan">
     <title>Campanadas 2027 RTVE</title>
@@ -42916,7 +42911,7 @@
 	</programme>
 	<programme start="20261231162100 +0100" stop="20261231171200 +0100" channel="TV3">
     <title>El tiempo de la felicidad T1 E8 · Episodi 8</title>
-    <sub-title>2018 | ⑫</sub-title>
+    <sub-title>2018 | ⑫ | ★10.0/10</sub-title>
     <desc>(Series,Drama) Arriba el dia de la votació al Parlament per decidir quina ciutat esdevindrà la capital petroliera del país. L'expectació és màxima a Stavanger. L'Anna pren una decisió que tindrà repercussions per a tots els qui l'envolten.
 · País: Bélgica y Noruega
 · Dirección: Pål Jackman, Petter Næss.
@@ -42927,6 +42922,9 @@
 		<rating system="ES">
 			<value>12</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261231171200 +0100" stop="20261231181000 +0100" channel="TV3">
     <title>¡Llama a la comadrona! T8 E7 · Episodi 7</title>
@@ -72709,24 +72707,6 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261231072537 +0000" stop="20261231090208 +0000" channel="Sony One Hits Comedia">
-    <title>Adam Sandler's  Ocho Noches Locas</title>
-    <desc>David (con la voz de Adam Sandler), antes un niño feliz y ahora el delincuente de la ciudad, recibe una última oportunidad de redimirse co</desc>
-    <category>Animated</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1201021593_0_20250918T111246214Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-sn6xc.png"/>
-  </programme>
-  <programme start="20261231090208 +0000" stop="20261231105445 +0000" channel="Sony One Hits Comedia">
-    <title>Un Papá Genial</title>
-    <desc>Sonny Koufax (ADAM SANDLER) tiene 32 años y pasó toda su vida evadiendo responsabilidades. Cuando su novia lo deja por un hombre mayor, de</desc>
-    <category>Comedy</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2385535113_1_20261118T200409868Z_60_imageprocessorclient-tvplus-linear-b5879c6c6-qmxh6.png"/>
-  </programme>
-  <programme start="20261231105445 +0000" stop="20261231125218 +0000" channel="Sony One Hits Comedia">
-    <title>Mr. Deeds</title>
-    <desc>Deeds (Adam Sandler) es un ingenuo provinciano que vive en un pueblo de New Hampshire. Como propietario de "Deeds' Pizza", la única pizzer</desc>
-    <category>Comedy</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1406300932_5_20251204T065005747Z_136_imageprocessorclient-tvplus-linear-85d7d49859-drfrv.jpeg"/>
-  </programme>
   <programme start="20261231125218 +0000" stop="20261231144221 +0000" channel="Sony One Hits Comedia">
     <title>Jack Y Su Gemela</title>
     <desc>Jack Sadelstein (Adam Sandler) es un exitoso publicista de Los Angeles casado con una hermosa mujer (Katie Holmes) y con hijos, que odia u</desc>
@@ -72840,24 +72820,6 @@
     <desc>Protagonizada por Rachel McAdams, Kathy Bates y Abby Ryder Fortson en el papel de Margaret, esta eterna historia de superación personal ha</desc>
     <category>Comedy</category>
     <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2464828767_0_20261219T012819947Z_70_imageprocessorclient-tvplus-linear-7955546f8d-68fpr.jpeg"/>
-  </programme>
-  <programme start="20261231070159 +0000" stop="20261231091326 +0000" channel="Sony One Hits Acción">
-    <title>La Habitación Del Pánico</title>
-    <desc>Una madre y su hija van a vivir a su piso recién comprado, en la primera noche descubren que unos asaltantes han entrado en su casa, su ún</desc>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1655256401_0_20260225T202236909Z_43_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
-  </programme>
-  <programme start="20261231091326 +0000" stop="20261231111814 +0000" channel="Sony One Hits Acción">
-    <title>Los Angeles De Charlie Al Limite</title>
-    <desc>Las tres agentes están de vuelta  Los ángeles están dispuestas a dar guerra para recuperar una información encriptada en dos anillos, qu</desc>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690362617_0_20260311T203146803Z_66_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
-  </programme>
-  <programme start="20261231111814 +0000" stop="20261231131843 +0000" channel="Sony One Hits Acción">
-    <title>Xxx 2: Estado De Emergencia</title>
-    <desc>En esta secuela atiborrada de acción del éxito de taquilla xXx, Ice Cube interpreta a Darius Stone, un liante en busca de subidones cuyos</desc>
-    <category>Entertainment</category>
-    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293997947_0_20251031T214702712Z_87_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
   </programme>
   <programme start="20261231131843 +0000" stop="20261231151647 +0000" channel="Sony One Hits Acción">
     <title>Kung Fu Sion</title>
@@ -90368,17 +90330,6 @@
 			<value>4.1/10</value>
 		</star-rating>
 	</programme>
-  <programme start="20261231153907 +0000" stop="20261231175536 +0000" channel="5f1ac2591dd8880007bb7d6d">
-    <title>El duodécimo hombre</title>
-    <episode-num system="original-air-date">20171225000000 +0000</episode-num>
-    <desc>En 1943, en la Noruega ocupada por Alemania, un grupo de saboteadores es traicionado y apresado por las tropas nazis. De los 12 integrantes del comando, sólo uno consigue sobrevivir.</desc>
-    <icon src="https://images.pluto.tv/episodes/67b5b84a5d2668ecc5083e62/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20171225</date>
-    <series-id system="pluto">67b5b8485d2668ecc5083e40</series-id>
-    <category>Movie</category>
-    <category>Drama</category>
-    <category>Foreign Drama</category>
-  </programme>
   <programme start="20261231175536 +0000" stop="20261231202421 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Alienoid 1</title>
     <episode-num system="original-air-date">20220101000000 +0000</episode-num>
@@ -90386,8 +90337,8 @@
     <icon src="https://images.pluto.tv/episodes/6abfae22e92f4736330608a1/poster_1790946918115.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">6abfae22e92f473633060882</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
+    <category>Movie</category>
     <category>Action</category>
   </programme>
   <programme start="20261231202421 +0000" stop="20261231220319 +0000" channel="5f1ac2591dd8880007bb7d6d">
@@ -90397,8 +90348,8 @@
     <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20000609</date>
     <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
+    <category>Movie</category>
     <category>Action</category>
   </programme>
   <programme start="20261231220319 +0000" stop="20270101000019 +0000" channel="5f1ac2591dd8880007bb7d6d">
@@ -90408,8 +90359,8 @@
     <icon src="https://images.pluto.tv/episodes/6257e9d4baa39e0013e1c99b/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6257e9d2baa39e0013e1c994</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101000019 +0000" stop="20270101013659 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>CAT. 8</title>
@@ -90421,8 +90372,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a281f3b7918fece01133712</series-id>
     <sub-title>Primera parte</sub-title>
-    <category>Series</category>
     <category>Adventure</category>
+    <category>Series</category>
     <category>Action</category>
   </programme>
   <programme start="20270101013659 +0000" stop="20270101031340 +0000" channel="5f1ac2591dd8880007bb7d6d">
@@ -90435,8 +90386,8 @@
     <date>00010101</date>
     <series-id system="pluto">6a281f3b7918fece01133712</series-id>
     <sub-title>Segunda parte</sub-title>
-    <category>Series</category>
     <category>Adventure</category>
+    <category>Series</category>
     <category>Action</category>
   </programme>
   <programme start="20270101031340 +0000" stop="20270101044300 +0000" channel="5f1ac2591dd8880007bb7d6d">
@@ -90446,9 +90397,9 @@
     <icon src="https://images.pluto.tv/episodes/66a754722fca060013122bd5/poster_1769189762316.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20230101</date>
     <series-id system="pluto">66a754702fca060013122bb6</series-id>
+    <category>Foreign Action &amp; Adventure</category>
     <category>Movie</category>
     <category>Action</category>
-    <category>Foreign Action &amp; Adventure</category>
   </programme>
   <programme start="20270101044300 +0000" stop="20270101062532 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Brotherhood</title>
@@ -90457,9 +90408,9 @@
     <icon src="https://images.pluto.tv/episodes/66a7503a9322c00013eb2455/poster_1769189402410.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">66a750389322c00013eb2436</series-id>
+    <category>Foreign Action &amp; Adventure</category>
     <category>Movie</category>
     <category>Action</category>
-    <category>Foreign Action &amp; Adventure</category>
   </programme>
   <programme start="20270101062532 +0000" stop="20270101092804 +0000" channel="5f1ac2591dd8880007bb7d6d">
     <title>Las crónicas de la Grulla Blanca</title>
@@ -90478,30 +90429,20 @@
     <icon src="https://images.pluto.tv/episodes/66a75b8a17101c00138d8937/poster_1769189402117.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220101</date>
     <series-id system="pluto">66a75b8917101c00138d8918</series-id>
+    <category>Foreign Action &amp; Adventure</category>
     <category>Movie</category>
     <category>Action</category>
+  </programme>
+  <programme start="20270101105721 +0000" stop="20270101121104 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>Ace Bodyguard</title>
+    <episode-num system="original-air-date">20210101000000 +0000</episode-num>
+    <desc>Un guardaespaldas de élite "retirado", Zhang Han, une fuerzas con su ex compañero para salvar a su esposa secuestrada.</desc>
+    <icon src="https://images.pluto.tv/episodes/66a74ed46134930013b921d4/poster_1769189402324.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20210101</date>
+    <series-id system="pluto">66a74ed36134930013b921b5</series-id>
     <category>Foreign Action &amp; Adventure</category>
-  </programme>
-  <programme start="20261231161344 +0000" stop="20261231175732 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>El caso de Hana y Alice</title>
-    <episode-num system="original-air-date">20150220000000 +0000</episode-num>
-    <desc>Alice llega a un pueblo y es acosada al sentarse en el pupitre de "Yuda", un alumno supuestamente asesinado. Para resolver el misterio, buscará a la ermitaña Hana, la única que sabe la verdad.</desc>
-    <icon src="https://images.pluto.tv/episodes/6984be81acf7dd3dc4f43d93/poster_1770307202600.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20150220</date>
-    <series-id system="pluto">6984be80acf7dd3dc4f43d73</series-id>
     <category>Movie</category>
-    <category>Anime</category>
-    <category>Anime Series</category>
-  </programme>
-  <programme start="20261231175732 +0000" stop="20261231195116 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Amor de ida y vuelta</title>
-    <episode-num system="original-air-date">20181107000000 +0000</episode-num>
-    <desc>Dos actores de fenómenos televisivos (Juego de Tronos y Sex Education) protagonizan este fantástico romance. Un joven (Asa Butterfield) inventa una máquina del tiempo para recuperar a su exnovia (Sophie Turner).</desc>
-    <icon src="https://images.pluto.tv/episodes/69fb6f5f4c1064447fbcb0ae/poster_1778085728331.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20181107</date>
-    <series-id system="pluto">69fb6f5e4c1064447fbcb08f</series-id>
-    <category>Movie</category>
-    <category>Science fiction</category>
+    <category>Action</category>
   </programme>
   <programme start="20261231195116 +0000" stop="20261231213343 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Invasión Alien</title>
@@ -90510,8 +90451,8 @@
     <icon src="https://images.pluto.tv/episodes/6ad8c6e17a5624e68dcab427/poster_1792591586454.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20180101</date>
     <series-id system="pluto">6ad8c6e17a5624e68dcab408</series-id>
-    <category>Movie</category>
     <category>Science fiction</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231213343 +0000" stop="20261231233145 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>El juego de Ender</title>
@@ -90520,9 +90461,9 @@
     <icon src="https://images.pluto.tv/episodes/6751648aa7fde50013705bae/poster_1777997882339.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20131024</date>
     <series-id system="pluto">67516488a7fde50013705b8d</series-id>
+    <category>Science fiction</category>
     <category>Movie</category>
     <category>Action</category>
-    <category>Science fiction</category>
   </programme>
   <programme start="20261231233145 +0000" stop="20270101010535 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Amenaza en el espacio</title>
@@ -90531,9 +90472,9 @@
     <icon src="https://images.pluto.tv/episodes/67d291e9e680c6d5f6eb546e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20201217</date>
     <series-id system="pluto">67d291e8e680c6d5f6eb544b</series-id>
-    <category>Movie</category>
-    <category>Science fiction</category>
     <category>Sci-Fi Horror</category>
+    <category>Science fiction</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101010535 +0000" stop="20270101023426 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>El túnel de los deseos</title>
@@ -90542,9 +90483,9 @@
     <icon src="https://images.pluto.tv/episodes/69f06ea1fe5af36223b5e1a2/poster_1777364642082.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20220909</date>
     <series-id system="pluto">69f06ea0fe5af36223b5e182</series-id>
-    <category>Anime Feature Films</category>
-    <category>Movie</category>
     <category>Anime</category>
+    <category>Movie</category>
+    <category>Anime Feature Films</category>
   </programme>
   <programme start="20270101023426 +0000" stop="20270101040126 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Una Familia Genial</title>
@@ -90553,9 +90494,9 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b7304aa70a001a4fce36/poster_1769027824068.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170101</date>
     <series-id system="pluto">5fe9b72f4aa70a001a4fce30</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
     <category>Science fiction</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101040126 +0000" stop="20270101053826 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Witches Of Oz</title>
@@ -90590,30 +90531,30 @@
     <icon src="https://images.pluto.tv/episodes/6a219e35812ca10016665639/poster_1780588441917.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20170125</date>
     <series-id system="pluto">6a219e34812ca10016665618</series-id>
-    <category>Movie</category>
     <category>Science fiction</category>
+    <category>Movie</category>
   </programme>
-  <programme start="20261231161440 +0000" stop="20261231175948 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>El intruso</title>
-    <episode-num system="original-air-date">20040101000000 +0000</episode-num>
-    <desc>Tras un trágico accidente, un hombre se convierte en el objetivo de la peligrosa obsesión de otro testigo.</desc>
-    <icon src="https://images.pluto.tv/episodes/69ef7e5024d9b7beb5b68be7/poster_1777303140286.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20040101</date>
-    <series-id system="pluto">69ef7e4f24d9b7beb5b68bc8</series-id>
+  <programme start="20270101090638 +0000" stop="20270101104625 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Perdido</title>
+    <episode-num system="original-air-date">20220101000000 +0000</episode-num>
+    <desc>Un soldado herido despierta en un extraño cubo que pone a prueba sus límites físicos y mentales mientras intenta encontrar una manera de escapar contra el reloj.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ad8f01b78e140e3e436d249/poster_1792602140568.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20220101</date>
+    <series-id system="pluto">6ad8ee3e78e140e3e4335444</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
     <category>Independent Drama</category>
-    <category>Movie</category>
-    <category>Drama</category>
   </programme>
-  <programme start="20261231175948 +0000" stop="20261231194448 +0000" channel="5f1ac8a87cd38d000745d7cf">
-    <title>Crupier</title>
-    <episode-num system="original-air-date">19980101000000 +0000</episode-num>
-    <desc>Jack Manfred, un aspirante a escritor con problemas económicos, decide aceptar un trabajo de croupier para salir adelante. Lo malo es que en el casino entabla relación con una empleada que lo arrastra por caminos peligrosos.</desc>
-    <icon src="https://images.pluto.tv/episodes/61aa2e496011980013254718/poster_1772192180704.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>19980101</date>
-    <series-id system="pluto">61aa2e486011980013254712</series-id>
+  <programme start="20270101104625 +0000" stop="20270101124427 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>El juego de Ender</title>
+    <episode-num system="original-air-date">20131024000000 +0000</episode-num>
+    <desc>Harrison Ford, Asa Butterfield, Hailee Steinfeld, Ben Kingsley, Viola Davis y Abigail Breslin protagonizan esta aventura de ciencia ficción repleta de acción basada en la novela superventas.</desc>
+    <icon src="https://images.pluto.tv/episodes/6751648aa7fde50013705bae/poster_1777997882339.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20131024</date>
+    <series-id system="pluto">67516488a7fde50013705b8d</series-id>
+    <category>Science fiction</category>
     <category>Movie</category>
-    <category>Biographical Drama</category>
-    <category>Drama</category>
+    <category>Action</category>
   </programme>
   <programme start="20261231194448 +0000" stop="20261231212346 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Gangster Nº 1</title>
@@ -90622,8 +90563,8 @@
     <icon src="https://images.pluto.tv/episodes/6aad0061291eac08d1d826e6/poster_1789722722205.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20000609</date>
     <series-id system="pluto">6aad0060291eac08d1d826c3</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
+    <category>Movie</category>
     <category>Action</category>
   </programme>
   <programme start="20261231212346 +0000" stop="20261231232446 +0000" channel="5f1ac8a87cd38d000745d7cf">
@@ -90643,8 +90584,8 @@
     <icon src="https://images.pluto.tv/episodes/5f6316beddf1b7001a80d239/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20070101</date>
     <series-id system="pluto">5f6316bdddf1b7001a80d231</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101010646 +0000" stop="20270101025146 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>10.000 días</title>
@@ -90653,8 +90594,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4948bf61f1b1001afec82f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20140101</date>
     <series-id system="pluto">5f4948bb61f1b1001afec827</series-id>
-    <category>Movie</category>
     <category>Science fiction</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101025146 +0000" stop="20270101043546 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Llantos en la oscuridad</title>
@@ -90663,8 +90604,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4ab3cbfa72a5001a5f7955/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20060101</date>
     <series-id system="pluto">5f4ab3cafa72a5001a5f794d</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101043546 +0000" stop="20270101061246 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Past Sins</title>
@@ -90673,8 +90614,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4b5f0c61f1b1001afedba9/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20060101</date>
     <series-id system="pluto">5f4b5f0b61f1b1001afedba1</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101061246 +0000" stop="20270101074746 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>Acoso perfecto</title>
@@ -90683,8 +90624,8 @@
     <icon src="https://images.pluto.tv/episodes/63ce6b82798844001b1957d5/poster_1769036402085.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20160101</date>
     <series-id system="pluto">63ce6b80798844001b1957b6</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101074746 +0000" stop="20270101093546 +0000" channel="5f1ac8a87cd38d000745d7cf">
     <title>La marca del lobo</title>
@@ -90696,15 +90637,25 @@
     <category>Movie</category>
     <category>Romance</category>
   </programme>
-  <programme start="20261231161034 +0000" stop="20261231183307 +0000" channel="5f1ac1f1b66c76000790ef27">
-    <title>El gran golpe</title>
-    <episode-num system="original-air-date">20120725000000 +0000</episode-num>
-    <desc>Una banda liderada por Macao Park planea un gran golpe en un casino. Pero sin honor entre ladrones, cada uno trama su propio plan para quedarse con el botín.</desc>
-    <icon src="https://images.pluto.tv/episodes/698b0658aa2e52840230d770/poster_1770718837379.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20120725</date>
-    <series-id system="pluto">698b0656aa2e52840230d750</series-id>
-    <category>Movie</category>
+  <programme start="20270101093546 +0000" stop="20270101110710 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Vuelo 192</title>
+    <episode-num system="original-air-date">20160101000000 +0000</episode-num>
+    <desc>Sarah Plummer, agente del FBI, ve cómo su familia es secuestrada durante un vuelo a Washington. Cuando una misteriosa pasajera se sienta a su lado, deberá tomar una decisión que puede costarle la vida de su marido y su hijo.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a4cc2e13aa4669fc73ad234/poster_1783415522432.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160101</date>
+    <series-id system="pluto">6a4cc2e03aa4669fc73ad214</series-id>
     <category>Thriller</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20270101110710 +0000" stop="20270101123557 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Instafama</title>
+    <episode-num system="original-air-date">20200101000000 +0000</episode-num>
+    <desc>Una fanática desquiciada de las redes sociales inculpa a su mejor amiga por asesinato.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a22ac3b0eeacb372364b758/poster_1780657211918.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20200101</date>
+    <series-id system="pluto">6a22aa5187a403a7cf57fcef</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231183307 +0000" stop="20261231203137 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Afterglow</title>
@@ -90713,8 +90664,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0af401fcc735ec75f24dab/poster_1779102722132.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19970511</date>
     <series-id system="pluto">6a0af400fcc735ec75f24d8a</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231203137 +0000" stop="20261231224815 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Cazadores de sombras: Ciudad de hueso</title>
@@ -90723,9 +90674,9 @@
     <icon src="https://images.pluto.tv/episodes/68e8b76d393a03f3e3200ce4/poster_1779201008346.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20130811</date>
     <series-id system="pluto">68e8b76c393a03f3e3200cc4</series-id>
-    <category>Movie</category>
     <category>Fantasy</category>
     <category>Science fiction</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231224815 +0000" stop="20270101002207 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Prácticamente muerto</title>
@@ -90734,8 +90685,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0b42c1ffc6644289c55b73/poster_1779122882214.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a0b42c0ffc6644289c55b54</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
+    <category>Movie</category>
     <category>Action</category>
   </programme>
   <programme start="20270101002207 +0000" stop="20270101021255 +0000" channel="5f1ac1f1b66c76000790ef27">
@@ -90745,8 +90696,8 @@
     <icon src="https://images.pluto.tv/episodes/69ef37dbfe5af36223d94c16/poster_1777285084839.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20150829</date>
     <series-id system="pluto">69ef37dafe5af36223d94bf7</series-id>
-    <category>Movie</category>
     <category>Adventure</category>
+    <category>Movie</category>
     <category>Action</category>
   </programme>
   <programme start="20270101021255 +0000" stop="20270101034337 +0000" channel="5f1ac1f1b66c76000790ef27">
@@ -90756,8 +90707,8 @@
     <icon src="https://images.pluto.tv/episodes/6a21a1057c1064824542ed91/poster_1780588806130.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20040913</date>
     <series-id system="pluto">6a21a1047c1064824542ed71</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101034337 +0000" stop="20270101052820 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>La segunda oportunidad</title>
@@ -90766,8 +90717,8 @@
     <icon src="https://images.pluto.tv/episodes/6a0c3771114ca7fcbe9c4467/poster_1779185522453.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6a0c3770114ca7fcbe9c4446</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101052820 +0000" stop="20270101074449 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>El duodécimo hombre</title>
@@ -90776,9 +90727,9 @@
     <icon src="https://images.pluto.tv/episodes/67b5b84a5d2668ecc5083e62/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20171225</date>
     <series-id system="pluto">67b5b8485d2668ecc5083e40</series-id>
+    <category>Foreign Drama</category>
     <category>Movie</category>
     <category>Drama</category>
-    <category>Foreign Drama</category>
   </programme>
   <programme start="20270101074449 +0000" stop="20270101093626 +0000" channel="5f1ac1f1b66c76000790ef27">
     <title>Hurricane</title>
@@ -90787,20 +90738,30 @@
     <icon src="https://images.pluto.tv/episodes/64fb00203b20050013642af0/poster_1770802019744.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">64fb001e3b20050013642ad1</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
     <category>War Drama</category>
-    <category>Movie</category>
-    <category>Drama</category>
   </programme>
-  <programme start="20261231162552 +0000" stop="20261231182052 +0000" channel="5f1ac947dcd00d0007937c08">
-    <title>El porvenir</title>
-    <episode-num system="original-air-date">20160922000000 +0000</episode-num>
-    <desc>Nathalie enseña Filosofía en un instituto de París. Su trabajo le apasiona y disfruta con la reflexión. Un día, su marido le dice que la deja por otra mujer. Con tanta libertad, Nathalie se ve obligada a reinventar su vida.</desc>
-    <icon src="https://images.pluto.tv/episodes/60d2d7befad1f80013b30ffd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20160922</date>
-    <series-id system="pluto">60d2d7bdfad1f80013b30ff7</series-id>
+  <programme start="20270101093626 +0000" stop="20270101111122 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Decisión</title>
+    <episode-num system="original-air-date">19810101000000 +0000</episode-num>
+    <desc>Un talentoso analista financiero hastiado del maltrato laboral de sus jefes acepta la propuesta de una misteriosa mujer para dar un giro a su vida.</desc>
+    <icon src="https://images.pluto.tv/episodes/6ae0ae69eb2f854555ebcdae/poster_1793109610045.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19810101</date>
+    <series-id system="pluto">6ae0ae68eb2f854555ebcd8e</series-id>
     <category>Movie</category>
-    <category>Biographical Drama</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
+  </programme>
+  <programme start="20270101111122 +0000" stop="20270101125639 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>Llamada oculta</title>
+    <episode-num system="original-air-date">20140101000000 +0000</episode-num>
+    <desc>Un psicópata utiliza el sistema de seguridad de alta tecnología de una familia para atraparlos en su propia casa.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a22b7e90eeacb3723674268/poster_1780660202912.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20140101</date>
+    <series-id system="pluto">6a22b60987a403a7cf599424</series-id>
+    <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231182052 +0000" stop="20261231203422 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>La casa de la esperanza</title>
@@ -90810,8 +90771,8 @@
     <date>20170324</date>
     <series-id system="pluto">672dcaa04ad856001364e544</series-id>
     <category>Movie</category>
-    <category>Historical Drama</category>
     <category>Drama</category>
+    <category>Historical Drama</category>
   </programme>
   <programme start="20261231203422 +0000" stop="20261231222840 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Negación</title>
@@ -90821,8 +90782,8 @@
     <date>20160930</date>
     <series-id system="pluto">673c49b8882f6d0013a70e5b</series-id>
     <category>Movie</category>
-    <category>Biographical Drama</category>
     <category>Drama</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261231222840 +0000" stop="20270101000142 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Bajo amenaza</title>
@@ -90831,8 +90792,8 @@
     <icon src="https://images.pluto.tv/episodes/674efb32882f6d0013ac1364/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">674efb30882f6d0013ac1343</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101000142 +0000" stop="20270101020442 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Mi casa en París</title>
@@ -90841,8 +90802,8 @@
     <icon src="https://images.pluto.tv/episodes/60d0438028f1d30013ed3e46/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d0437e28f1d30013ed3e40</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101020442 +0000" stop="20270101035442 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>45 Años</title>
@@ -90852,8 +90813,8 @@
     <date>20151211</date>
     <series-id system="pluto">60d0439228f1d30013ed4296</series-id>
     <category>Movie</category>
-    <category>Biographical Drama</category>
     <category>Drama</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20270101035442 +0000" stop="20270101055742 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Regreso a Montauk</title>
@@ -90872,9 +90833,9 @@
     <icon src="https://images.pluto.tv/episodes/60d0438928f1d30013ed40c2/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20190801</date>
     <series-id system="pluto">60d0438828f1d30013ed40bc</series-id>
+    <category>Foreign Drama</category>
     <category>Movie</category>
     <category>Drama</category>
-    <category>Foreign Drama</category>
   </programme>
   <programme start="20270101093342 +0000" stop="20270101113642 +0000" channel="5f1ac947dcd00d0007937c08">
     <title>Mia Madre</title>
@@ -90883,30 +90844,20 @@
     <icon src="https://images.pluto.tv/episodes/60d0437b28f1d30013ed3cf0/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20151229</date>
     <series-id system="pluto">60d0437a28f1d30013ed3cea</series-id>
-    <category>Movie</category>
-    <category>Drama</category>
     <category>Foreign Drama</category>
-  </programme>
-  <programme start="20261231154854 +0000" stop="20261231172352 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>Love After Love</title>
-    <episode-num system="original-air-date">20180330000000 +0000</episode-num>
-    <desc>Tras la muerte de su padre, dos hijos se enfrentan a las pruebas de sus propias vidas mientras ven a su madre explorar sus propios comienzos.</desc>
-    <icon src="https://images.pluto.tv/episodes/6a219fa0a87694f9963ac5e9/poster_1780588449288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20180330</date>
-    <series-id system="pluto">6a219f9fa87694f9963ac5c9</series-id>
-    <category>Movie</category>
-    <category>Comedy</category>
-  </programme>
-  <programme start="20261231172352 +0000" stop="20261231191254 +0000" channel="5f1ac8099c49f600076579b2">
-    <title>50/50</title>
-    <episode-num system="original-air-date">20110831000000 +0000</episode-num>
-    <desc>Adam, de 27 años, recibe un diagnóstico de cáncer y se recupera con el apoyo de su sincero mejor amigo, su autoritaria madre y una terapeuta novel. Inspirada en una conmovedora historia real y un relato hilarante del camino de un joven hacia la sanación.</desc>
-    <icon src="https://images.pluto.tv/episodes/67e113d1f456458f6cf34e75/poster_1779315842035.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20110831</date>
-    <series-id system="pluto">67e113d0f456458f6cf34e50</series-id>
     <category>Movie</category>
     <category>Drama</category>
-    <category>Dramedy</category>
+  </programme>
+  <programme start="20270101113642 +0000" stop="20270101134359 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>Napoleón</title>
+    <episode-num system="original-air-date">19550101000000 +0000</episode-num>
+    <desc>Épica narración del ascenso y caída del emperador francés Napoleón Bonaparte y su implacable camino al poder a través de su compleja relación con Josefina.</desc>
+    <icon src="https://images.pluto.tv/episodes/6afde63bd5814e3a5be68b56/poster_1795024444062.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19550101</date>
+    <series-id system="pluto">6afde63bd5814e3a5be68b35</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20261231191254 +0000" stop="20261231210111 +0000" channel="5f1ac8099c49f600076579b2">
     <title>La boda de Rosa</title>
@@ -90915,8 +90866,8 @@
     <icon src="https://images.pluto.tv/episodes/67ef891189ba442cd92561d2/poster_1778874847532.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200302</date>
     <series-id system="pluto">67ef891089ba442cd92561ad</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
     <category>Foreign Comedies</category>
   </programme>
   <programme start="20261231210111 +0000" stop="20261231224811 +0000" channel="5f1ac8099c49f600076579b2">
@@ -90926,8 +90877,8 @@
     <icon src="https://images.pluto.tv/episodes/5f90226dfdb601001aef86db/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5f90226cfdb601001aef86d5</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231224811 +0000" stop="20270101004228 +0000" channel="5f1ac8099c49f600076579b2">
     <title>La felicidad nunca viene sola</title>
@@ -90936,8 +90887,8 @@
     <icon src="https://images.pluto.tv/episodes/69ef3aa8598bd1d6b49aee5c/poster_1777285801867.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20120627</date>
     <series-id system="pluto">69ef3aa8598bd1d6b49aee3d</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101004228 +0000" stop="20270101021310 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Sí quiero, pero no quiero</title>
@@ -90946,8 +90897,8 @@
     <icon src="https://images.pluto.tv/episodes/6a21a1057c1064824542ed91/poster_1780588806130.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20040913</date>
     <series-id system="pluto">6a21a1047c1064824542ed71</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101021310 +0000" stop="20270101043010 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Los tigres del tren</title>
@@ -90956,9 +90907,9 @@
     <icon src="https://images.pluto.tv/episodes/5fe9b75e4aa70a001a4fd2c7/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">5fe9b75d4aa70a001a4fd2c1</series-id>
+    <category>Action Comedies</category>
     <category>Movie</category>
     <category>Action</category>
-    <category>Action Comedies</category>
   </programme>
   <programme start="20270101043010 +0000" stop="20270101055923 +0000" channel="5f1ac8099c49f600076579b2">
     <title>El Ataque de los Tomates Asesinos</title>
@@ -90967,8 +90918,8 @@
     <icon src="https://images.pluto.tv/episodes/64fedcc0f6f05d00135e975e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">64fedcbef6f05d00135e973f</series-id>
-    <category>Movie</category>
     <category>Comedy</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101055923 +0000" stop="20270101075323 +0000" channel="5f1ac8099c49f600076579b2">
     <title>Bendita locura: Bendita Locura</title>
@@ -90977,9 +90928,9 @@
     <icon src="https://images.pluto.tv/episodes/6299d39dba369d001340eae4/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">6299d39aba369d001340eadd</series-id>
+    <category>Comedy</category>
     <category>Movie</category>
     <category>Romantic comedy</category>
-    <category>Comedy</category>
   </programme>
   <programme start="20270101075323 +0000" stop="20270101095708 +0000" channel="5f1ac8099c49f600076579b2">
     <title>El balneario de Battle Creek</title>
@@ -90988,19 +90939,30 @@
     <icon src="https://images.pluto.tv/episodes/655b7a152f9f5b0013e61bf3/poster_1769187961929.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19940101</date>
     <series-id system="pluto">655b7a132f9f5b0013e61bd4</series-id>
+    <category>Comedy</category>
+    <category>Movie</category>
     <category>Dark Humor &amp; Black Comedies</category>
-    <category>Movie</category>
-    <category>Comedy</category>
   </programme>
-  <programme start="20261231162355 +0000" stop="20261231180956 +0000" channel="5f1ac9a2d3611d0007a844bb">
-    <title>Una boda de muerte</title>
-    <episode-num system="original-air-date">20111015000000 +0000</episode-num>
-    <desc>Un joven viaja a Australia para casarse, pero la despedida de soltero con sus amigos convierte la boda en un caos lleno de situaciones absurdas.</desc>
-    <icon src="https://images.pluto.tv/episodes/69ef77277f004573bed13400/poster_1777301287977.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20111015</date>
-    <series-id system="pluto">69ef77267f004573bed133e1</series-id>
-    <category>Movie</category>
+  <programme start="20270101095708 +0000" stop="20270101113756 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>El hotel de los fantasmas</title>
+    <episode-num system="original-air-date">19881118000000 +0000</episode-num>
+    <desc>El propietario de un castillo irlandés, agobiado por sus numerosas deudas, decide convertir su castillo en un hotel. El proyecto no cuaja, pero se le ocurre proclamar falsamente que el castillo está habitado por terribles fantasmas.</desc>
+    <icon src="https://images.pluto.tv/episodes/655c75d9b8262d0013a59d46/poster_1782272882560.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19881118</date>
+    <series-id system="pluto">655c75d7b8262d0013a59d27</series-id>
     <category>Comedy</category>
+    <category>Movie</category>
+    <category>Foreign Comedies</category>
+  </programme>
+  <programme start="20270101113756 +0000" stop="20270101130129 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Tres pequeños ninjas</title>
+    <episode-num system="original-air-date">19920807000000 +0000</episode-num>
+    <desc>Tres hermanos han sido entrenados desde muy pequeños por su abuelo. Un día, un viejo "amigo" de éste vuelve a dar señales de vida pero el FBI le está investigando por una serie de turbios asuntos y pretende librarse de cualquier manera.</desc>
+    <icon src="https://images.pluto.tv/episodes/655c91ea174b1400143a712e/poster_1782274327105.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19920807</date>
+    <series-id system="pluto">655c91e8174b1400143a710f</series-id>
+    <category>Children</category>
+    <category>Movie</category>
   </programme>
   <programme start="20261231180956 +0000" stop="20261231201202 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Charada</title>
@@ -91020,8 +90982,8 @@
     <date>19820101</date>
     <series-id system="pluto">62384c82ff21e500131cb32d</series-id>
     <category>Movie</category>
-    <category>Biographical Drama</category>
     <category>Drama</category>
+    <category>Biographical Drama</category>
   </programme>
   <programme start="20261231225602 +0000" stop="20270101002402 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>4 Wedding Planners</title>
@@ -91030,8 +90992,8 @@
     <icon src="https://images.pluto.tv/episodes/5f4948c261f1b1001afec84a/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20110101</date>
     <series-id system="pluto">5f4948c061f1b1001afec842</series-id>
-    <category>Movie</category>
     <category>African-American Romance</category>
+    <category>Movie</category>
     <category>Romance</category>
   </programme>
   <programme start="20270101002402 +0000" stop="20270101015502 +0000" channel="5f1ac9a2d3611d0007a844bb">
@@ -91041,8 +91003,8 @@
     <icon src="https://images.pluto.tv/episodes/63d7b84c1fdb9b0013416f40/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20200101</date>
     <series-id system="pluto">63d7b84b1fdb9b0013416f21</series-id>
-    <category>Movie</category>
     <category>African-American Romance</category>
+    <category>Movie</category>
     <category>Romance</category>
   </programme>
   <programme start="20270101015502 +0000" stop="20270101034720 +0000" channel="5f1ac9a2d3611d0007a844bb">
@@ -91052,8 +91014,8 @@
     <icon src="https://images.pluto.tv/episodes/695b8e71a7396485f81f352f/poster_1767607926245.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>19740101</date>
     <series-id system="pluto">695b8e70a7396485f81f350f</series-id>
-    <category>Movie</category>
     <category>Thriller</category>
+    <category>Movie</category>
   </programme>
   <programme start="20270101034720 +0000" stop="20270101052126 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Hierro 3</title>
@@ -91062,9 +91024,9 @@
     <icon src="https://images.pluto.tv/episodes/698b0a132d86f8753525c984/poster_1770719764438.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>20050429</date>
     <series-id system="pluto">698b0a112d86f8753525c964</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20270101052126 +0000" stop="20270101072526 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Happy End</title>
@@ -91073,9 +91035,9 @@
     <icon src="https://images.pluto.tv/episodes/60d0436b28f1d30013ed38eb/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
     <date>00010101</date>
     <series-id system="pluto">60d0436a28f1d30013ed38e5</series-id>
-    <category>Independent Drama</category>
     <category>Movie</category>
     <category>Drama</category>
+    <category>Independent Drama</category>
   </programme>
   <programme start="20270101072526 +0000" stop="20270101095626 +0000" channel="5f1ac9a2d3611d0007a844bb">
     <title>Un asunto real</title>
@@ -91086,6 +91048,27 @@
     <series-id system="pluto">60d0435328f1d30013ed345f</series-id>
     <category>Movie</category>
     <category>Romance</category>
+  </programme>
+  <programme start="20270101095626 +0000" stop="20270101122026 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>La señorita Julia</title>
+    <episode-num system="original-air-date">00010101000000 +0000</episode-num>
+    <desc>Una noche de verano en una mansión en el campo irlandés en 1880. La película explora la lucha de poder entre una joven aristócrata y el criado de su padre.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d0437d28f1d30013ed3d7f/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>00010101</date>
+    <series-id system="pluto">60d0437c28f1d30013ed3d79</series-id>
+    <category>Comedy</category>
+    <category>Movie</category>
+  </programme>
+  <programme start="20270101122026 +0000" stop="20270101141526 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>En tránsito</title>
+    <episode-num system="original-air-date">20180615000000 +0000</episode-num>
+    <desc>Segunda Guerra Mundial. En Marsella, refugiados de toda Europa embarcan rumbo a América, huyendo de la ocupación nazi. Entre ellos, el joven alemán Georg, suplanta la identidad de un escritor para utilizar su visado, que le garantiza refugio en México.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d2d7cdfad1f80013b32b9e/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180615</date>
+    <series-id system="pluto">60d2d7cdfad1f80013b32b98</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Biographical Drama</category>
   </programme>
 	<programme start="20261231033300 +0100" stop="20261231050900 +0100" channel="Cines Verdi TV">
     <title>El sureño</title>
@@ -118706,6 +118689,148 @@
     <category>Sports</category>
     <icon src="https://img.liiift.io/v1/WRC/FOHQXGLBFR6YULIBIH4V.jpg/a:p/im:i:c_limit,w_1920/FOHQXGLBFR6YULIBIH4V_reference_keyframe.jpg" />
 	</programme>
+  <programme start="20261231072537 +0000" stop="20261231090208 +0000" channel="Sony One Hits Comedia">
+    <title>Adam Sandler's  Ocho Noches Locas</title>
+    <desc>David (con la voz de Adam Sandler), antes un niño feliz y ahora el delincuente de la ciudad, recibe una última oportunidad de redimirse co</desc>
+    <category>Animated</category>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1201021593_0_20250918T111246214Z_1_imageprocessorclient-tvplus-linear-5db7c6bc99-sn6xc.png"/>
+  </programme>
+  <programme start="20261231090208 +0000" stop="20261231105445 +0000" channel="Sony One Hits Comedia">
+    <title>Un Papá Genial</title>
+    <desc>Sonny Koufax (ADAM SANDLER) tiene 32 años y pasó toda su vida evadiendo responsabilidades. Cuando su novia lo deja por un hombre mayor, de</desc>
+    <category>Comedy</category>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_2385535113_1_20261118T200409868Z_60_imageprocessorclient-tvplus-linear-b5879c6c6-qmxh6.png"/>
+  </programme>
+  <programme start="20261231105445 +0000" stop="20261231125218 +0000" channel="Sony One Hits Comedia">
+    <title>Mr. Deeds</title>
+    <desc>Deeds (Adam Sandler) es un ingenuo provinciano que vive en un pueblo de New Hampshire. Como propietario de "Deeds' Pizza", la única pizzer</desc>
+    <category>Comedy</category>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1406300932_5_20251204T065005747Z_136_imageprocessorclient-tvplus-linear-85d7d49859-drfrv.jpeg"/>
+  </programme>
+  <programme start="20261231070159 +0000" stop="20261231091326 +0000" channel="Sony One Hits Acción">
+    <title>La Habitación Del Pánico</title>
+    <desc>Una madre y su hija van a vivir a su piso recién comprado, en la primera noche descubren que unos asaltantes han entrado en su casa, su ún</desc>
+    <category>Entertainment</category>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1655256401_0_20260225T202236909Z_43_imageprocessorclient-tvplus-linear-85d7d49859-sxbhs.jpeg"/>
+  </programme>
+  <programme start="20261231091326 +0000" stop="20261231111814 +0000" channel="Sony One Hits Acción">
+    <title>Los Angeles De Charlie Al Limite</title>
+    <desc>Las tres agentes están de vuelta  Los ángeles están dispuestas a dar guerra para recuperar una información encriptada en dos anillos, qu</desc>
+    <category>Entertainment</category>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1690362617_0_20260311T203146803Z_66_imageprocessorclient-tvplus-linear-85d7d49859-flfwd.jpeg"/>
+  </programme>
+  <programme start="20261231111814 +0000" stop="20261231131843 +0000" channel="Sony One Hits Acción">
+    <title>Xxx 2: Estado De Emergencia</title>
+    <desc>En esta secuela atiborrada de acción del éxito de taquilla xXx, Ice Cube interpreta a Darius Stone, un liante en busca de subidones cuyos</desc>
+    <category>Entertainment</category>
+    <icon src="https://tvpnlogopeu.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/ES_USQT620324A_1293997947_0_20251031T214702712Z_87_imageprocessorclient-tvplus-linear-5db7c6bc99-d5mt6.jpeg"/>
+  </programme>
+  <programme start="20261231153907 +0000" stop="20261231175536 +0000" channel="5f1ac2591dd8880007bb7d6d">
+    <title>El duodécimo hombre</title>
+    <episode-num system="original-air-date">20171225000000 +0000</episode-num>
+    <desc>En 1943, en la Noruega ocupada por Alemania, un grupo de saboteadores es traicionado y apresado por las tropas nazis. De los 12 integrantes del comando, sólo uno consigue sobrevivir.</desc>
+    <icon src="https://images.pluto.tv/episodes/67b5b84a5d2668ecc5083e62/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20171225</date>
+    <series-id system="pluto">67b5b8485d2668ecc5083e40</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Foreign Drama</category>
+  </programme>
+  <programme start="20261231161344 +0000" stop="20261231175732 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>El caso de Hana y Alice</title>
+    <episode-num system="original-air-date">20150220000000 +0000</episode-num>
+    <desc>Alice llega a un pueblo y es acosada al sentarse en el pupitre de "Yuda", un alumno supuestamente asesinado. Para resolver el misterio, buscará a la ermitaña Hana, la única que sabe la verdad.</desc>
+    <icon src="https://images.pluto.tv/episodes/6984be81acf7dd3dc4f43d93/poster_1770307202600.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20150220</date>
+    <series-id system="pluto">6984be80acf7dd3dc4f43d73</series-id>
+    <category>Movie</category>
+    <category>Anime</category>
+    <category>Anime Series</category>
+  </programme>
+  <programme start="20261231175732 +0000" stop="20261231195116 +0000" channel="5f6a38eaa5b68b0007a00e7a">
+    <title>Amor de ida y vuelta</title>
+    <episode-num system="original-air-date">20181107000000 +0000</episode-num>
+    <desc>Dos actores de fenómenos televisivos (Juego de Tronos y Sex Education) protagonizan este fantástico romance. Un joven (Asa Butterfield) inventa una máquina del tiempo para recuperar a su exnovia (Sophie Turner).</desc>
+    <icon src="https://images.pluto.tv/episodes/69fb6f5f4c1064447fbcb0ae/poster_1778085728331.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20181107</date>
+    <series-id system="pluto">69fb6f5e4c1064447fbcb08f</series-id>
+    <category>Movie</category>
+    <category>Science fiction</category>
+  </programme>
+  <programme start="20261231161440 +0000" stop="20261231175948 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>El intruso</title>
+    <episode-num system="original-air-date">20040101000000 +0000</episode-num>
+    <desc>Tras un trágico accidente, un hombre se convierte en el objetivo de la peligrosa obsesión de otro testigo.</desc>
+    <icon src="https://images.pluto.tv/episodes/69ef7e5024d9b7beb5b68be7/poster_1777303140286.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20040101</date>
+    <series-id system="pluto">69ef7e4f24d9b7beb5b68bc8</series-id>
+    <category>Independent Drama</category>
+    <category>Movie</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261231175948 +0000" stop="20261231194448 +0000" channel="5f1ac8a87cd38d000745d7cf">
+    <title>Crupier</title>
+    <episode-num system="original-air-date">19980101000000 +0000</episode-num>
+    <desc>Jack Manfred, un aspirante a escritor con problemas económicos, decide aceptar un trabajo de croupier para salir adelante. Lo malo es que en el casino entabla relación con una empleada que lo arrastra por caminos peligrosos.</desc>
+    <icon src="https://images.pluto.tv/episodes/61aa2e496011980013254718/poster_1772192180704.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>19980101</date>
+    <series-id system="pluto">61aa2e486011980013254712</series-id>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261231161034 +0000" stop="20261231183307 +0000" channel="5f1ac1f1b66c76000790ef27">
+    <title>El gran golpe</title>
+    <episode-num system="original-air-date">20120725000000 +0000</episode-num>
+    <desc>Una banda liderada por Macao Park planea un gran golpe en un casino. Pero sin honor entre ladrones, cada uno trama su propio plan para quedarse con el botín.</desc>
+    <icon src="https://images.pluto.tv/episodes/698b0658aa2e52840230d770/poster_1770718837379.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20120725</date>
+    <series-id system="pluto">698b0656aa2e52840230d750</series-id>
+    <category>Movie</category>
+    <category>Thriller</category>
+  </programme>
+  <programme start="20261231162552 +0000" stop="20261231182052 +0000" channel="5f1ac947dcd00d0007937c08">
+    <title>El porvenir</title>
+    <episode-num system="original-air-date">20160922000000 +0000</episode-num>
+    <desc>Nathalie enseña Filosofía en un instituto de París. Su trabajo le apasiona y disfruta con la reflexión. Un día, su marido le dice que la deja por otra mujer. Con tanta libertad, Nathalie se ve obligada a reinventar su vida.</desc>
+    <icon src="https://images.pluto.tv/episodes/60d2d7befad1f80013b30ffd/poster.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20160922</date>
+    <series-id system="pluto">60d2d7bdfad1f80013b30ff7</series-id>
+    <category>Movie</category>
+    <category>Biographical Drama</category>
+    <category>Drama</category>
+  </programme>
+  <programme start="20261231154854 +0000" stop="20261231172352 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>Love After Love</title>
+    <episode-num system="original-air-date">20180330000000 +0000</episode-num>
+    <desc>Tras la muerte de su padre, dos hijos se enfrentan a las pruebas de sus propias vidas mientras ven a su madre explorar sus propios comienzos.</desc>
+    <icon src="https://images.pluto.tv/episodes/6a219fa0a87694f9963ac5e9/poster_1780588449288.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20180330</date>
+    <series-id system="pluto">6a219f9fa87694f9963ac5c9</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
+  <programme start="20261231172352 +0000" stop="20261231191254 +0000" channel="5f1ac8099c49f600076579b2">
+    <title>50/50</title>
+    <episode-num system="original-air-date">20110831000000 +0000</episode-num>
+    <desc>Adam, de 27 años, recibe un diagnóstico de cáncer y se recupera con el apoyo de su sincero mejor amigo, su autoritaria madre y una terapeuta novel. Inspirada en una conmovedora historia real y un relato hilarante del camino de un joven hacia la sanación.</desc>
+    <icon src="https://images.pluto.tv/episodes/67e113d1f456458f6cf34e75/poster_1779315842035.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20110831</date>
+    <series-id system="pluto">67e113d0f456458f6cf34e50</series-id>
+    <category>Movie</category>
+    <category>Drama</category>
+    <category>Dramedy</category>
+  </programme>
+  <programme start="20261231162355 +0000" stop="20261231180956 +0000" channel="5f1ac9a2d3611d0007a844bb">
+    <title>Una boda de muerte</title>
+    <episode-num system="original-air-date">20111015000000 +0000</episode-num>
+    <desc>Un joven viaja a Australia para casarse, pero la despedida de soltero con sus amigos convierte la boda en un caos lleno de situaciones absurdas.</desc>
+    <icon src="https://images.pluto.tv/episodes/69ef77277f004573bed13400/poster_1777301287977.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
+    <date>20111015</date>
+    <series-id system="pluto">69ef77267f004573bed133e1</series-id>
+    <category>Movie</category>
+    <category>Comedy</category>
+  </programme>
 	<programme start="20270101220000 +0100" stop="20270102010000 +0100" channel="M+ Vamos">
     <title>Cuartos de Final: BYU Cougars - Georgia Bulldogs T26/27 · NCAA Football Bowl Games</title>
     <sub-title>2026 | TP</sub-title>
@@ -134909,66 +135034,6 @@
 		</rating>
 		<star-rating system="ES">
 			<value>8.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20270101052000 +0100" stop="20270101055000 +0100" channel="M+ Vamos">
-    <title>Bakalá T26/27 E11</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
-· País: España
-· Presenta: Raúl Pérez.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4414959" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20270101062000 +0100" stop="20270101065000 +0100" channel="M+ Vamos">
-    <title>Bakalá T26/27 E13</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
-· País: España
-· Presenta: Raúl Pérez.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4414959" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.6/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20270101065000 +0100" stop="20270101072000 +0100" channel="M+ Vamos">
-    <title>Bakalá T26/27 E14</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
-· País: España
-· Presenta: Raúl Pérez.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4414959" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20270101072000 +0100" stop="20270101075000 +0100" channel="M+ Vamos">
-    <title>Bakalá T26/27 E15</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
-· País: España
-· Presenta: Raúl Pérez.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/ficha/F4414959" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261230063000 +0100" stop="20261230083000 +0100" channel="M+ Liga de Campeones">
@@ -164867,17 +164932,6 @@
     <series-id system="pluto">6ad7b763a586c4b3c9191b92</series-id>
     <category>Movie</category>
     <category>Thriller</category>
-  </programme>
-  <programme start="20261230033324 +0000" stop="20261230051311 +0000" channel="5f6a38eaa5b68b0007a00e7a">
-    <title>Perdido</title>
-    <episode-num system="original-air-date">20220101000000 +0000</episode-num>
-    <desc>Un soldado herido despierta en un extraño cubo que pone a prueba sus límites físicos y mentales mientras intenta encontrar una manera de escapar contra el reloj.</desc>
-    <icon src="https://images.pluto.tv/episodes/6ad8f01b78e140e3e436d249/poster_1792602140568.jpg?fill=blur&amp;fit=fill&amp;fm=jpg&amp;h=1000&amp;q=75&amp;w=694"/>
-    <date>20220101</date>
-    <series-id system="pluto">6ad8ee3e78e140e3e4335444</series-id>
-    <category>Movie</category>
-    <category>Drama</category>
-    <category>Independent Drama</category>
   </programme>
   <programme start="20261230051311 +0000" stop="20261230065411 +0000" channel="5f6a38eaa5b68b0007a00e7a">
     <title>Oceans Rising</title>
